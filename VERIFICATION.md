@@ -33,5 +33,5 @@
 - **GitLab Handbook license** for the demo corpus: to be confirmed on Day 8 (fallback: FastAPI docs, MIT).
 - **Ema "AI Resident" eligibility text:** not fetched.
 - **Article reading times:** computed from page word count, so they're rough for JavaScript-heavy docs pages.
-- **Flagship live API URL and dashboard URL:** placeholders until Day 27, by design.
+- **Flagship live API URL and dashboard URL:** placeholders until v0.2.0 (Day 13, API) and v0.4.0 (Day 27, dashboard), by design.
 - **100+ GitHub stars:** a goal with a distribution plan, not a guarantee.

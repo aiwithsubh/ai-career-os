@@ -127,11 +127,25 @@ tr:last-child td { border-bottom: 0; }
 .sched-grid table td:first-child { white-space: nowrap; font-family: ui-monospace, monospace; font-size: 0.82rem; color: var(--muted); }
 
 /* Projects */
-.milestones { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; counter-reset: m; }
-.ms { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
-.ms .mid { font-family: "Sora", sans-serif; font-weight: 800; color: var(--accent); }
-.ms .mdays { font-size: 0.78rem; color: var(--muted); }
-.ms p { margin: 6px 0 0; font-size: 0.9rem; color: var(--muted); }
+.roadmap { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 16px; align-items: start; }
+.rm-col { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; min-width: 0; }
+.rm-col h3 { margin: 0 0 10px; font-size: 1rem; }
+.col-now { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.rel + .rel { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
+.rel-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+.rv { font-family: "Sora", sans-serif; font-weight: 800; color: var(--accent); }
+.rdue { margin-left: auto; font-size: 0.75rem; color: var(--muted); }
+.rel p { margin: 4px 0 8px; font-size: 0.85rem; }
+.flist { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 0.86rem; }
+.flist li { display: grid; grid-template-columns: auto 1fr auto; gap: 2px 8px; align-items: baseline; overflow-wrap: anywhere; }
+.flist li > a:only-of-type:first-child { grid-column: 1 / -1; }
+.flist li.is-done a { text-decoration: line-through; color: var(--muted); }
+.flist .fid { font-weight: 700; font-size: 0.75rem; color: var(--muted); }
+.flist .fday { font-size: 0.72rem; color: var(--muted); white-space: nowrap; }
+.flist .rwhy { grid-column: 1 / -1; font-size: 0.78rem; color: var(--muted); }
+.ship { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; padding: 10px 12px; margin-bottom: 10px; border-radius: 10px; background: color-mix(in srgb, var(--accent) 10%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); overflow-wrap: anywhere; }
+.ship-k { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); }
+.ship-r { font-size: 0.78rem; color: var(--muted); }
 
 /* Proof */
 .proof { background: #0e3b2c; color: #eef6f2; padding: 64px 0; }

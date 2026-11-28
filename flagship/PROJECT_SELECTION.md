@@ -47,18 +47,22 @@ Inputs: `research/market-problems.md` (P1–P6), `research/jd-analysis.md` (the 
 
 **Planned spend: ₹0.** The ₹1,000 is held as a reserve, used only if free Gemini limits break the live demo (then ~₹500 of paid Gemini Flash credit). Itemised in `VERIFICATION.md`.
 
-## 5. Progressive build: each module feeds the next, nothing is thrown away
-| Module | Days | What you build (into `shipready/`) | Core skills practised |
+## 5. Progressive build: one feature a day, one release a week
+*(Restructured 2026-11-29. Earlier this section listed eight modules, M0–M7; the same scope is now split into 25 daily features and five weekly releases.)*
+
+Every feature is a GitHub issue in a release milestone on aiwithsubh/shipready. Merging its pull request closes the issue, and `ROADMAP.md` regenerates itself (shipped / shipping now / next / later). The full list with "done when" checklists is in `roadmap-site/data/features.json`; the daily loop and release checklist are in the repo's `docs/RELEASING.md`.
+
+| Release | Due | Features (one per day) | Core skills practised |
 |---|---|---|---|
-| M0 Setup | 1–2 | repo, venv/uv, `.env`, first API call, git workflow | Python, Git |
-| M1 LLM client | 3–5 | `llm.py`: one function to call Gemini/Groq, structured JSON output, retries, token + cost logging | LLM APIs, Python, errors |
-| M2 RAG core | 6–10 | `ingest.py` (load → chunk → embed), `retrieve.py` (cosine top-k), `answer.py` (answers with citations) | RAG, embeddings |
-| M3 API service | 11–13 | FastAPI `/ingest` `/ask` `/health`; input validation; rate limit + daily cost cap; every request traced to the DB | APIs, security, distributed basics |
-| M4 Eval engine | 14–18 | golden set, synthetic question generator, retrieval hit@k, LLM-judge faithfulness/relevance, `report.html`, model-swap regression | Evals, prompting |
-| M5 Safety checks | 19–20 | PII detector/redactor, prompt-injection test pack, scores added to the report | Security / guardrails |
-| M6 Agent + MCP | 21–22 | an MCP server exposing `ask` and `run_eval` tools; an agent that triages failed evals | Agents / tool use / MCP |
-| M7 Ship | 23–27 | Postgres/pgvector, Streamlit ops dashboard, Dockerfile, CI, deploy to Render + Streamlit Cloud, README with gap table and deploy guide | Docker, CI/CD, cloud, integration |
-| Launch | 28–30 | demo GIF, launch posts, interview demo script | Communication |
+| v0.0.1 Scaffold | ✅ 2026-11-29 | API skeleton, config, tests, CI, Docker | Python, Git, CI |
+| v0.1.0 Talks to a real LLM | Day 7 | F01 /version · F02 chunking · F03 document loader · F04 Gemini · F05 JSON + retries + Groq fallback · F06 cost logging | Python, LLM APIs, testing |
+| v0.2.0 Cited answers, live | Day 14 | F07 ingest + embeddings · F08 retrieval · F09 cited answers · F10 /ingest · F11 rate limit + cost cap · F12 deploy to Render | RAG, APIs, security, cloud |
+| v0.3.0 Ship-readiness report | Day 21 | F13 hit@k · F14 LLM judge · F15 synthetic tests + report · F16 model-swap compare · F17 injection pack · F18 PII redaction | Evals, guardrails |
+| v0.4.0 Production operations | Day 28 | F19 traces · F20 Postgres + pgvector · F21 dashboard · F22 triage agent · F23 MCP server · F24 dashboard deploy + compose | SQL, agents, MCP, Docker, CI/CD |
+| v1.0.0 Launch | Day 30 | F25 first fixes requested by real users + system-design notes | Customer feedback, communication |
+| Later | after Dec 30 | Hybrid search + reranker, PR-check GitHub Action, more providers, versioned eval sets, multi-tenant keys, Slack bot, PDF ingestion, nightly evals | (labelled `later` on GitHub) |
+
+**Why it changed:** a live public API by Day 13, not Day 27, so applications from Week 2 carry a working link. A weekly tagged release with notes and a demo is the unit a reviewer actually reads; the daily issue/PR trail shows how the work happens. Daily ships must be real changes: recruiters discount padded contribution graphs ([kairne.dev](https://www.kairne.dev/blog/github-contribution-graph-recruiters)).
 
 ## 6. Distribution plan (aiming for 100+ GitHub stars; a target, not a promise)
 - **README hook:** "Is your RAG bot safe to ship? Point ShipReady at your docs and get a scorecard in 5 minutes." Then a demo GIF above the fold and a one-command quickstart (`docker compose up`).

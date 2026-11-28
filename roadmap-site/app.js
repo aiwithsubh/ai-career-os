@@ -1,4 +1,4 @@
-// Renders the curriculum, skills, milestones and progress tracker from data/*.json.
+// Renders the curriculum, skills, live roadmap and progress tracker from data/*.json and GitHub Issues.
 // Plain JavaScript, no build step, so it runs on GitHub Pages as-is.
 
 const CORE_SKILLS = [
@@ -10,16 +10,8 @@ const CORE_SKILLS = [
   ["ML fundamentals (embeddings, metrics)", ""], ["TypeScript/JavaScript (reading level)", ""],
 ];
 
-const MILESTONES = [
-  ["M0", "Days 1–2", "Setup", "Repo, uv, .env, git workflow, first tests"],
-  ["M1", "Days 3–6", "LLM client", "One function for Gemini/Groq: JSON output, retries, cost logging"],
-  ["M2", "Days 8–10", "RAG core", "Ingest → chunk → embed → retrieve → cited answers"],
-  ["M3", "Days 11–13", "API service", "FastAPI, validation, rate limit, cost cap, traces"],
-  ["M4", "Days 15–18", "Eval engine", "Golden set, synthetic tests, LLM judge, report, model compare"],
-  ["M5", "Days 19–20", "Safety", "Prompt-injection pack, PII redaction"],
-  ["M6", "Days 22–23", "Agent + MCP", "Triage agent; MCP server with ask/run_eval tools"],
-  ["M7", "Days 24–27", "Ship", "Postgres/pgvector, dashboard, Docker, CI, live deploy"],
-];
+const REPO = "aiwithsubh/shipready";
+const ISSUE_URL = (n) => `https://github.com/${REPO}/issues/${n}`;
 
 const STORAGE_KEY = "aicareeros-progress-v1";
 
@@ -57,10 +49,52 @@ function renderSkills() {
     .join("");
 }
 
-function renderMilestones() {
-  document.getElementById("milestones").innerHTML = MILESTONES
-    .map(([id, days, name, desc]) => `<div class="ms"><span class="mid">${id}</span> <strong>${name}</strong><div class="mdays">${days}</div><p>${desc}</p></div>`)
-    .join("");
+// Live roadmap: GitHub Issues are the source of truth (closed = shipped).
+// If the GitHub API is unreachable or rate-limited, fall back to the plan in data/features.json.
+async function loadIssueStates() {
+  try {
+    const response = await fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=100`);
+    if (!response.ok) throw new Error(`GitHub API ${response.status}`);
+    const issues = await response.json();
+    const states = {};
+    issues.forEach((issue) => { states[issue.number] = issue.state; });
+    return { states, live: true };
+  } catch (error) {
+    return { states: {}, live: false };
+  }
+}
+
+function renderRoadmap(plan, issueStates) {
+  const isShipped = (issue) => issueStates.states[issue] === "closed";
+  const releases = plan.releases.map((release) => {
+    const features = plan.features.filter((f) => f.release === release.version);
+    const done = release.version === "v0.0.1" || (features.length > 0 && features.every((f) => isShipped(f.issue)));
+    return { ...release, features, done };
+  });
+  const current = releases.find((r) => !r.done);
+  const shipped = releases.filter((r) => r.done);
+  const next = releases.filter((r) => !r.done && r !== current);
+
+  const featureLi = (f) => `<li class="${isShipped(f.issue) ? "is-done" : ""}"><span class="fid">${f.id}</span>
+    <a href="${ISSUE_URL(f.issue)}" target="_blank" rel="noopener">${escapeHtml(f.title)}</a>
+    <span class="fday">Day ${f.day}</span></li>`;
+  const releaseBlock = (r) => `<div class="rel"><div class="rel-head"><span class="rv">${r.version}</span>
+    <strong>${escapeHtml(r.title)}</strong><span class="rdue">${r.done ? "shipped" : "due " + r.due.slice(5)}</span></div>
+    <p class="muted">${escapeHtml(r.summary)}</p>${r.features.length ? `<ul class="flist">${r.features.map(featureLi).join("")}</ul>` : ""}</div>`;
+
+  const column = (title, cls, inner) => `<div class="rm-col ${cls}"><h3>${title}</h3>${inner}</div>`;
+  document.getElementById("roadmap").innerHTML =
+    column("✅ Shipped", "col-shipped", shipped.map(releaseBlock).join("") || `<p class="muted">Nothing yet.</p>`) +
+    column("🚧 Shipping now", "col-now", current ? releaseBlock(current) : `<p class="muted">All planned releases shipped.</p>`) +
+    column("⏭️ Next", "col-next", next.map(releaseBlock).join("") || `<p class="muted">Nothing scheduled.</p>`) +
+    column("💡 Later", "col-later", `<ul class="flist">${plan.later.map((idea) =>
+      `<li><a href="${ISSUE_URL(idea.issue)}" target="_blank" rel="noopener">${escapeHtml(idea.title)}</a><span class="rwhy">${escapeHtml(idea.why)}</span></li>`).join("")}</ul>`);
+
+  const total = plan.features.length;
+  const done = plan.features.filter((f) => isShipped(f.issue)).length;
+  document.getElementById("roadmapStatus").textContent = issueStates.live
+    ? `Live from GitHub Issues: ${done} of ${total} features shipped.`
+    : `Showing the plan (GitHub was unreachable, so live status isn't shown).`;
 }
 
 function resourceItem(r) {
@@ -95,9 +129,11 @@ function renderCurriculum(curriculum, resources) {
         <div class="day-body">
           <div><h4>Learn (in this order)</h4>${learn}</div>
           <div><h4>Build</h4>
+            ${d.ship ? `<div class="ship"><span class="ship-k">Ship today</span><a href="${ISSUE_URL(d.ship.issue)}" target="_blank" rel="noopener">${d.ship.id} ${escapeHtml(d.ship.title)} (#${d.ship.issue})</a><span class="ship-r">→ ${d.ship.release}</span></div>` : ""}
+            ${d.release ? `<div class="ship release"><span class="ship-k">Release day</span><a href="https://github.com/${REPO}/releases" target="_blank" rel="noopener">${d.release.version}: ${escapeHtml(d.release.title)}</a></div>` : ""}
             <div class="task"><b>Topics</b>${d.topics.map(escapeHtml).join(" · ")}</div>
-            <div class="task"><b>Build task (ShipReady)</b>${escapeHtml(d.build)}</div>
-            <div class="task"><b>Deliverable / commit</b>${escapeHtml(d.deliverable)}</div>
+            <div class="task"><b>${d.ship ? "Feature" : "Tasks"}</b>${escapeHtml(d.build)}</div>
+            <div class="task"><b>Shipped when</b>${escapeHtml(d.deliverable)}</div>
             <div class="task"><b>Job hunt slot</b>${escapeHtml(d.job_hunt)}</div>
           </div>
         </div>
@@ -111,7 +147,7 @@ function renderCurriculum(curriculum, resources) {
             <div><div class="lbl">Days</div><div class="days">${first}–${last}</div></div></div>
           <div class="week-content">
             <h3>${escapeHtml(week.title)}</h3>
-            <p class="goal"><b>Milestone:</b> ${escapeHtml(week.milestone)}</p>
+            <p class="goal"><b>Ends with:</b> ${escapeHtml(week.milestone)}</p>
             <p class="goal muted">By day ${last}: ${escapeHtml(days[days.length - 1].deliverable)}</p>
             <div class="pills">${skills.map((s) => `<span class="pill">${escapeHtml(s)}</span>`).join("")}</div>
             ${dayRows}
@@ -133,7 +169,7 @@ function renderCurriculum(curriculum, resources) {
 
   // Schedules
   const schedHtml = Object.entries(curriculum.schedules).map(([name, rows]) =>
-    `<div><h4>${name === "weekday" ? "Mon–Sat (~12 h)" : "Sunday (lighter, ~8 h)"}</h4><table><tbody>${rows.map(([t, a]) => `<tr><td>${t}</td><td>${escapeHtml(a)}</td></tr>`).join("")}</tbody></table></div>`
+    `<div><h4>${name === "weekday" ? "Mon–Sat" : "Sunday (lighter, release day)"}</h4><table><tbody>${rows.map(([t, a]) => `<tr><td>${t}</td><td>${escapeHtml(a)}</td></tr>`).join("")}</tbody></table></div>`
   ).join("");
   document.getElementById("schedules").innerHTML = schedHtml;
 
@@ -179,12 +215,14 @@ function setupTheme() {
 async function main() {
   setupTheme();
   renderSkills();
-  renderMilestones();
   try {
-    const [curriculum, resources] = await Promise.all([
+    const [curriculum, resources, plan, issueStates] = await Promise.all([
       fetch("data/curriculum.json").then((r) => r.json()),
       fetch("data/resources.json").then((r) => r.json()),
+      fetch("data/features.json").then((r) => r.json()),
+      loadIssueStates(),
     ]);
+    renderRoadmap(plan, issueStates);
     renderCurriculum(curriculum, resources);
     renderTracker(curriculum);
   } catch (error) {

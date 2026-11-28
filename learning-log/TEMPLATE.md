@@ -14,8 +14,10 @@
 ## Job hunt today (applications, outreach, replies)
 -
 
-## auttomat.ai today
--
+## Shipped today
+- Feature + issue: F__ (#__)
+- Pull request link:
+- CHANGELOG line:
 
 ## Tomorrow's first task
 -

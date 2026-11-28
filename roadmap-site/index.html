@@ -8,14 +8,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 <header class="topbar">
   <div class="wrap topbar-inner">
     <a href="#top" class="brand">AI&nbsp;Career&nbsp;OS</a>
     <nav class="toplinks" aria-label="Sections">
-      <a href="#roles">Roles</a><a href="#skills">Skills</a><a href="#curriculum">Curriculum</a><a href="#projects">Projects</a><a href="#proof">Proof</a><a href="#progress">Progress</a>
+      <a href="#roles">Roles</a><a href="#skills">Skills</a><a href="#curriculum">Curriculum</a><a href="#projects">Roadmap</a><a href="#proof">Proof</a><a href="#progress">Progress</a>
     </nav>
     <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button>
   </div>
@@ -29,7 +29,7 @@
     <p class="lede">Learn the 13 skills that make up 70% of what 696 real AI-engineering job posts ask for, by building one production-grade open-source project: <strong>ShipReady</strong>, a quality gate that tells you whether a RAG assistant is safe to ship.</p>
     <div class="hero-meta">
       <div><span class="k">Target roles</span><span class="v">AI Solutions Engineer · Forward Deployed Engineer · Applied AI Engineer</span></div>
-      <div><span class="k">Daily</span><span class="v">7–8 h learn + build · 1 h job hunt</span></div>
+      <div><span class="k">Cadence</span><span class="v">1 feature a day · 1 release a week · 1 h job hunt</span></div>
       <div><span class="k">Budget</span><span class="v">Free tiers, ₹0 planned</span></div>
     </div>
   </section>
@@ -98,8 +98,10 @@
   <!-- 5. PROJECTS -->
   <section id="projects" class="wrap section">
     <p class="eyebrow">Learning by building</p>
-    <h2>Projects: the milestone path into ShipReady</h2>
-    <div class="milestones" id="milestones"></div>
+    <h2>ShipReady roadmap: shipped, shipping now, next</h2>
+    <p class="muted">One project, built like a product: <strong>one feature a day, one release a week</strong>. Every feature is a GitHub issue; merging its pull request closes it and moves it to Shipped. <span id="roadmapStatus">Loading live status…</span></p>
+    <p class="source"><a href="https://github.com/aiwithsubh/shipready/blob/main/ROADMAP.md" target="_blank" rel="noopener">ROADMAP.md</a> · <a href="https://github.com/aiwithsubh/shipready/blob/main/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG.md</a> · <a href="https://github.com/aiwithsubh/shipready/releases" target="_blank" rel="noopener">Releases</a> · <a href="https://github.com/aiwithsubh/shipready/milestones" target="_blank" rel="noopener">Milestones</a></p>
+    <div class="roadmap" id="roadmap"></div>
     <h3 class="sub">Market gap: why ShipReady exists</h3>
     <div class="table-scroll">
       <table class="gap">
@@ -123,8 +125,8 @@
       <h2>Final dashboard and links</h2>
       <div class="proof-grid">
         <a class="proof-card" href="https://github.com/aiwithsubh/shipready" target="_blank" rel="noopener"><span class="pk">GitHub</span><span class="pv">aiwithsubh/shipready</span></a>
-        <div class="proof-card pending"><span class="pk">Live API demo</span><span class="pv">Deploys on Day 27</span></div>
-        <div class="proof-card pending"><span class="pk">Ops dashboard</span><span class="pv">Deploys on Day 27</span></div>
+        <div class="proof-card pending"><span class="pk">Live API demo</span><span class="pv">Ships in v0.2.0 (Day 13)</span></div>
+        <div class="proof-card pending"><span class="pk">Ops dashboard</span><span class="pv">Ships in v0.4.0 (Day 27)</span></div>
         <a class="proof-card" href="https://github.com/aiwithsubh/ai-career-os" target="_blank" rel="noopener"><span class="pk">Research + plan</span><span class="pv">aiwithsubh/ai-career-os</span></a>
       </div>
     </div>
@@ -141,6 +143,6 @@
 </main>
 
 <footer class="footer"><div class="wrap">AI Career OS · built in public · content © the author · resources link to their original creators</div></footer>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

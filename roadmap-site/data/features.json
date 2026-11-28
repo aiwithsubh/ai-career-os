@@ -1,0 +1,396 @@
+{
+  "repo": "aiwithsubh/shipready",
+  "note": "Source of truth for the feature plan. scripts/create_shipready_issues.py turns each feature into a GitHub issue and writes its issue number back here. After that, GitHub Issues are the live status: closed = shipped.",
+  "releases": [
+    {
+      "version": "v0.0.1",
+      "title": "Scaffold",
+      "due": "2026-11-29",
+      "summary": "API skeleton, config, tests, CI, Docker. Already shipped."
+    },
+    {
+      "version": "v0.1.0",
+      "title": "Talks to a real LLM",
+      "due": "2026-12-07",
+      "summary": "Load documents, split them into chunks, and call Gemini (with a Groq fallback) reliably, with cost logging."
+    },
+    {
+      "version": "v0.2.0",
+      "title": "Cited answers, live on the internet",
+      "due": "2026-12-14",
+      "summary": "Ask a question, get an answer with citations from the docs, through a public API with rate and cost limits. Start applying with this link."
+    },
+    {
+      "version": "v0.3.0",
+      "title": "The ship-readiness report",
+      "due": "2026-12-21",
+      "summary": "One command runs retrieval, faithfulness, injection and PII checks and writes a SHIP / FIX-FIRST report."
+    },
+    {
+      "version": "v0.4.0",
+      "title": "Production operations",
+      "due": "2026-12-28",
+      "summary": "Every request traced to Postgres, a live ops dashboard, a triage agent and an MCP server."
+    },
+    {
+      "version": "v1.0.0",
+      "title": "Launch",
+      "due": "2026-12-30",
+      "summary": "First fixes requested by real users, system-design notes, launch."
+    }
+  ],
+  "features": [
+    {
+      "id": "F01",
+      "day": 1,
+      "release": "v0.1.0",
+      "title": "GET /version endpoint",
+      "what": "The API reports its version, so anyone can check which release is deployed.",
+      "done_when": [
+        "GET /version returns {\"version\": shipready.__version__}",
+        "A test covers it",
+        "Merged through a pull request (your first issue → branch → PR → merge loop)"
+      ],
+      "issue": 2
+    },
+    {
+      "id": "F02",
+      "day": 2,
+      "release": "v0.1.0",
+      "title": "Split documents into overlapping chunks",
+      "what": "chunk_text(text, size, overlap) splits long text into chunks that overlap, so no answer is cut in half.",
+      "done_when": [
+        "chunk_text() in src/shipready/chunking.py",
+        "3 tests: short text, long text, overlap is correct"
+      ],
+      "issue": 3
+    },
+    {
+      "id": "F03",
+      "day": 3,
+      "release": "v0.1.0",
+      "title": "Load a folder of Markdown documents",
+      "what": "load_documents(folder) reads .md/.txt files into {path, text} records; settings come from .env with a clear error when a key is missing.",
+      "done_when": [
+        "load_documents() returns one record per file and skips other file types",
+        "Missing GEMINI_API_KEY gives a readable error, not a stack trace",
+        "Tests use a temporary folder"
+      ],
+      "issue": 4
+    },
+    {
+      "id": "F04",
+      "day": 4,
+      "release": "v0.1.0",
+      "title": "Real Gemini provider",
+      "what": "GeminiProvider.complete() calls the Gemini free tier and returns the text plus token counts.",
+      "done_when": [
+        "`uv run python -m shipready.llm \"hello\"` prints a real reply",
+        "Token counts are logged",
+        "CI still uses the fake provider (no API key in CI)"
+      ],
+      "issue": 5
+    },
+    {
+      "id": "F05",
+      "day": 5,
+      "release": "v0.1.0",
+      "title": "JSON output, retries and Groq fallback",
+      "what": "generate_json() returns validated JSON; failed calls retry with backoff, then fall back to Groq.",
+      "done_when": [
+        "generate_json() validates against a Pydantic model",
+        "Retry + timeout on errors",
+        "Falls back to Groq when Gemini fails (tested with a fake failing provider)"
+      ],
+      "issue": 6
+    },
+    {
+      "id": "F06",
+      "day": 6,
+      "release": "v0.1.0",
+      "title": "Cost estimate and structured logs per LLM call",
+      "what": "Every LLM call logs provider, model, tokens, latency and an estimated cost in USD.",
+      "done_when": [
+        "LLMResult has cost_usd and latency_ms",
+        "≥6 tests for llm.py pass with the fake provider",
+        "CI green"
+      ],
+      "issue": 7
+    },
+    {
+      "id": "F07",
+      "day": 8,
+      "release": "v0.2.0",
+      "title": "Ingest: embed chunks and save an index",
+      "what": "`shipready ingest <folder>` chunks and embeds documents with Gemini embeddings and saves the index to disk.",
+      "done_when": [
+        "Demo corpus license checked (GitLab Handbook; fallback FastAPI docs, MIT)",
+        "Index of ≥200 chunks saved",
+        "Re-running skips unchanged files"
+      ],
+      "issue": 8
+    },
+    {
+      "id": "F08",
+      "day": 9,
+      "release": "v0.2.0",
+      "title": "Retrieve the top-k relevant chunks",
+      "what": "search(query, k) ranks chunks by cosine similarity (NumPy, no framework).",
+      "done_when": [
+        "search() returns k chunks with scores",
+        "3 tests: a known question returns its known source"
+      ],
+      "issue": 9
+    },
+    {
+      "id": "F09",
+      "day": 10,
+      "release": "v0.2.0",
+      "title": "Grounded answers with citations",
+      "what": "POST /ask answers only from retrieved chunks, cites them, and says 'I don't know' when nothing relevant is found.",
+      "done_when": [
+        "/ask returns answer + cited chunk ids",
+        "Refuses when the best score is below a threshold (tested)",
+        "30-second screen recording of 5 questions"
+      ],
+      "issue": 10
+    },
+    {
+      "id": "F10",
+      "day": 11,
+      "release": "v0.2.0",
+      "title": "POST /ingest endpoint with validation",
+      "what": "Upload documents through the API instead of the command line.",
+      "done_when": [
+        "POST /ingest accepts Markdown/text and rejects other types with 400",
+        "Pydantic models for request and response",
+        "Shows in /docs"
+      ],
+      "issue": 11
+    },
+    {
+      "id": "F11",
+      "day": 12,
+      "release": "v0.2.0",
+      "title": "Rate limit and daily cost cap",
+      "what": "Per-IP rate limit (HTTP 429) and a DAILY_COST_LIMIT_USD guard, so a public demo can't run up a bill.",
+      "done_when": [
+        "Over-limit requests get 429 (tested)",
+        "Calls are refused once today's estimated spend reaches the cap (tested)"
+      ],
+      "issue": 12
+    },
+    {
+      "id": "F12",
+      "day": 13,
+      "release": "v0.2.0",
+      "title": "Deploy the API to Render (public URL)",
+      "what": "The Docker image (with the demo index baked in) runs on Render's free tier.",
+      "done_when": [
+        "Public https://….onrender.com/docs works",
+        "API keys set as Render environment variables, never in git",
+        "README links the live URL"
+      ],
+      "issue": 13
+    },
+    {
+      "id": "F13",
+      "day": 15,
+      "release": "v0.3.0",
+      "title": "Golden set and retrieval eval (hit@k)",
+      "what": "`shipready eval` measures how often the right source is in the top 3 / top 5.",
+      "done_when": [
+        "evals/golden.jsonl with 20 questions + expected sources",
+        "Prints hit@3 and hit@5 for your own bot"
+      ],
+      "issue": 14
+    },
+    {
+      "id": "F14",
+      "day": 16,
+      "release": "v0.3.0",
+      "title": "LLM-as-judge for faithfulness and relevance",
+      "what": "A judge model scores each answer 1–5 with a reason; agreement with your own labels is measured.",
+      "done_when": [
+        "judge.py returns JSON {score, reason}",
+        "10 answers hand-labelled; agreement % printed"
+      ],
+      "issue": 15
+    },
+    {
+      "id": "F15",
+      "day": 17,
+      "release": "v0.3.0",
+      "title": "Synthetic tests and the SHIP / FIX-FIRST report",
+      "what": "Generate extra test questions from the docs and write report.html with scores, failures and a verdict.",
+      "done_when": [
+        "generate_questions(docs, n) works",
+        "One command writes report.html with a SHIP or FIX-FIRST verdict"
+      ],
+      "issue": 16
+    },
+    {
+      "id": "F16",
+      "day": 18,
+      "release": "v0.3.0",
+      "title": "Model-swap comparison",
+      "what": "`shipready compare --model-a X --model-b Y` runs the same eval set on two models and diffs every score.",
+      "done_when": [
+        "Comparison table in the report",
+        "Test cases exportable in promptfoo format"
+      ],
+      "issue": 17
+    },
+    {
+      "id": "F17",
+      "day": 19,
+      "release": "v0.3.0",
+      "title": "Prompt-injection test pack",
+      "what": "≥15 scored injection attacks; the system prompt is hardened and the block rate is in the report.",
+      "done_when": [
+        "evals/injection.jsonl with ≥15 attacks",
+        "% blocked shown in report.html"
+      ],
+      "issue": 18
+    },
+    {
+      "id": "F18",
+      "day": 20,
+      "release": "v0.3.0",
+      "title": "PII redaction before LLM calls and logs",
+      "what": "Emails, phone numbers and ID numbers are masked before they reach the model or the logs.",
+      "done_when": [
+        "pii.py redacts emails, phones and ID patterns",
+        "A test proves no PII reaches logs or the LLM prompt"
+      ],
+      "issue": 19
+    },
+    {
+      "id": "F19",
+      "day": 22,
+      "release": "v0.4.0",
+      "title": "Trace every request",
+      "what": "Each /ask writes a trace: request id, question, retrieved ids, latency, tokens, cost, error.",
+      "done_when": [
+        "traces table in SQLite",
+        "One SQL query shows today's cost and p95 latency"
+      ],
+      "issue": 20
+    },
+    {
+      "id": "F20",
+      "day": 23,
+      "release": "v0.4.0",
+      "title": "Postgres + pgvector on Neon",
+      "what": "Chunks and traces move to Neon's free Postgres, with pgvector for search (SQLite stays as the local fallback).",
+      "done_when": [
+        "App runs against Neon via DATABASE_URL",
+        "Same retrieval results as the NumPy version on the golden set"
+      ],
+      "issue": 21
+    },
+    {
+      "id": "F21",
+      "day": 24,
+      "release": "v0.4.0",
+      "title": "Ops dashboard (Streamlit)",
+      "what": "Requests, latency, token cost, errors and eval scores over time, read from the traces table.",
+      "done_when": [
+        "`streamlit run dashboard/app.py` shows ≥5 charts",
+        "Works against Neon"
+      ],
+      "issue": 22
+    },
+    {
+      "id": "F22",
+      "day": 25,
+      "release": "v0.4.0",
+      "title": "Triage agent for failed eval cases",
+      "what": "An agent with tools (search docs, inspect chunk) proposes a fix for each failed eval case.",
+      "done_when": [
+        "Uses Gemini function calling",
+        "Produces a fix suggestion for ≥3 failed cases"
+      ],
+      "issue": 23
+    },
+    {
+      "id": "F23",
+      "day": 26,
+      "release": "v0.4.0",
+      "title": "MCP server: ask and run_eval tools",
+      "what": "Use ShipReady from Claude or any MCP client.",
+      "done_when": [
+        "mcp_server.py exposes ask and run_eval",
+        "Screenshot of an eval run through an MCP client"
+      ],
+      "issue": 24
+    },
+    {
+      "id": "F24",
+      "day": 27,
+      "release": "v0.4.0",
+      "title": "Deploy the dashboard + docker compose",
+      "what": "Public dashboard on Streamlit Community Cloud; `docker compose up` runs API + dashboard from a fresh clone.",
+      "done_when": [
+        "Public dashboard URL works",
+        "docker compose up works from a fresh clone",
+        "CI builds the image"
+      ],
+      "issue": 25
+    },
+    {
+      "id": "F25",
+      "day": 29,
+      "release": "v1.0.0",
+      "title": "First fixes requested by real users",
+      "what": "Close the top issues opened by people who tried v0.2–v0.4, and write system-design notes on scaling ShipReady.",
+      "done_when": [
+        "≥2 user-feedback issues closed",
+        "docs/system-design.md written"
+      ],
+      "issue": 26
+    }
+  ],
+  "later": [
+    {
+      "title": "Hybrid search (keyword BM25 + vectors) and a reranker",
+      "why": "Better retrieval on exact terms like product codes.",
+      "issue": 27
+    },
+    {
+      "title": "GitHub Action: run ShipReady on every pull request",
+      "why": "Block merges that drop eval scores, the way CI blocks failing tests.",
+      "issue": 28
+    },
+    {
+      "title": "More model providers (Claude, OpenAI, local Ollama)",
+      "why": "Let teams test the model they actually use.",
+      "issue": 29
+    },
+    {
+      "title": "Versioned eval datasets",
+      "why": "Compare scores across weeks without the test set silently changing.",
+      "issue": 30
+    },
+    {
+      "title": "Multi-tenant API keys and per-key usage limits",
+      "why": "Let several teams share one deployment safely.",
+      "issue": 31
+    },
+    {
+      "title": "Slack bot front end",
+      "why": "Most internal assistants live in Slack.",
+      "issue": 32
+    },
+    {
+      "title": "PDF and HTML document ingestion",
+      "why": "Real company docs are rarely only Markdown.",
+      "issue": 33
+    },
+    {
+      "title": "Scheduled nightly eval runs with alerts",
+      "why": "Catch quality drift without anyone remembering to run evals.",
+      "issue": 34
+    }
+  ]
+}

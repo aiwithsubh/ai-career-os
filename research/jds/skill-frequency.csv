@@ -1,0 +1,182 @@
+group,postings_in_group,skill,mentioned_pct,required_pct,nice_to_have_pct
+ALL,696,Customer-facing / communication,70.8,68.5,2.3
+ALL,696,Python,61.4,59.2,2.2
+ALL,696,Product sense / ownership,58.6,55.6,3.0
+ALL,696,APIs / backend services,57.5,53.7,3.7
+ALL,696,AI agents / tool use / MCP,54.5,47.1,7.3
+ALL,696,LLM APIs & prompting,52.7,48.1,4.6
+ALL,696,Evals / testing of AI systems,46.3,41.4,4.9
+ALL,696,Security / privacy / compliance,43.1,39.5,3.6
+ALL,696,Prototyping / shipping fast,41.7,39.1,2.6
+ALL,696,Enterprise integrations (CRM/SSO/etc.),40.4,38.2,2.2
+ALL,696,ML fundamentals / PyTorch,37.8,33.6,4.2
+ALL,696,Distributed systems / scale,37.4,35.1,2.3
+ALL,696,TypeScript/JavaScript,35.2,32.8,2.4
+ALL,696,Travel / on-site with customers,27.0,26.9,0.1
+ALL,696,Go/Rust/Java/C++ (systems lang),26.1,23.7,2.4
+ALL,696,CS degree / fundamentals,25.1,23.3,1.9
+ALL,696,Cloud (AWS/GCP/Azure),24.6,20.5,4.0
+ALL,696,RAG / retrieval / search,23.1,20.1,3.0
+ALL,696,Observability / monitoring,22.7,17.8,4.9
+ALL,696,Model serving / inference,22.3,20.1,2.2
+ALL,696,Data pipelines / ETL,21.8,19.4,2.4
+ALL,696,Startup experience,20.8,14.9,5.9
+ALL,696,CI/CD / DevOps / IaC,17.7,14.1,3.6
+ALL,696,Docker / Kubernetes,15.1,11.8,3.3
+ALL,696,Fine-tuning / training,13.6,11.4,2.3
+ALL,696,Frontend (React etc.),13.2,11.6,1.6
+ALL,696,SQL,11.9,11.2,0.7
+ALL,696,LLM frameworks (LangChain/LlamaIndex/etc.),6.3,4.3,2.0
+AI / Applied AI Engineer,210,Customer-facing / communication,77.1,74.8,2.4
+AI / Applied AI Engineer,210,LLM APIs & prompting,76.2,71.9,4.3
+AI / Applied AI Engineer,210,APIs / backend services,75.2,71.0,4.3
+AI / Applied AI Engineer,210,Evals / testing of AI systems,70.0,61.9,8.1
+AI / Applied AI Engineer,210,Product sense / ownership,68.6,67.6,1.0
+AI / Applied AI Engineer,210,AI agents / tool use / MCP,67.1,61.9,5.2
+AI / Applied AI Engineer,210,Python,65.7,61.4,4.3
+AI / Applied AI Engineer,210,Enterprise integrations (CRM/SSO/etc.),51.4,49.0,2.4
+AI / Applied AI Engineer,210,Security / privacy / compliance,51.4,45.2,6.2
+AI / Applied AI Engineer,210,Prototyping / shipping fast,47.6,43.8,3.8
+AI / Applied AI Engineer,210,ML fundamentals / PyTorch,44.8,36.7,8.1
+AI / Applied AI Engineer,210,TypeScript/JavaScript,41.0,39.0,1.9
+AI / Applied AI Engineer,210,Distributed systems / scale,36.2,31.9,4.3
+AI / Applied AI Engineer,210,RAG / retrieval / search,34.3,32.4,1.9
+AI / Applied AI Engineer,210,Observability / monitoring,32.9,24.8,8.1
+AI / Applied AI Engineer,210,Model serving / inference,26.2,23.8,2.4
+AI / Applied AI Engineer,210,Go/Rust/Java/C++ (systems lang),23.3,23.3,0.0
+AI / Applied AI Engineer,210,CS degree / fundamentals,20.0,16.7,3.3
+AI / Applied AI Engineer,210,Fine-tuning / training,20.0,15.7,4.3
+AI / Applied AI Engineer,210,Travel / on-site with customers,19.0,19.0,0.0
+AI / Applied AI Engineer,210,Startup experience,17.1,12.9,4.3
+AI / Applied AI Engineer,210,Cloud (AWS/GCP/Azure),15.7,11.0,4.8
+AI / Applied AI Engineer,210,CI/CD / DevOps / IaC,14.8,11.0,3.8
+AI / Applied AI Engineer,210,Data pipelines / ETL,12.9,10.0,2.9
+AI / Applied AI Engineer,210,Frontend (React etc.),12.9,10.5,2.4
+AI / Applied AI Engineer,210,LLM frameworks (LangChain/LlamaIndex/etc.),10.5,6.2,4.3
+AI / Applied AI Engineer,210,Docker / Kubernetes,10.0,5.7,4.3
+AI / Applied AI Engineer,210,SQL,9.0,7.6,1.4
+AI Solutions / Deployment Engineer,79,Customer-facing / communication,83.5,82.3,1.3
+AI Solutions / Deployment Engineer,79,Python,65.8,62.0,3.8
+AI Solutions / Deployment Engineer,79,CS degree / fundamentals,64.6,58.2,6.3
+AI Solutions / Deployment Engineer,79,Enterprise integrations (CRM/SSO/etc.),62.0,59.5,2.5
+AI Solutions / Deployment Engineer,79,AI agents / tool use / MCP,55.7,46.8,8.9
+AI Solutions / Deployment Engineer,79,Product sense / ownership,48.1,44.3,3.8
+AI Solutions / Deployment Engineer,79,Prototyping / shipping fast,48.1,44.3,3.8
+AI Solutions / Deployment Engineer,79,Security / privacy / compliance,44.3,39.2,5.1
+AI Solutions / Deployment Engineer,79,APIs / backend services,41.8,34.2,7.6
+AI Solutions / Deployment Engineer,79,SQL,40.5,40.5,0.0
+AI Solutions / Deployment Engineer,79,LLM APIs & prompting,38.0,34.2,3.8
+AI Solutions / Deployment Engineer,79,Cloud (AWS/GCP/Azure),38.0,31.6,6.3
+AI Solutions / Deployment Engineer,79,Distributed systems / scale,32.9,31.6,1.3
+AI Solutions / Deployment Engineer,79,Data pipelines / ETL,31.6,26.6,5.1
+AI Solutions / Deployment Engineer,79,Travel / on-site with customers,29.1,27.8,1.3
+AI Solutions / Deployment Engineer,79,Go/Rust/Java/C++ (systems lang),29.1,24.1,5.1
+AI Solutions / Deployment Engineer,79,ML fundamentals / PyTorch,26.6,19.0,7.6
+AI Solutions / Deployment Engineer,79,CI/CD / DevOps / IaC,15.2,11.4,3.8
+AI Solutions / Deployment Engineer,79,Startup experience,12.7,11.4,1.3
+AI Solutions / Deployment Engineer,79,Evals / testing of AI systems,11.4,10.1,1.3
+AI Solutions / Deployment Engineer,79,Observability / monitoring,11.4,6.3,5.1
+AI Solutions / Deployment Engineer,79,Docker / Kubernetes,11.4,8.9,2.5
+AI Solutions / Deployment Engineer,79,Model serving / inference,10.1,10.1,0.0
+AI Solutions / Deployment Engineer,79,TypeScript/JavaScript,8.9,7.6,1.3
+AI Solutions / Deployment Engineer,79,RAG / retrieval / search,7.6,3.8,3.8
+AI Solutions / Deployment Engineer,79,Fine-tuning / training,3.8,2.5,1.3
+AI Solutions / Deployment Engineer,79,Frontend (React etc.),3.8,3.8,0.0
+AI Solutions / Deployment Engineer,79,LLM frameworks (LangChain/LlamaIndex/etc.),2.5,1.3,1.3
+Forward Deployed Engineer,268,Customer-facing / communication,82.8,79.9,3.0
+Forward Deployed Engineer,268,Product sense / ownership,60.1,56.3,3.7
+Forward Deployed Engineer,268,APIs / backend services,59.3,56.0,3.4
+Forward Deployed Engineer,268,Python,59.0,58.2,0.7
+Forward Deployed Engineer,268,Prototyping / shipping fast,50.4,48.1,2.2
+Forward Deployed Engineer,268,AI agents / tool use / MCP,49.6,42.9,6.7
+Forward Deployed Engineer,268,Security / privacy / compliance,47.0,44.4,2.6
+Forward Deployed Engineer,268,TypeScript/JavaScript,45.1,42.2,3.0
+Forward Deployed Engineer,268,Evals / testing of AI systems,44.8,40.7,4.1
+Forward Deployed Engineer,268,Travel / on-site with customers,44.4,44.4,0.0
+Forward Deployed Engineer,268,LLM APIs & prompting,41.0,37.3,3.7
+Forward Deployed Engineer,268,Enterprise integrations (CRM/SSO/etc.),38.4,36.2,2.2
+Forward Deployed Engineer,268,Distributed systems / scale,35.4,34.7,0.7
+Forward Deployed Engineer,268,ML fundamentals / PyTorch,31.7,31.3,0.4
+Forward Deployed Engineer,268,Data pipelines / ETL,28.7,27.2,1.5
+Forward Deployed Engineer,268,Cloud (AWS/GCP/Azure),28.4,25.0,3.4
+Forward Deployed Engineer,268,Startup experience,28.0,20.1,7.8
+Forward Deployed Engineer,268,CI/CD / DevOps / IaC,23.9,18.7,5.2
+Forward Deployed Engineer,268,Go/Rust/Java/C++ (systems lang),23.1,20.9,2.2
+Forward Deployed Engineer,268,CS degree / fundamentals,22.4,22.0,0.4
+Forward Deployed Engineer,268,RAG / retrieval / search,21.3,17.9,3.4
+Forward Deployed Engineer,268,Frontend (React etc.),19.0,17.9,1.1
+Forward Deployed Engineer,268,Observability / monitoring,16.0,13.1,3.0
+Forward Deployed Engineer,268,Model serving / inference,13.4,13.1,0.4
+Forward Deployed Engineer,268,Docker / Kubernetes,12.7,10.4,2.2
+Forward Deployed Engineer,268,Fine-tuning / training,8.2,7.8,0.4
+Forward Deployed Engineer,268,SQL,7.8,7.5,0.4
+Forward Deployed Engineer,268,LLM frameworks (LangChain/LlamaIndex/etc.),6.3,5.2,1.1
+Founding Engineer (AI),2,Product sense / ownership,100.0,100.0,0.0
+Founding Engineer (AI),2,Enterprise integrations (CRM/SSO/etc.),100.0,100.0,0.0
+Founding Engineer (AI),2,Startup experience,100.0,100.0,0.0
+Founding Engineer (AI),2,APIs / backend services,100.0,100.0,0.0
+Founding Engineer (AI),2,Cloud (AWS/GCP/Azure),50.0,50.0,0.0
+Founding Engineer (AI),2,Data pipelines / ETL,50.0,50.0,0.0
+Founding Engineer (AI),2,ML fundamentals / PyTorch,50.0,50.0,0.0
+Founding Engineer (AI),2,CI/CD / DevOps / IaC,50.0,50.0,0.0
+Founding Engineer (AI),2,Docker / Kubernetes,50.0,50.0,0.0
+Founding Engineer (AI),2,Security / privacy / compliance,50.0,50.0,0.0
+Founding Engineer (AI),2,Customer-facing / communication,50.0,50.0,0.0
+Founding Engineer (AI),2,Prototyping / shipping fast,50.0,50.0,0.0
+Founding Engineer (AI),2,Frontend (React etc.),50.0,50.0,0.0
+LLM / GenAI Engineer,30,LLM APIs & prompting,86.7,80.0,6.7
+LLM / GenAI Engineer,30,Python,73.3,73.3,0.0
+LLM / GenAI Engineer,30,Model serving / inference,70.0,66.7,3.3
+LLM / GenAI Engineer,30,Evals / testing of AI systems,70.0,66.7,3.3
+LLM / GenAI Engineer,30,ML fundamentals / PyTorch,66.7,66.7,0.0
+LLM / GenAI Engineer,30,Customer-facing / communication,63.3,63.3,0.0
+LLM / GenAI Engineer,30,AI agents / tool use / MCP,60.0,50.0,10.0
+LLM / GenAI Engineer,30,Distributed systems / scale,56.7,56.7,0.0
+LLM / GenAI Engineer,30,Observability / monitoring,50.0,46.7,3.3
+LLM / GenAI Engineer,30,Fine-tuning / training,50.0,43.3,6.7
+LLM / GenAI Engineer,30,RAG / retrieval / search,43.3,43.3,0.0
+LLM / GenAI Engineer,30,APIs / backend services,43.3,40.0,3.3
+LLM / GenAI Engineer,30,Cloud (AWS/GCP/Azure),36.7,36.7,0.0
+LLM / GenAI Engineer,30,Security / privacy / compliance,36.7,36.7,0.0
+LLM / GenAI Engineer,30,Data pipelines / ETL,36.7,36.7,0.0
+LLM / GenAI Engineer,30,CS degree / fundamentals,33.3,33.3,0.0
+LLM / GenAI Engineer,30,Product sense / ownership,30.0,30.0,0.0
+LLM / GenAI Engineer,30,TypeScript/JavaScript,30.0,30.0,0.0
+LLM / GenAI Engineer,30,Go/Rust/Java/C++ (systems lang),26.7,26.7,0.0
+LLM / GenAI Engineer,30,Docker / Kubernetes,26.7,26.7,0.0
+LLM / GenAI Engineer,30,Enterprise integrations (CRM/SSO/etc.),20.0,20.0,0.0
+LLM / GenAI Engineer,30,Prototyping / shipping fast,16.7,16.7,0.0
+LLM / GenAI Engineer,30,Travel / on-site with customers,16.7,16.7,0.0
+LLM / GenAI Engineer,30,Startup experience,13.3,10.0,3.3
+LLM / GenAI Engineer,30,SQL,10.0,10.0,0.0
+LLM / GenAI Engineer,30,CI/CD / DevOps / IaC,10.0,10.0,0.0
+LLM / GenAI Engineer,30,LLM frameworks (LangChain/LlamaIndex/etc.),6.7,6.7,0.0
+LLM / GenAI Engineer,30,Frontend (React etc.),6.7,6.7,0.0
+Member of Technical Staff,107,Python,53.3,52.3,0.9
+Member of Technical Staff,107,Product sense / ownership,50.5,44.9,5.6
+Member of Technical Staff,107,Distributed systems / scale,43.0,39.3,3.7
+Member of Technical Staff,107,AI agents / tool use / MCP,40.2,29.0,11.2
+Member of Technical Staff,107,ML fundamentals / PyTorch,39.3,34.6,4.7
+Member of Technical Staff,107,LLM APIs & prompting,38.3,30.8,7.5
+Member of Technical Staff,107,Go/Rust/Java/C++ (systems lang),37.4,30.8,6.5
+Member of Technical Staff,107,Model serving / inference,32.7,25.2,7.5
+Member of Technical Staff,107,APIs / backend services,32.7,31.8,0.9
+Member of Technical Staff,107,Docker / Kubernetes,29.9,24.3,5.6
+Member of Technical Staff,107,Evals / testing of AI systems,23.4,19.6,3.7
+Member of Technical Staff,107,Customer-facing / communication,21.5,19.6,1.9
+Member of Technical Staff,107,Observability / monitoring,20.6,16.8,3.7
+Member of Technical Staff,107,TypeScript/JavaScript,20.6,16.8,3.7
+Member of Technical Staff,107,Cloud (AWS/GCP/Azure),18.7,15.0,3.7
+Member of Technical Staff,107,Security / privacy / compliance,17.8,16.8,0.9
+Member of Technical Staff,107,Startup experience,16.8,8.4,8.4
+Member of Technical Staff,107,RAG / retrieval / search,12.1,7.5,4.7
+Member of Technical Staff,107,Fine-tuning / training,12.1,9.3,2.8
+Member of Technical Staff,107,Enterprise integrations (CRM/SSO/etc.),12.1,10.3,1.9
+Member of Technical Staff,107,CI/CD / DevOps / IaC,11.2,11.2,0.0
+Member of Technical Staff,107,CS degree / fundamentals,11.2,11.2,0.0
+Member of Technical Staff,107,Prototyping / shipping fast,10.3,9.3,0.9
+Member of Technical Staff,107,Data pipelines / ETL,10.3,7.5,2.8
+Member of Technical Staff,107,SQL,7.5,6.5,0.9
+Member of Technical Staff,107,Frontend (React etc.),7.5,4.7,2.8
+Member of Technical Staff,107,LLM frameworks (LangChain/LlamaIndex/etc.),0.9,0.0,0.9
+Member of Technical Staff,107,Travel / on-site with customers,0.9,0.9,0.0

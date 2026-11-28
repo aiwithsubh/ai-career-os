@@ -1,0 +1,67 @@
+# Flagship selection (Phase 3)
+
+Inputs: `research/market-problems.md` (P1–P6), `research/jd-analysis.md` (the 13-skill core), the budget (≤ ₹1,000) and the free tiers verified on 2026-11-29 (see §4).
+
+## 1. Top 3 candidates
+- **C1 ShipReady.** A pre-deployment quality gate for RAG assistants. You give it documents and a few test questions. It builds the RAG bot, auto-generates more test questions, then runs evals: retrieval hit-rate, faithfulness, answer relevance, PII leakage, prompt-injection resistance, and cost/latency. The output is a **ship / don't-ship scorecard**, plus a live operations dashboard. It solves P1 and folds in P3, P4 and P5.
+- **C2 RAG Doctor.** It diagnoses *why* a RAG answer failed (chunking, embedding or query) and suggests a fix. It solves P2.
+- **C3 SafeRAG Gateway.** A proxy in front of any RAG bot that redacts PII and blocks prompt injection, with a test suite. It solves P4.
+
+## 2. Scoring (1–5 each; weighted out of 100)
+| Criterion | Weight | C1 ShipReady | C2 RAG Doctor | C3 SafeRAG |
+|---|---|---|---|---|
+| Real, evidenced market problem (quality = #1 blocker; evals 52% vs observability 89%) | 20 | 5 | 4 | 3 |
+| Maps onto the core skills (Python, APIs, LLM APIs, agents/MCP, evals, security, integrations) | 20 | 5 | 3 | 3 |
+| Realistic for a beginner in 30 days | 20 | 4 | 2 | 4 |
+| RAG is a meaningful component (required) | 10 | 5 | 5 | 3 |
+| Runs on free tiers + ≤ ₹1,000 | 10 | 4 | 4 | 5 |
+| Open-source potential for 100+ stars | 10 | 4 | 3 | 3 |
+| Demoable in 2 minutes | 10 | 5 | 3 | 4 |
+| **Weighted total** | 100 | **92** | 67 | 70 |
+
+(Weighted total = Σ weight × score / 5.)
+
+## 3. Decision: **C1 ShipReady**
+**Problem → solution → why it gets you hired**
+1. **Problem:** enterprises can't prove a RAG assistant is accurate and safe before launch. Quality is the top production blocker (LangChain survey, 32%), and only 52% of teams run evals.
+2. **Solution:** a self-hostable tool that turns *your documents + 10 questions* into an evaluated RAG bot and a one-page ship-readiness report. It includes PII and prompt-injection tests, cost and latency, model-swap regression, and a live dashboard of every operation.
+3. **Why it gets you hired:** it's exactly what an FDE or AI Solutions Engineer does in week one at a customer: deploy RAG on the customer's data, prove it works, show the numbers to a non-technical buyer. It exercises the 7 non-negotiable core skills, and your sales background makes the "report for the buyer" part credible.
+
+**Why not just use promptfoo or Langfuse?** They're excellent *engineer* tools: libraries and self-hosted platforms. ShipReady is opinionated and end-to-end, and its output is a stakeholder-readable verdict. It can export promptfoo-compatible test cases instead of competing with promptfoo. (The gap table is in the flagship README.)
+
+**Demo data:** the **GitLab Handbook**, a large public company handbook (HR, security, engineering policies), so the demo is a realistic "employee policy assistant". The license is to be confirmed on Day 8 before ingesting; if it's unsuitable, fall back to the FastAPI docs (MIT).
+
+## 4. Stack and cost (every free-tier claim fetched 2026-11-29)
+| Need | Choice | Free-tier evidence | Trade-off |
+|---|---|---|---|
+| LLM (answers + judge) | Gemini 2.5 Flash / 3.8 Flash (free tier) | https://ai.google.dev/gemini-api/docs/pricing: input "Free of charge" on the free tier; free-tier content is "used to improve our products" | Demo only; never send private data. Rate limits apply. |
+| Fallback LLM | Groq `openai/gpt-oss-20b` | https://console.groq.com/docs/rate-limits: 30 RPM, 1K RPD, 200K TPD | Low daily cap |
+| Embeddings | Gemini Embedding (free tier) | same pricing page | Same data caveat |
+| Vector store | Week 1: plain NumPy (learn the idea) → Week 3: Postgres + pgvector on **Neon Free** | https://neon.com/pricing: "Free plan" exists | Free plan size limits not captured (`UNVERIFIED`); the demo corpus is small |
+| API server | FastAPI on **Render Free web service** | https://render.com/docs/free: free web services; "spins down" after 15 min idle; ~1 min to wake; 750 free hours/month; ephemeral disk | Cold start of ~1 min, so open it before an interview |
+| Dashboard | Streamlit on **Streamlit Community Cloud** | https://docs.streamlit.io/deploy/streamlit-community-cloud (free hosting for public GitHub repos) | Public repo required |
+| CI | GitHub Actions | Phase 6 check: GitHub's billing docs page (`UNVERIFIED` until then) | none |
+| Roadmap site | GitHub Pages | Phase 6 check: GitHub Pages docs | none |
+| **Not used** | Hugging Face Spaces | https://huggingface.co/docs/hub/spaces-overview: "creating a Space that runs on compute (Gradio or Docker) requires a paid plan" | Would cost money |
+| **Not used** | Render Free Postgres | "expire 30 days after creation" | Would vanish before interviews |
+
+**Planned spend: ₹0.** The ₹1,000 is held as a reserve, used only if free Gemini limits break the live demo (then ~₹500 of paid Gemini Flash credit). Itemised in `VERIFICATION.md`.
+
+## 5. Progressive build: each module feeds the next, nothing is thrown away
+| Module | Days | What you build (into `shipready/`) | Core skills practised |
+|---|---|---|---|
+| M0 Setup | 1–2 | repo, venv/uv, `.env`, first API call, git workflow | Python, Git |
+| M1 LLM client | 3–5 | `llm.py`: one function to call Gemini/Groq, structured JSON output, retries, token + cost logging | LLM APIs, Python, errors |
+| M2 RAG core | 6–10 | `ingest.py` (load → chunk → embed), `retrieve.py` (cosine top-k), `answer.py` (answers with citations) | RAG, embeddings |
+| M3 API service | 11–13 | FastAPI `/ingest` `/ask` `/health`; input validation; rate limit + daily cost cap; every request traced to the DB | APIs, security, distributed basics |
+| M4 Eval engine | 14–18 | golden set, synthetic question generator, retrieval hit@k, LLM-judge faithfulness/relevance, `report.html`, model-swap regression | Evals, prompting |
+| M5 Safety checks | 19–20 | PII detector/redactor, prompt-injection test pack, scores added to the report | Security / guardrails |
+| M6 Agent + MCP | 21–22 | an MCP server exposing `ask` and `run_eval` tools; an agent that triages failed evals | Agents / tool use / MCP |
+| M7 Ship | 23–27 | Postgres/pgvector, Streamlit ops dashboard, Dockerfile, CI, deploy to Render + Streamlit Cloud, README with gap table and deploy guide | Docker, CI/CD, cloud, integration |
+| Launch | 28–30 | demo GIF, launch posts, interview demo script | Communication |
+
+## 6. Distribution plan (aiming for 100+ GitHub stars; a target, not a promise)
+- **README hook:** "Is your RAG bot safe to ship? Point ShipReady at your docs and get a scorecard in 5 minutes." Then a demo GIF above the fold and a one-command quickstart (`docker compose up`).
+- **Launch channels:** LinkedIn build-in-public posts (weekly from Week 1, launch post on Day 28), Show HN, r/LocalLLaMA, r/Rag, r/MachineLearning (weekend self-promo thread), Dev.to article on "How I evaluated a RAG bot before shipping it", and an MCP-server directory listing (M6).
+- **Hooks for stars:** an MCP server, promptfoo-compatible export, and a "test your own bot via API URL" mode, so people can use it without adopting the whole tool.
+- **Honest note:** stars depend on reach. The plan gives the best odds, but 100+ in 30 days is not guaranteed.

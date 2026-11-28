@@ -1,0 +1,89 @@
+"""
+verify_resources.py — check every learning resource link and write roadmap-site/data/resources.json
+
+YouTube: uses the public oEmbed endpoint (returns title + channel only if the video exists and is public),
+         then reads the video length from the watch page.
+Other links: downloads the page; reading time = words / 200 per minute.
+Dead or private links are DROPPED and listed at the end.
+
+Run:  python3 scripts/verify_resources.py
+"""
+import json
+import re
+import sys
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from resource_candidates import CANDIDATES  # noqa: E402
+
+OUT = Path(__file__).resolve().parent.parent / "roadmap-site" / "data" / "resources.json"
+HEADERS = {"User-Agent": "Mozilla/5.0 (resource link checker)"}
+
+
+def fetch(url, timeout=25):
+    request = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        return response.status, response.read().decode("utf-8", errors="ignore")
+
+
+def minutes_label(seconds):
+    minutes = round(seconds / 60)
+    return f"{minutes // 60}h {minutes % 60}m" if minutes >= 60 else f"{minutes} min"
+
+
+def check(candidate):
+    day, url, why, outcome = candidate
+    item = {"day": day, "url": url, "why": why, "after_this_you_can": outcome}
+    try:
+        if "youtube.com/watch" in url:
+            oembed = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(url, safe="")
+            _, body = fetch(oembed)
+            meta = json.loads(body)
+            item.update(type="video", title=meta["title"], channel=meta["author_name"])
+            _, page = fetch(url)
+            match = re.search(r'"lengthSeconds":"(\d+)"', page)
+            item["duration"] = minutes_label(int(match.group(1))) if match else "UNVERIFIED"
+        else:
+            status, page = fetch(url)
+            title = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
+            text = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", page, flags=re.S)
+            words = len(text.split())
+            host = urllib.parse.urlparse(url).netloc.replace("www.", "")
+            is_course = "short-courses" in url or "github.com" in url
+            item.update(type="course" if is_course else "article",
+                        title=re.sub(r"\s+", " ", title.group(1)).strip() if title else url,
+                        channel=host,
+                        duration=("self-paced course" if is_course else f"~{max(3, round(words / 200))} min read"),
+                        http_status=status)
+        item["verified_on"] = date.today().isoformat()
+        item["ok"] = True
+    except Exception as error:  # noqa: BLE001 — we want to report any failure
+        item["ok"] = False
+        item["error"] = str(error)[:120]
+    return item
+
+
+def main():
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(check, CANDIDATES))
+    good = [r for r in results if r["ok"]]
+    bad = [r for r in results if not r["ok"]]
+    for order, item in enumerate(good, 1):
+        item["id"] = f"R{order:03d}"
+        item["order"] = order
+        item.pop("ok")
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(good, indent=1, ensure_ascii=False))
+    for item in good:
+        print(f"{item['id']} D{item['day']:02d} {item['duration']:>18s} | {item['channel'][:22]:22s} | {item['title'][:70]}")
+    print(f"\nVerified {len(good)} / {len(results)}. Dropped {len(bad)}:")
+    for item in bad:
+        print("  DROPPED", item["day"], item["url"], item["error"])
+
+
+if __name__ == "__main__":
+    main()

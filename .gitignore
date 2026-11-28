@@ -1,0 +1,14 @@
+.env
+*.env
+__pycache__/
+.venv/
+.DS_Store
+node_modules/
+research/jds/raw_jobs.json
+research/jds/raw_india_jobs.json
+flagship/shipready/
+
+# Private: personal finances / salary targets. Kept local, read by Claude Code sessions.
+CLAUDE.md
+strategy/role-strategy.md
+.claude/

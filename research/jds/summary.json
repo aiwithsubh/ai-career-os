@@ -1,0 +1,241 @@
+{
+ "raw_matching_postings": 933,
+ "after_relevance_filter": 824,
+ "unique_postings": 696,
+ "companies": 89,
+ "boards_probed_found": 158,
+ "india_postings": 33,
+ "bengaluru_postings": 20,
+ "remote_postings": 245,
+ "remote_open_to_india": 7,
+ "bengaluru_or_remote_india": 26,
+ "with_salary": 289,
+ "early_yes": 28,
+ "early_possible": 248,
+ "by_role": {
+  "AI / Applied AI Engineer": {
+   "count": 210,
+   "early_yes": 2,
+   "early_possible": 83,
+   "senior": 51,
+   "switcher_language": 18,
+   "india": 15,
+   "remote": 77
+  },
+  "AI Solutions / Deployment Engineer": {
+   "count": 79,
+   "early_yes": 2,
+   "early_possible": 10,
+   "senior": 47,
+   "switcher_language": 24,
+   "india": 7,
+   "remote": 25
+  },
+  "Forward Deployed Engineer": {
+   "count": 268,
+   "early_yes": 21,
+   "early_possible": 98,
+   "senior": 62,
+   "switcher_language": 26,
+   "india": 10,
+   "remote": 93
+  },
+  "Founding Engineer (AI)": {
+   "count": 2,
+   "early_yes": 0,
+   "early_possible": 1,
+   "senior": 0,
+   "switcher_language": 0,
+   "india": 0,
+   "remote": 1
+  },
+  "LLM / GenAI Engineer": {
+   "count": 30,
+   "early_yes": 0,
+   "early_possible": 2,
+   "senior": 25,
+   "switcher_language": 1,
+   "india": 0,
+   "remote": 12
+  },
+  "Member of Technical Staff": {
+   "count": 107,
+   "early_yes": 3,
+   "early_possible": 54,
+   "senior": 3,
+   "switcher_language": 7,
+   "india": 1,
+   "remote": 37
+  }
+ },
+ "top_skills_overall": [
+  {
+   "skill": "Customer-facing / communication",
+   "mentioned_pct": 70.8,
+   "required_pct": 68.5,
+   "nice_pct": 2.3
+  },
+  {
+   "skill": "Python",
+   "mentioned_pct": 61.4,
+   "required_pct": 59.2,
+   "nice_pct": 2.2
+  },
+  {
+   "skill": "Product sense / ownership",
+   "mentioned_pct": 58.6,
+   "required_pct": 55.6,
+   "nice_pct": 3.0
+  },
+  {
+   "skill": "APIs / backend services",
+   "mentioned_pct": 57.5,
+   "required_pct": 53.7,
+   "nice_pct": 3.7
+  },
+  {
+   "skill": "AI agents / tool use / MCP",
+   "mentioned_pct": 54.5,
+   "required_pct": 47.1,
+   "nice_pct": 7.3
+  },
+  {
+   "skill": "LLM APIs & prompting",
+   "mentioned_pct": 52.7,
+   "required_pct": 48.1,
+   "nice_pct": 4.6
+  },
+  {
+   "skill": "Evals / testing of AI systems",
+   "mentioned_pct": 46.3,
+   "required_pct": 41.4,
+   "nice_pct": 4.9
+  },
+  {
+   "skill": "Security / privacy / compliance",
+   "mentioned_pct": 43.1,
+   "required_pct": 39.5,
+   "nice_pct": 3.6
+  },
+  {
+   "skill": "Prototyping / shipping fast",
+   "mentioned_pct": 41.7,
+   "required_pct": 39.1,
+   "nice_pct": 2.6
+  },
+  {
+   "skill": "Enterprise integrations (CRM/SSO/etc.)",
+   "mentioned_pct": 40.4,
+   "required_pct": 38.2,
+   "nice_pct": 2.2
+  },
+  {
+   "skill": "ML fundamentals / PyTorch",
+   "mentioned_pct": 37.8,
+   "required_pct": 33.6,
+   "nice_pct": 4.2
+  },
+  {
+   "skill": "Distributed systems / scale",
+   "mentioned_pct": 37.4,
+   "required_pct": 35.1,
+   "nice_pct": 2.3
+  },
+  {
+   "skill": "TypeScript/JavaScript",
+   "mentioned_pct": 35.2,
+   "required_pct": 32.8,
+   "nice_pct": 2.4
+  },
+  {
+   "skill": "Travel / on-site with customers",
+   "mentioned_pct": 27.0,
+   "required_pct": 26.9,
+   "nice_pct": 0.1
+  },
+  {
+   "skill": "Go/Rust/Java/C++ (systems lang)",
+   "mentioned_pct": 26.1,
+   "required_pct": 23.7,
+   "nice_pct": 2.4
+  },
+  {
+   "skill": "CS degree / fundamentals",
+   "mentioned_pct": 25.1,
+   "required_pct": 23.3,
+   "nice_pct": 1.9
+  },
+  {
+   "skill": "Cloud (AWS/GCP/Azure)",
+   "mentioned_pct": 24.6,
+   "required_pct": 20.5,
+   "nice_pct": 4.0
+  },
+  {
+   "skill": "RAG / retrieval / search",
+   "mentioned_pct": 23.1,
+   "required_pct": 20.1,
+   "nice_pct": 3.0
+  },
+  {
+   "skill": "Observability / monitoring",
+   "mentioned_pct": 22.7,
+   "required_pct": 17.8,
+   "nice_pct": 4.9
+  },
+  {
+   "skill": "Model serving / inference",
+   "mentioned_pct": 22.3,
+   "required_pct": 20.1,
+   "nice_pct": 2.2
+  },
+  {
+   "skill": "Data pipelines / ETL",
+   "mentioned_pct": 21.8,
+   "required_pct": 19.4,
+   "nice_pct": 2.4
+  },
+  {
+   "skill": "Startup experience",
+   "mentioned_pct": 20.8,
+   "required_pct": 14.9,
+   "nice_pct": 5.9
+  },
+  {
+   "skill": "CI/CD / DevOps / IaC",
+   "mentioned_pct": 17.7,
+   "required_pct": 14.1,
+   "nice_pct": 3.6
+  },
+  {
+   "skill": "Docker / Kubernetes",
+   "mentioned_pct": 15.1,
+   "required_pct": 11.8,
+   "nice_pct": 3.3
+  },
+  {
+   "skill": "Fine-tuning / training",
+   "mentioned_pct": 13.6,
+   "required_pct": 11.4,
+   "nice_pct": 2.3
+  },
+  {
+   "skill": "Frontend (React etc.)",
+   "mentioned_pct": 13.2,
+   "required_pct": 11.6,
+   "nice_pct": 1.6
+  },
+  {
+   "skill": "SQL",
+   "mentioned_pct": 11.9,
+   "required_pct": 11.2,
+   "nice_pct": 0.7
+  },
+  {
+   "skill": "LLM frameworks (LangChain/LlamaIndex/etc.)",
+   "mentioned_pct": 6.3,
+   "required_pct": 4.3,
+   "nice_pct": 2.0
+  }
+ ]
+}

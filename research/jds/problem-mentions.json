@@ -1,0 +1,92 @@
+[
+ [
+  "LLM evaluation / evals",
+  186,
+  26.7,
+  [
+   "https://jobs.ashbyhq.com/Abridge/03a3231f-8361-405e-87a6-192d710ca912",
+   "https://jobs.ashbyhq.com/Abridge/19598f60-fead-402a-b41e-b8bd9a2ff05d",
+   "https://job-boards.greenhouse.io/anthropic/jobs/5450798008"
+  ]
+ ],
+ [
+  "Hallucination / accuracy / grounding",
+  83,
+  11.9,
+  [
+   "https://job-boards.greenhouse.io/anthropic/jobs/5445760008",
+   "https://job-boards.greenhouse.io/anthropic/jobs/5454650008",
+   "https://job-boards.greenhouse.io/anthropic/jobs/5454673008"
+  ]
+ ],
+ [
+  "RAG / retrieval quality",
+  164,
+  23.6,
+  [
+   "https://jobs.ashbyhq.com/Abridge/19598f60-fead-402a-b41e-b8bd9a2ff05d",
+   "https://job-boards.greenhouse.io/celonis/jobs/7765659003?gh_jid=7765659003",
+   "https://job-boards.greenhouse.io/celonis/jobs/8204700003?gh_jid=8204700003"
+  ]
+ ],
+ [
+  "Agent reliability / production agents",
+  455,
+  65.4,
+  [
+   "https://jobs.ashbyhq.com/Abridge/c7f09dee-07ca-444f-803d-961e7f88056b",
+   "https://jobs.ashbyhq.com/Abridge/19598f60-fead-402a-b41e-b8bd9a2ff05d",
+   "https://job-boards.greenhouse.io/anthropic/jobs/5450798008"
+  ]
+ ],
+ [
+  "Observability / tracing / debugging",
+  218,
+  31.3,
+  [
+   "https://jobs.ashbyhq.com/amplitude/326944c1-7623-4ae4-bd92-fc0cc5b8b503",
+   "https://job-boards.greenhouse.io/anthropic/jobs/5390966008",
+   "https://jobs.ashbyhq.com/anyscale/503a08c2-80b1-4968-8dcf-06380453bcdb"
+  ]
+ ],
+ [
+  "Cost / latency optimisation",
+  203,
+  29.2,
+  [
+   "https://jobs.ashbyhq.com/Abridge/c7f09dee-07ca-444f-803d-961e7f88056b",
+   "https://jobs.ashbyhq.com/Abridge/19598f60-fead-402a-b41e-b8bd9a2ff05d",
+   "https://jobs.ashbyhq.com/amplitude/326944c1-7623-4ae4-bd92-fc0cc5b8b503"
+  ]
+ ],
+ [
+  "Prompt / model regression testing",
+  47,
+  6.8,
+  [
+   "https://job-boards.greenhouse.io/anthropic/jobs/5483945008",
+   "https://job-boards.greenhouse.io/anthropic/jobs/5390966008",
+   "https://jobs.ashbyhq.com/claylabs/5e07db20-d96a-4dff-b7d3-3bf1cdde6fc1"
+  ]
+ ],
+ [
+  "Security / PII / guardrails",
+  113,
+  16.2,
+  [
+   "https://job-boards.greenhouse.io/assemblyai/jobs/4752670005",
+   "https://jobs.ashbyhq.com/baseten/b13ec426-d09d-4122-8112-cf25adbd7d60",
+   "https://job-boards.greenhouse.io/celonis/jobs/7765659003?gh_jid=7765659003"
+  ]
+ ],
+ [
+  "Enterprise integration / deployment",
+  458,
+  65.8,
+  [
+   "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2",
+   "https://jobs.ashbyhq.com/Abridge/c7f09dee-07ca-444f-803d-961e7f88056b",
+   "https://jobs.ashbyhq.com/Abridge/03a3231f-8361-405e-87a6-192d710ca912"
+  ]
+ ]
+]

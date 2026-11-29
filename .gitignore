@@ -12,4 +12,5 @@ flagship/shipready-archive/
 # Private: personal finances / salary targets. Kept local, read by Claude Code sessions.
 CLAUDE.md
 strategy/role-strategy.md
+interviews/
 .claude/

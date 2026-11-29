@@ -78,18 +78,18 @@
       "day": 1,
       "week": 1,
       "type": "build",
-      "goal": "Dev setup, Python reactivated, and your project skeleton",
+      "goal": "Dev setup, Python reactivated, your project created",
       "topics": [
         "Python basics: variables, if/else, loops, functions",
         "Git: commit, push, branch, pull request",
-        "uv + VS Code setup"
+        "uv projects, pytest, ruff"
       ],
-      "build": "Set up the project yourself: pyproject.toml with uv, a FastAPI app answering GET /health and GET /version, and your first tests. This is the foundation every later feature plugs into. Done when: `uv run uvicorn shipready.api:app` serves /health → {\"status\": \"ok\"} and /version → {\"version\": shipready.__version__}; 2 tests pass with `uv run pytest`; `uv run ruff check .` is clean; CI goes green on your first pull request (your first issue → branch → PR → merge loop).",
+      "build": "Create the project yourself with uv: a `shipready` package with a version number and a small text helper (word and character counts) with tests. Every later feature plugs into this structure, and CI checks it on every pull request. Done when: `uv init --package` project with `src/shipready/__init__.py` holding __version__; text_stats(text) returns word and character counts; 2 tests pass with `uv run pytest`; `uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop).",
       "deliverable": "First commit of the starter files, then a PR that closes #1 (F01); learning-log/day-01.md",
       "job_hunt": "Apply to Celonis Galaxy Graduate Program (Bangalore). Set up the application tracker.",
       "ship": {
         "id": "F01",
-        "title": "Project skeleton: FastAPI app with /health and /version",
+        "title": "Project setup: a uv package with tests and a clean lint",
         "issue": 1,
         "release": "v0.1.0"
       }
@@ -118,12 +118,12 @@
       "day": 3,
       "week": 1,
       "type": "build",
-      "goal": "Talk to web APIs from Python",
+      "goal": "Files, errors and settings",
       "topics": [
-        "JSON",
-        "HTTP requests, status codes",
-        "Virtual environments with uv",
-        ".env secrets"
+        "Exceptions: try/except, raise",
+        "Reading files and folders",
+        "Secrets in .env",
+        "Tests with temporary folders"
       ],
       "build": "load_documents(folder) reads .md/.txt files into {path, text} records; settings come from .env with a clear error when a key is missing. Done when: load_documents() returns one record per file and skips other file types; Missing GEMINI_API_KEY gives a readable error, not a stack trace; Tests use a temporary folder.",
       "deliverable": "PR merged that closes #3 (F03); CHANGELOG line added; learning-log/day-03.md",
@@ -145,12 +145,12 @@
         "Why LLMs hallucinate",
         "Gemini API (free tier)"
       ],
-      "build": "GeminiProvider.complete() calls the Gemini free tier and returns the text plus token counts. Done when: `uv run python -m shipready.llm \"hello\"` prints a real reply; Token counts are logged; CI still uses the fake provider (no API key in CI).",
+      "build": "generate(prompt) calls the Gemini free tier and returns a dictionary with the reply text and token counts. A provider setting (from .env) switches to a built-in fake reply, so tests and CI never need an API key. Done when: `uv run python scripts/ask.py` asks for a question with input() and prints Gemini's reply; Token counts are printed; generate(prompt, provider=\"fake\") returns a fixed reply without calling the internet (tested).",
       "deliverable": "PR merged that closes #4 (F04); CHANGELOG line added; learning-log/day-04.md",
       "job_hunt": "1 application + 3 outreach",
       "ship": {
         "id": "F04",
-        "title": "Real Gemini provider",
+        "title": "First real LLM call with Gemini",
         "issue": 4,
         "release": "v0.1.0"
       }
@@ -162,10 +162,10 @@
       "goal": "Reliable prompts and JSON outputs",
       "topics": [
         "System prompts, few-shot",
-        "Structured / JSON output",
-        "Retries and timeouts"
+        "JSON and structured output with Pydantic",
+        "Retries and fallback to Groq"
       ],
-      "build": "generate_json() returns validated JSON; failed calls retry with backoff, then fall back to Groq. Done when: generate_json() validates against a Pydantic model; Retry + timeout on errors; Falls back to Groq when Gemini fails (tested with a fake failing provider).",
+      "build": "generate_json() returns JSON validated by a Pydantic model; a failed call is retried with a short wait (try/except + time.sleep), then falls back to Groq. Done when: generate_json() validates the reply against a Pydantic model (as in Gemini's structured-output guide); Retries up to 3 times with a growing wait, then calls Groq; A test uses a fake provider that always raises an error and checks that the fallback is used.",
       "deliverable": "PR merged that closes #5 (F05); CHANGELOG line added; learning-log/day-05.md",
       "job_hunt": "1 application + 3 outreach",
       "ship": {
@@ -179,13 +179,14 @@
       "day": 6,
       "week": 1,
       "type": "build",
-      "goal": "Tests and logging like production code",
+      "goal": "Tests, logging, cost and libraries",
       "topics": [
-        "pytest basics, fakes/mocks",
+        "pytest",
         "Python logging",
-        "Cost tracking per call"
+        "Cost per call from token prices",
+        "Modules and sys.argv"
       ],
-      "build": "Every LLM call logs provider, model, tokens, latency and an estimated cost in USD. Done when: LLMResult has cost_usd and latency_ms; ≥6 tests for llm.py pass with the fake provider; CI green.",
+      "build": "Every LLM call logs provider, model, tokens, latency and an estimated cost in USD, using Gemini's published prices. Done when: The result dictionary includes cost_usd and latency_ms; estimate_cost(input_tokens, output_tokens) is tested against hand-calculated values; ≥6 tests for the LLM code pass with the fake provider; CI green.",
       "deliverable": "PR merged that closes #6 (F06); CHANGELOG line added; learning-log/day-06.md",
       "job_hunt": "1 application + 3 outreach",
       "ship": {
@@ -221,7 +222,7 @@
         "Chunking strategies",
         "Gemini embeddings API"
       ],
-      "build": "`shipready ingest <folder>` chunks and embeds documents with Gemini embeddings and saves the index to disk. Done when: Demo corpus license checked (GitLab Handbook; fallback FastAPI docs, MIT); Index of ≥200 chunks saved; Re-running skips unchanged files.",
+      "build": "`uv run python scripts/ingest.py <folder>` chunks and embeds documents with Gemini embeddings and saves the index to a JSON file. Done when: Demo corpus license checked (GitLab Handbook; fallback FastAPI docs, MIT); Folder path read from the command line with sys.argv; Index of ≥200 chunks saved as JSON and loaded back correctly (tested).",
       "deliverable": "PR merged that closes #7 (F07); CHANGELOG line added; learning-log/day-08.md",
       "job_hunt": "2 applications + 3 outreach",
       "ship": {
@@ -241,7 +242,7 @@
         "Cosine similarity",
         "Top-k retrieval"
       ],
-      "build": "search(query, k) ranks chunks by cosine similarity (NumPy, no framework). Done when: search() returns k chunks with scores; 3 tests: a known question returns its known source.",
+      "build": "search(query, k) ranks chunks by cosine similarity, written in plain Python so you understand exactly what a vector search does. (On Day 23, Postgres + pgvector takes over the same job at scale, and you'll check both give the same answers.) Done when: cosine_similarity(a, b) tested on vectors you can work out by hand; search() returns the top k chunks with scores; 3 tests: a known question returns its known source.",
       "deliverable": "PR merged that closes #8 (F08); CHANGELOG line added; learning-log/day-09.md",
       "job_hunt": "2 applications + 3 outreach",
       "ship": {
@@ -255,18 +256,19 @@
       "day": 10,
       "week": 2,
       "type": "build",
-      "goal": "Grounded answers with citations",
+      "goal": "Your first API, with grounded answers",
       "topics": [
-        "Grounding prompts",
-        "Citations",
-        "Saying 'I don't know'"
+        "FastAPI routes and auto docs",
+        "Grounding prompts and citations",
+        "Saying 'I don't know'",
+        "Testing endpoints with TestClient"
       ],
-      "build": "POST /ask answers only from retrieved chunks, cites them, and says 'I don't know' when nothing relevant is found. Done when: /ask returns answer + cited chunk ids; Refuses when the best score is below a threshold (tested); 30-second screen recording of 5 questions.",
+      "build": "Create the FastAPI app. POST /ask answers only from retrieved chunks, cites them, and says 'I don't know' when nothing relevant is found. Done when: `uv run uvicorn shipready.api:app` serves /health, /version and /ask, all visible in /docs; /ask returns answer + cited chunk ids and refuses when the best score is below a threshold; Tests use FastAPI's TestClient; 30-second screen recording of 5 questions.",
       "deliverable": "PR merged that closes #9 (F09); CHANGELOG line added; learning-log/day-10.md",
       "job_hunt": "2 applications + 3 outreach",
       "ship": {
         "id": "F09",
-        "title": "Grounded answers with citations",
+        "title": "Your API: /health, /version and grounded answers on /ask",
         "issue": 9,
         "release": "v0.2.0"
       }
@@ -277,11 +279,11 @@
       "type": "build",
       "goal": "Pull a customer's docs from Notion",
       "topics": [
-        "HTTP methods, REST",
-        "Calling a third-party API with a token",
+        "HTTP methods, REST, status codes",
+        "Calling an API with requests and a token",
         "Notion API: pages and blocks"
       ],
-      "build": "Pull a customer's pages from a Notion workspace (with a read-only integration token) instead of asking them to export files. Real teams keep their knowledge in tools like Notion, not in Markdown folders. Done when: `shipready ingest --notion <page-id>` imports a page and its sub-pages as documents; Token read from NOTION_TOKEN in .env, never committed; Test uses a recorded fake Notion response (no network in CI).",
+      "build": "Pull a customer's pages from a Notion workspace (with a read-only integration token) instead of asking them to export files. Real teams keep their knowledge in tools like Notion, not in Markdown folders. Done when: `uv run python scripts/ingest.py --notion <page-id>` imports a page and its sub-pages as documents; Token read from NOTION_TOKEN in .env, never committed; A test turns a saved Notion API response (a JSON file in tests/) into documents, with no network.",
       "deliverable": "PR merged that closes #10 (F10); CHANGELOG line added; learning-log/day-11.md",
       "job_hunt": "2 applications + 3 outreach",
       "ship": {
@@ -318,7 +320,7 @@
       "type": "build",
       "goal": "Ship it: your API on a public URL",
       "topics": [
-        "Docker images and containers",
+        "Writing a Dockerfile for FastAPI",
         "Render free web service",
         "Env vars and secrets in the cloud"
       ],
@@ -399,7 +401,7 @@
         "Synthetic test generation",
         "Writing for a non-technical buyer"
       ],
-      "build": "Generate extra test questions from the docs, then write two outputs from one run: report.html for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Done when: generate_questions(docs, n) works; One command writes report.html and go-live-brief.md; The brief fits on one page and uses no jargon (have a non-engineer read it).",
+      "build": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 24. Done when: generate_questions(docs, n) works; One command writes report.md and go-live-brief.md; The brief fits on one page and uses no jargon (have a non-engineer read it).",
       "deliverable": "PR merged that closes #15 (F15); CHANGELOG line added; learning-log/day-17.md",
       "job_hunt": "3 applications + 4 outreach",
       "ship": {
@@ -439,7 +441,7 @@
         "Prompt injection",
         "Defense in depth"
       ],
-      "build": "≥15 scored injection attacks; the system prompt is hardened and the block rate is in the report. Done when: evals/injection.jsonl with ≥15 attacks; % blocked shown in report.html.",
+      "build": "≥15 scored injection attacks; the system prompt is hardened and the block rate is in the report. Done when: evals/injection.jsonl with ≥15 attacks; % blocked shown in report.md.",
       "deliverable": "PR merged that closes #17 (F17); CHANGELOG line added; learning-log/day-19.md",
       "job_hunt": "3 applications + 4 outreach",
       "ship": {
@@ -455,6 +457,7 @@
       "type": "build",
       "goal": "PII guardrails",
       "topics": [
+        "Regular expressions",
         "PII detection/redaction",
         "Logging hygiene"
       ],
@@ -495,7 +498,7 @@
         "SQLite from Python",
         "Request tracing"
       ],
-      "build": "Each /ask writes a trace: request id, question, retrieved ids, latency, tokens, cost, error. Done when: traces table in SQLite; One SQL query shows today's cost and p95 latency.",
+      "build": "Each /ask writes a trace: request id, question, retrieved ids, latency, tokens, cost, error. Done when: traces table in SQLite; SQL query shows today's request count and cost; p95 latency computed in Python from the latency column.",
       "deliverable": "PR merged that closes #19 (F19); CHANGELOG line added; learning-log/day-22.md",
       "job_hunt": "3 applications + 4 outreach",
       "ship": {
@@ -511,7 +514,8 @@
       "type": "build",
       "goal": "Real database: Postgres + pgvector",
       "topics": [
-        "Postgres + pgvector on Neon Free"
+        "Postgres from Python (psycopg)",
+        "pgvector on Neon Free"
       ],
       "build": "Chunks and traces move to Neon's free Postgres, with pgvector for search (SQLite stays as the local fallback). Done when: App runs against Neon via DATABASE_URL; Same retrieval results as the NumPy version on the golden set.",
       "deliverable": "PR merged that closes #20 (F20); CHANGELOG line added; learning-log/day-23.md",
@@ -532,7 +536,7 @@
         "Streamlit",
         "Charts from SQL"
       ],
-      "build": "Requests, latency, token cost, errors and eval scores over time, read from the traces table. Done when: `streamlit run dashboard/app.py` shows ≥5 charts; Works against Neon.",
+      "build": "Requests, latency, token cost, errors and eval scores over time, read from the traces table. Done when: `streamlit run dashboard/app.py` shows ≥5 charts (requests, latency, cost, errors, eval scores); An 'Eval report' page shows the latest report.md and go-live brief; Works against Neon.",
       "deliverable": "PR merged that closes #21 (F21); CHANGELOG line added; learning-log/day-24.md",
       "job_hunt": "3 applications + 4 outreach",
       "ship": {
@@ -585,11 +589,11 @@
       "type": "build",
       "goal": "Deploy the dashboard; docker compose; CI",
       "topics": [
-        "docker compose",
+        "Docker Compose",
         "GitHub Actions",
         "Streamlit Community Cloud"
       ],
-      "build": "Public dashboard on Streamlit Community Cloud; `docker compose up` runs API + dashboard from a fresh clone. Done when: Public dashboard URL works; docker compose up works from a fresh clone; CI builds the image.",
+      "build": "Public dashboard on Streamlit Community Cloud; `docker compose up` runs API + dashboard from a fresh clone. Done when: Public dashboard URL works (Streamlit Community Cloud); `docker compose up` starts API + dashboard from a fresh clone; CI builds the image.",
       "deliverable": "PR merged that closes #24 (F24); CHANGELOG line added; learning-log/day-27.md",
       "job_hunt": "3 applications + 4 outreach",
       "ship": {

@@ -54,8 +54,8 @@ Every feature is a GitHub issue in a release milestone on aiwithsubh/shipready. 
 
 | Release | Due | Features (one per day) | Core skills practised |
 |---|---|---|---|
-| v0.1.0 Talks to a real LLM | Day 7 | F01 project skeleton (FastAPI /health + /version, tests, CI) · F02 chunking · F03 document loader · F04 Gemini · F05 JSON + retries + Groq fallback · F06 cost logging | Python, LLM APIs, testing |
-| v0.2.0 Cited answers, live | Day 14 | F07 ingest + embeddings · F08 retrieval · F09 cited answers · F10 Notion ingestion · F11 rate limit + cost cap · F12 deploy to Render | RAG, APIs, integrations, security, cloud |
+| v0.1.0 Talks to a real LLM | Day 7 | F01 project setup (uv package, tests, lint, CI) · F02 chunking · F03 document loader · F04 Gemini · F05 JSON + retries + Groq fallback · F06 cost logging | Python, LLM APIs, testing |
+| v0.2.0 Cited answers, live | Day 14 | F07 ingest + embeddings · F08 retrieval · F09 FastAPI app + cited answers · F10 Notion ingestion · F11 rate limit + cost cap · F12 deploy to Render | RAG, APIs, integrations, security, cloud |
 | v0.3.0 Ship-readiness report | Day 21 | F13 hit@k · F14 LLM judge · F15 report + one-page go-live brief · F16 customer pilot demo · F17 injection pack · F18 PII redaction | Evals, guardrails, customer communication |
 | v0.4.0 Production operations | Day 28 | F19 traces · F20 Postgres + pgvector · F21 dashboard · F22 triage agent · F23 MCP server · F24 dashboard deploy + compose | SQL, agents, MCP, Docker, CI/CD |
 | v1.0.0 Launch | Day 30 | F25 first fixes requested by real users + system-design notes | Customer feedback, communication |

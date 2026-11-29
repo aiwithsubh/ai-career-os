@@ -56,11 +56,13 @@ Every feature is a GitHub issue in a release milestone on aiwithsubh/shipready. 
 |---|---|---|---|
 | v0.0.1 Scaffold | ✅ 2026-11-29 | API skeleton, config, tests, CI, Docker | Python, Git, CI |
 | v0.1.0 Talks to a real LLM | Day 7 | F01 /version · F02 chunking · F03 document loader · F04 Gemini · F05 JSON + retries + Groq fallback · F06 cost logging | Python, LLM APIs, testing |
-| v0.2.0 Cited answers, live | Day 14 | F07 ingest + embeddings · F08 retrieval · F09 cited answers · F10 /ingest · F11 rate limit + cost cap · F12 deploy to Render | RAG, APIs, security, cloud |
-| v0.3.0 Ship-readiness report | Day 21 | F13 hit@k · F14 LLM judge · F15 synthetic tests + report · F16 model-swap compare · F17 injection pack · F18 PII redaction | Evals, guardrails |
+| v0.2.0 Cited answers, live | Day 14 | F07 ingest + embeddings · F08 retrieval · F09 cited answers · F10 Notion ingestion · F11 rate limit + cost cap · F12 deploy to Render | RAG, APIs, integrations, security, cloud |
+| v0.3.0 Ship-readiness report | Day 21 | F13 hit@k · F14 LLM judge · F15 report + one-page go-live brief · F16 customer pilot demo · F17 injection pack · F18 PII redaction | Evals, guardrails, customer communication |
 | v0.4.0 Production operations | Day 28 | F19 traces · F20 Postgres + pgvector · F21 dashboard · F22 triage agent · F23 MCP server · F24 dashboard deploy + compose | SQL, agents, MCP, Docker, CI/CD |
 | v1.0.0 Launch | Day 30 | F25 first fixes requested by real users + system-design notes | Customer feedback, communication |
-| Later | after Dec 30 | Hybrid search + reranker, PR-check GitHub Action, more providers, versioned eval sets, multi-tenant keys, Slack bot, PDF ingestion, nightly evals | (labelled `later` on GitHub) |
+| Later | after Dec 30 | Model-swap comparison, hybrid search + reranker, PR-check GitHub Action, more providers, versioned eval sets, multi-tenant keys, Slack bot, PDF ingestion, nightly evals | (labelled `later` on GitHub) |
+
+**Reframed 2026-11-29 as a pilot-to-production kit.** Evals are asked for in 70% of Applied AI and 45% of FDE posts but only 11% of Solutions Engineer posts, which ask for demos (81%), enterprise integrations (62%) and proofs of concept (43%) (our 696-post data, `research/market-problems.md`, validation section). So F10 became Notion ingestion, F16 a customer pilot demo, F15 adds a buyer go-live brief, and model-swap comparison moved to Later.
 
 **Why it changed:** a live public API by Day 13, not Day 27, so applications from Week 2 carry a working link. A weekly tagged release with notes and a demo is the unit a reviewer actually reads; the daily issue/PR trail shows how the work happens. Daily ships must be real changes: recruiters discount padded contribution graphs ([kairne.dev](https://www.kairne.dev/blog/github-contribution-graph-recruiters)).
 

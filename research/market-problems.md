@@ -45,3 +45,28 @@
 - The evidence points to **P1 (evaluation / ship-readiness of RAG and agents) as the core**, with P3, P4 and P5 folded in as features.
 - It's the problem that is (a) most cited as the blocker, (b) least adopted, so there's a real gap, (c) most aligned with the top JD skills, and (d) RAG-centric by nature.
 - The crowded parts (observability dashboards, model gateways) should be *used* (Langfuse-style traces, LiteLLM-style routing ideas), not rebuilt as the headline.
+
+## Validation (2026-11-29): does the market reward this problem, and for which roles?
+
+### Is the problem real and paid for?
+- **Pilots rarely reach production.** MIT NANDA, *The GenAI Divide* (July 2025): of organizations evaluating enterprise AI tools, 60% evaluated, 20% reached a pilot, **5% reached production**; 95% saw no measurable return on $30–40B of spend. Fetched: https://valtao.com/wp-content/uploads/2025/11/Rapport-MIT.pdf
+- **Eval and security testing is being bought.** OpenAI acquired Promptfoo (March 2026), calling evaluation, security and compliance "foundational requirements"; Promptfoo is used by more than 25% of the Fortune 500. Fetched: https://openai.com/index/openai-to-acquire-promptfoo/
+- **Eval platforms are funded.** Braintrust: $121.1M raised, Series B, 185 employees (updated Nov 10, 2026). Fetched: https://research.contrary.com/company/braintrust
+- `UNVERIFIED` (search snippets only; pages blocked automated fetch): Gartner, at least 30% of GenAI projects abandoned after proof of concept by end-2025 (July 2024 press release), and a 2026 Gartner article saying the figure reached 50%. Braintrust at an $800M valuation (Axios). Dynatrace acquiring Arize for $915M (Contrary snippet).
+
+### Which roles reward it? (re-run on our 696 postings)
+| Role | n | "Evals" skill tagged | Word "eval" in text | Top asks |
+|---|---|---|---|---|
+| AI / Applied AI Engineer | 210 | 70% | 49% | production 60%, demo 59%, POC 54%, RAG 36%, guardrails 17% |
+| Forward Deployed Engineer | 268 | 45% | 22% | POC/pilot 49%, demo 48%, "into production" 42% |
+| AI Solutions / Deployment Engineer | 79 | 11% | 13% | **demo 81%**, customer-facing 84%, enterprise integrations 62%, agents 56%, POC 43% |
+
+Method: skill tags from `scripts/analyze_jds.py`; text shares are regex matches over the full posting text (`raw_jobs.json`, git-ignored).
+
+### Does it stand out?
+- GitHub repository search (2026-11-29): "rag chatbot" 71,024 repos; "rag evaluation" 19,701; "rag quality gate" 464. A crude keyword count, but the plain RAG chatbot is clearly the crowded option.
+- Scaler's RAG-project hiring guide describes the tutorial PDF chatbot as something hiring managers have "seen fifty times" and puts evaluation, tracing, guardrails and cost control at the advanced level. Fetched: https://www.scaler.com/topics/rag-projects/
+- Not unique as a product: promptfoo (27.8k stars), opik (23.5k), ragas (16.5k). Position ShipReady as proof of the deployment skill, not as a competing eval tool.
+
+### Decision
+Keep the problem; reframe ShipReady as a **pilot-to-production kit** ("is this assistant ready to go live for this customer?") so it also serves Solutions Engineer asks. Changes: F10 Notion ingestion (integrations), F15 adds a one-page buyer go-live brief (customer-facing), F16 customer pilot demo (demo, POC). Model-swap comparison moved to Later.

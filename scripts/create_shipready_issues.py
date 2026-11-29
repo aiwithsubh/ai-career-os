@@ -1,7 +1,8 @@
 """One-time setup: turn roadmap-site/data/features.json into GitHub labels, milestones and issues
 on aiwithsubh/shipready, then write each issue number back into features.json.
 
-Safe to re-run: existing labels, milestones and issues (matched by title) are reused, not duplicated.
+Safe to re-run, and also the way to push edits: labels and milestones are reused, issues that already
+have a number in features.json get their title, body and milestone updated, and new items are created.
 Needs the GitHub CLI (`gh`) logged in.
 """
 
@@ -46,6 +47,10 @@ def main():
     # 2. Milestones, one per release
     milestones = {m["title"]: m for m in gh("api", f"repos/{repo}/milestones?state=all&per_page=100")}
     for release in plan["releases"]:
+        description = f"{release['title']}. {release['summary']}"
+        if release["version"] in milestones and milestones[release["version"]]["description"] != description:
+            number = milestones[release["version"]]["number"]
+            gh("api", f"repos/{repo}/milestones/{number}", "--method", "PATCH", input_json={"description": description})
         if release["version"] not in milestones:
             milestones[release["version"]] = gh("api", f"repos/{repo}/milestones", "--method", "POST", input_json={
                 "title": release["version"],
@@ -55,14 +60,23 @@ def main():
     print("milestones ok")
 
     # 3. Issues (matched by title so a re-run doesn't duplicate)
-    issues = {i["title"]: i for i in gh("api", f"repos/{repo}/issues?state=all&per_page=100")}
+    all_issues = gh("api", f"repos/{repo}/issues?state=all&per_page=100")
+    issues = {i["title"]: i for i in all_issues}
+    by_number = {i["number"]: i for i in all_issues}
 
-    def create_issue(title, body, labels, milestone=None):
+    def create_issue(title, body, labels, milestone=None, number=None):
+        payload = {"title": title, "body": body, "labels": labels,
+                   "milestone": milestones[milestone]["number"] if milestone else None}
+        if number:  # already on GitHub: keep it in sync with features.json
+            current = by_number[number]
+            same_milestone = (current["milestone"] or {}).get("number") == payload["milestone"]
+            if current["title"] == title and current["body"] == body and same_milestone:
+                return current  # nothing changed, so don't touch it
+            issue = gh("api", f"repos/{repo}/issues/{number}", "--method", "PATCH", input_json=payload)
+            print("synced", number, title)
+            return issue
         if title in issues:
             return issues[title]
-        payload = {"title": title, "body": body, "labels": labels}
-        if milestone:
-            payload["milestone"] = milestones[milestone]["number"]
         issue = gh("api", f"repos/{repo}/issues", "--method", "POST", input_json=payload)
         issues[title] = issue
         print("created", issue["number"], title)
@@ -93,12 +107,13 @@ def main():
             f"What to learn first: [Day {day} on the roadmap site]({SITE}#day-{day}). "
             f"How to ship it: [docs/RELEASING.md](https://github.com/{repo}/blob/main/docs/RELEASING.md)."
         )
-        issue = create_issue(f"{feature['id']} {feature['title']}", body, ["feature"], feature["release"])
+        issue = create_issue(f"{feature['id']} {feature['title']}", body, ["feature"], feature["release"],
+                             feature.get("issue"))
         feature["issue"] = issue["number"]
 
     for idea in plan["later"]:
         body = f"{idea['why']}\n\nNot scheduled. Moves into a milestone if users ask for it."
-        idea["issue"] = create_issue(idea["title"], body, ["later"])["number"]
+        idea["issue"] = create_issue(idea["title"], body, ["later"], number=idea.get("issue"))["number"]
 
     FEATURES_FILE.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n")
     print("issue numbers written to", FEATURES_FILE)

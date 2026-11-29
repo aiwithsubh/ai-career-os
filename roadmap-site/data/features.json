@@ -24,7 +24,7 @@
       "version": "v0.3.0",
       "title": "The ship-readiness report",
       "due": "2026-12-21",
-      "summary": "One command runs retrieval, faithfulness, injection and PII checks and writes a SHIP / FIX-FIRST report."
+      "summary": "One command checks retrieval, faithfulness, injection and PII, then writes an engineer report and a one-page go-live brief for the buyer, shown in a customer pilot demo."
     },
     {
       "version": "v0.4.0",
@@ -159,12 +159,12 @@
       "id": "F10",
       "day": 11,
       "release": "v0.2.0",
-      "title": "POST /ingest endpoint with validation",
-      "what": "Upload documents through the API instead of the command line.",
+      "title": "Ingest straight from Notion",
+      "what": "Pull a customer's pages from a Notion workspace (with a read-only integration token) instead of asking them to export files. Real teams keep their knowledge in tools like Notion, not in Markdown folders.",
       "done_when": [
-        "POST /ingest accepts Markdown/text and rejects other types with 400",
-        "Pydantic models for request and response",
-        "Shows in /docs"
+        "`shipready ingest --notion <page-id>` imports a page and its sub-pages as documents",
+        "Token read from NOTION_TOKEN in .env, never committed",
+        "Test uses a recorded fake Notion response (no network in CI)"
       ],
       "issue": 11
     },
@@ -221,11 +221,12 @@
       "id": "F15",
       "day": 17,
       "release": "v0.3.0",
-      "title": "Synthetic tests and the SHIP / FIX-FIRST report",
-      "what": "Generate extra test questions from the docs and write report.html with scores, failures and a verdict.",
+      "title": "SHIP / FIX-FIRST report + one-page go-live brief",
+      "what": "Generate extra test questions from the docs, then write two outputs from one run: report.html for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language.",
       "done_when": [
         "generate_questions(docs, n) works",
-        "One command writes report.html with a SHIP or FIX-FIRST verdict"
+        "One command writes report.html and go-live-brief.md",
+        "The brief fits on one page and uses no jargon (have a non-engineer read it)"
       ],
       "issue": 16
     },
@@ -233,11 +234,12 @@
       "id": "F16",
       "day": 18,
       "release": "v0.3.0",
-      "title": "Model-swap comparison",
-      "what": "`shipready compare --model-a X --model-b Y` runs the same eval set on two models and diffs every score.",
+      "title": "Customer pilot demo scenario",
+      "what": "Frame one public document set as a customer's pilot: their problem, 3 success criteria agreed up front, and a scripted 3-minute demo that ends with the go-live brief.",
       "done_when": [
-        "Comparison table in the report",
-        "Test cases exportable in promptfoo format"
+        "docs/pilot-scenario.md: customer problem, success criteria, demo script",
+        "The demo runs end to end on the live API",
+        "3-minute recording linked from the README"
       ],
       "issue": 17
     },
@@ -353,6 +355,11 @@
   ],
   "later": [
     {
+      "title": "Model-swap comparison (same eval set on two models, score diff)",
+      "why": "Upgrade models without silent regressions. Moved out of December to make room for the customer pilot demo.",
+      "issue": 35
+    },
+    {
       "title": "Hybrid search (keyword BM25 + vectors) and a reranker",
       "why": "Better retrieval on exact terms like product codes.",
       "issue": 27
@@ -392,5 +399,6 @@
       "why": "Catch quality drift without anyone remembering to run evals.",
       "issue": 34
     }
-  ]
+  ],
+  "pitch": "A pilot-to-production kit: is this AI assistant ready to go live for this customer?"
 }

@@ -275,18 +275,18 @@
       "day": 11,
       "week": 2,
       "type": "build",
-      "goal": "A second endpoint, done properly",
+      "goal": "Pull a customer's docs from Notion",
       "topics": [
         "HTTP methods, REST",
-        "FastAPI routes",
-        "Auto docs (/docs)"
+        "Calling a third-party API with a token",
+        "Notion API: pages and blocks"
       ],
-      "build": "Upload documents through the API instead of the command line. Done when: POST /ingest accepts Markdown/text and rejects other types with 400; Pydantic models for request and response; Shows in /docs.",
+      "build": "Pull a customer's pages from a Notion workspace (with a read-only integration token) instead of asking them to export files. Real teams keep their knowledge in tools like Notion, not in Markdown folders. Done when: `shipready ingest --notion <page-id>` imports a page and its sub-pages as documents; Token read from NOTION_TOKEN in .env, never committed; Test uses a recorded fake Notion response (no network in CI).",
       "deliverable": "PR merged that closes #11 (F10); CHANGELOG line added; learning-log/day-11.md",
       "job_hunt": "2 applications + 3 outreach",
       "ship": {
         "id": "F10",
-        "title": "POST /ingest endpoint with validation",
+        "title": "Ingest straight from Notion",
         "issue": 11,
         "release": "v0.2.0"
       }
@@ -393,17 +393,18 @@
       "day": 17,
       "week": 3,
       "type": "build",
-      "goal": "Synthetic tests + the ship-readiness report",
+      "goal": "Two reports: one for engineers, one for the buyer",
       "topics": [
         "LLM system patterns",
-        "Synthetic test generation"
+        "Synthetic test generation",
+        "Writing for a non-technical buyer"
       ],
-      "build": "Generate extra test questions from the docs and write report.html with scores, failures and a verdict. Done when: generate_questions(docs, n) works; One command writes report.html with a SHIP or FIX-FIRST verdict.",
+      "build": "Generate extra test questions from the docs, then write two outputs from one run: report.html for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Done when: generate_questions(docs, n) works; One command writes report.html and go-live-brief.md; The brief fits on one page and uses no jargon (have a non-engineer read it).",
       "deliverable": "PR merged that closes #16 (F15); CHANGELOG line added; learning-log/day-17.md",
       "job_hunt": "3 applications + 4 outreach",
       "ship": {
         "id": "F15",
-        "title": "Synthetic tests and the SHIP / FIX-FIRST report",
+        "title": "SHIP / FIX-FIRST report + one-page go-live brief",
         "issue": 16,
         "release": "v0.3.0"
       }
@@ -412,17 +413,18 @@
       "day": 18,
       "week": 3,
       "type": "build",
-      "goal": "Regression testing on model swap",
+      "goal": "Run it like a customer pilot",
       "topics": [
-        "Prompt/model regression",
-        "Experiment comparison"
+        "Discovery: the customer's problem",
+        "Success criteria agreed up front",
+        "Demo storytelling: problem → proof → verdict"
       ],
-      "build": "`shipready compare --model-a X --model-b Y` runs the same eval set on two models and diffs every score. Done when: Comparison table in the report; Test cases exportable in promptfoo format.",
+      "build": "Frame one public document set as a customer's pilot: their problem, 3 success criteria agreed up front, and a scripted 3-minute demo that ends with the go-live brief. Done when: docs/pilot-scenario.md: customer problem, success criteria, demo script; The demo runs end to end on the live API; 3-minute recording linked from the README.",
       "deliverable": "PR merged that closes #17 (F16); CHANGELOG line added; learning-log/day-18.md",
       "job_hunt": "3 applications + 4 outreach",
       "ship": {
         "id": "F16",
-        "title": "Model-swap comparison",
+        "title": "Customer pilot demo scenario",
         "issue": 17,
         "release": "v0.3.0"
       }
@@ -475,7 +477,7 @@
         "Review",
         "Demo storytelling"
       ],
-      "build": "Write portfolio/demo-script.md (2-minute demo). Release v0.3.0 with report.html as the demo. Record yourself presenting it; fix 3 things.",
+      "build": "Rehearse the customer pilot demo (docs/pilot-scenario.md) three times; record the best take; fix 3 things. Release v0.3.0 with the go-live brief and the demo recording.",
       "deliverable": "GitHub release v0.3.0 published with notes + demo; milestone closed; LinkedIn post",
       "job_hunt": "Weekly pipeline review",
       "release": {

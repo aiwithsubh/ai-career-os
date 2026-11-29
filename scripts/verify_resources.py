@@ -72,6 +72,7 @@ def main():
         results = list(pool.map(check, CANDIDATES))
     good = [r for r in results if r["ok"]]
     bad = [r for r in results if not r["ok"]]
+    good.sort(key=lambda item: item["day"])  # strict order by day; stable, so order within a day is kept
     for order, item in enumerate(good, 1):
         item["id"] = f"R{order:03d}"
         item["order"] = order

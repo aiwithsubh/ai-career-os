@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 <header class="topbar">
@@ -26,7 +26,7 @@
   <section class="hero wrap">
     <p class="eyebrow">Public build log · Bengaluru · Dec 1 – Dec 30, 2026</p>
     <h1>30 days from beginner to <span class="accent">AI Solutions / Forward Deployed Engineer</span></h1>
-    <p class="lede">Learn the 13 skills that make up 70% of what 696 real AI-engineering job posts ask for, by building one production-grade open-source project: <strong>ShipReady</strong>, a quality gate that tells you whether a RAG assistant is safe to ship.</p>
+    <p class="lede">Learn the 13 skills that make up 70% of what 696 real AI-engineering job posts ask for, by building one production-grade open-source project: <strong>ShipReady</strong>, a pilot-to-production kit that answers the question every AI pilot stalls on: <em>is this assistant ready to go live for this customer?</em></p>
     <div class="hero-meta">
       <div><span class="k">Target roles</span><span class="v">AI Solutions Engineer · Forward Deployed Engineer · Applied AI Engineer</span></div>
       <div><span class="k">Cadence</span><span class="v">1 feature a day · 1 release a week · 1 h job hunt</span></div>
@@ -107,15 +107,15 @@
       <table class="gap">
         <thead><tr><th>Where tools or the market fall short</th><th>What ShipReady does</th><th>How (technically)</th><th>Why it matters</th><th>Measurable impact</th><th>Day-one value to an employer</th></tr></thead>
         <tbody>
-          <tr><td>Quality is the #1 blocker to production agents (32%), yet only 52% of teams run evals (vs 89% with observability).¹</td><td>Turns your docs + 10 questions into an evaluated RAG bot and a SHIP / FIX-FIRST scorecard</td><td>Synthetic question generation, retrieval hit@k, LLM-as-judge faithfulness and relevance with measured judge agreement</td><td>Buyers need proof before launch, not demos</td><td>Eval suite runs in minutes; every score traceable to cases</td><td>Can stand up evals for a customer's RAG rollout in week one</td></tr>
-          <tr><td>Eval libraries (promptfoo, deepeval, ragas) are built for engineers; platforms (Langfuse, Phoenix) need setup</td><td>One opinionated end-to-end flow, readable by a non-engineer stakeholder</td><td>FastAPI service + HTML report + promptfoo-compatible export</td><td>FDEs present results to business owners</td><td>One command → one report</td><td>Bridges engineering output and the buyer's sign-off</td></tr>
+          <tr><td>Quality is the #1 blocker to production agents (32%), yet only 52% of teams run evals (vs 89% with observability).¹ Of organizations evaluating enterprise AI tools, 5% reach production.³</td><td>Turns a customer's docs + 10 questions into an evaluated RAG bot and a SHIP / FIX-FIRST verdict</td><td>Synthetic question generation, retrieval hit@k, LLM-as-judge faithfulness and relevance with measured judge agreement</td><td>Buyers need proof before launch, not demos</td><td>Eval suite runs in minutes; every score traceable to cases</td><td>Can stand up evals for a customer's RAG rollout in week one</td></tr>
+          <tr><td>Eval libraries (promptfoo, deepeval, ragas) are built for engineers; platforms (Langfuse, Phoenix) need setup</td><td>Two outputs from one run: an engineer report and a one-page go-live brief the buyer can sign off on, shown in a scripted customer pilot</td><td>FastAPI service + report.html + go-live-brief.md</td><td>Pilots are won or lost in front of business owners</td><td>One command → two reports; 3-minute pilot demo</td><td>Bridges engineering output and the buyer's sign-off</td></tr>
           <tr><td>PII leakage and prompt injection are top OWASP LLM risks²</td><td>Built-in PII-leak and injection test packs</td><td>Regex/Presidio redaction before LLM calls and logging; ≥15 attack cases scored</td><td>Regulated enterprises block launches without this</td><td>% attacks blocked; zero PII in traces (tested)</td><td>Speaks security reviewers' language</td></tr>
-          <tr><td>Model updates silently change answers</td><td>Model-swap regression comparison</td><td>Same eval set across two models, score diff table</td><td>Avoids regressions on provider upgrades</td><td>Per-metric deltas per model</td><td>Can safely run model migrations for customers</td></tr>
+          <tr><td>Company knowledge lives in tools like Notion, not tidy file folders</td><td>Ingests straight from a Notion workspace</td><td>Notion API with a read-only integration token</td><td>Pilots stall on integration work</td><td>Docs indexed without manual export</td><td>Connects to a customer's real systems</td></tr>
           <tr><td>Hard to see what an AI system did and what it cost</td><td>Live operations dashboard</td><td>Every request traced to Postgres; Streamlit charts for latency, tokens, cost, errors, scores</td><td>Ops and finance owners need visibility</td><td>Cost per request, p95 latency, error rate over time</td><td>Brings production habits from day one</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="source">¹ LangChain, State of Agent Engineering (June 2026), <a href="https://www.langchain.com/state-of-agent-engineering" target="_blank" rel="noopener">langchain.com/state-of-agent-engineering</a> · ² OWASP GenAI, <a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener">genai.owasp.org/llm-top-10</a></p>
+    <p class="source">¹ LangChain, State of Agent Engineering (June 2026), <a href="https://www.langchain.com/state-of-agent-engineering" target="_blank" rel="noopener">langchain.com/state-of-agent-engineering</a> · ² OWASP GenAI, <a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener">genai.owasp.org/llm-top-10</a> · ³ MIT NANDA, The GenAI Divide (July 2025), <a href="https://valtao.com/wp-content/uploads/2025/11/Rapport-MIT.pdf" target="_blank" rel="noopener">report PDF</a></p>
   </section>
 
   <!-- 6. PROOF OF WORK -->
@@ -143,6 +143,6 @@
 </main>
 
 <footer class="footer"><div class="wrap">AI Career OS · built in public · content © the author · resources link to their original creators</div></footer>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

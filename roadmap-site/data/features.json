@@ -3,12 +3,6 @@
   "note": "Source of truth for the feature plan. scripts/create_shipready_issues.py turns each feature into a GitHub issue and writes its issue number back here. After that, GitHub Issues are the live status: closed = shipped.",
   "releases": [
     {
-      "version": "v0.0.1",
-      "title": "Scaffold",
-      "due": "2026-11-29",
-      "summary": "API skeleton, config, tests, CI, Docker. Already shipped."
-    },
-    {
       "version": "v0.1.0",
       "title": "Talks to a real LLM",
       "due": "2026-12-07",
@@ -44,14 +38,14 @@
       "id": "F01",
       "day": 1,
       "release": "v0.1.0",
-      "title": "GET /version endpoint",
-      "what": "The API reports its version, so anyone can check which release is deployed.",
+      "title": "Project skeleton: FastAPI app with /health and /version",
+      "what": "Set up the project yourself: pyproject.toml with uv, a FastAPI app answering GET /health and GET /version, and your first tests. This is the foundation every later feature plugs into.",
       "done_when": [
-        "GET /version returns {\"version\": shipready.__version__}",
-        "A test covers it",
-        "Merged through a pull request (your first issue → branch → PR → merge loop)"
+        "`uv run uvicorn shipready.api:app` serves /health → {\"status\": \"ok\"} and /version → {\"version\": shipready.__version__}",
+        "2 tests pass with `uv run pytest`; `uv run ruff check .` is clean",
+        "CI goes green on your first pull request (your first issue → branch → PR → merge loop)"
       ],
-      "issue": 2
+      "issue": 1
     },
     {
       "id": "F02",
@@ -63,7 +57,7 @@
         "chunk_text() in src/shipready/chunking.py",
         "3 tests: short text, long text, overlap is correct"
       ],
-      "issue": 3
+      "issue": 2
     },
     {
       "id": "F03",
@@ -76,7 +70,7 @@
         "Missing GEMINI_API_KEY gives a readable error, not a stack trace",
         "Tests use a temporary folder"
       ],
-      "issue": 4
+      "issue": 3
     },
     {
       "id": "F04",
@@ -89,7 +83,7 @@
         "Token counts are logged",
         "CI still uses the fake provider (no API key in CI)"
       ],
-      "issue": 5
+      "issue": 4
     },
     {
       "id": "F05",
@@ -102,7 +96,7 @@
         "Retry + timeout on errors",
         "Falls back to Groq when Gemini fails (tested with a fake failing provider)"
       ],
-      "issue": 6
+      "issue": 5
     },
     {
       "id": "F06",
@@ -115,7 +109,7 @@
         "≥6 tests for llm.py pass with the fake provider",
         "CI green"
       ],
-      "issue": 7
+      "issue": 6
     },
     {
       "id": "F07",
@@ -128,7 +122,7 @@
         "Index of ≥200 chunks saved",
         "Re-running skips unchanged files"
       ],
-      "issue": 8
+      "issue": 7
     },
     {
       "id": "F08",
@@ -140,7 +134,7 @@
         "search() returns k chunks with scores",
         "3 tests: a known question returns its known source"
       ],
-      "issue": 9
+      "issue": 8
     },
     {
       "id": "F09",
@@ -153,7 +147,7 @@
         "Refuses when the best score is below a threshold (tested)",
         "30-second screen recording of 5 questions"
       ],
-      "issue": 10
+      "issue": 9
     },
     {
       "id": "F10",
@@ -166,7 +160,7 @@
         "Token read from NOTION_TOKEN in .env, never committed",
         "Test uses a recorded fake Notion response (no network in CI)"
       ],
-      "issue": 11
+      "issue": 10
     },
     {
       "id": "F11",
@@ -178,7 +172,7 @@
         "Over-limit requests get 429 (tested)",
         "Calls are refused once today's estimated spend reaches the cap (tested)"
       ],
-      "issue": 12
+      "issue": 11
     },
     {
       "id": "F12",
@@ -189,9 +183,10 @@
       "done_when": [
         "Public https://….onrender.com/docs works",
         "API keys set as Render environment variables, never in git",
+        "Free UptimeRobot monitor pings /health every 5 minutes, so the free instance doesn't sleep during the day",
         "README links the live URL"
       ],
-      "issue": 13
+      "issue": 12
     },
     {
       "id": "F13",
@@ -203,7 +198,7 @@
         "evals/golden.jsonl with 20 questions + expected sources",
         "Prints hit@3 and hit@5 for your own bot"
       ],
-      "issue": 14
+      "issue": 13
     },
     {
       "id": "F14",
@@ -215,7 +210,7 @@
         "judge.py returns JSON {score, reason}",
         "10 answers hand-labelled; agreement % printed"
       ],
-      "issue": 15
+      "issue": 14
     },
     {
       "id": "F15",
@@ -228,7 +223,7 @@
         "One command writes report.html and go-live-brief.md",
         "The brief fits on one page and uses no jargon (have a non-engineer read it)"
       ],
-      "issue": 16
+      "issue": 15
     },
     {
       "id": "F16",
@@ -241,7 +236,7 @@
         "The demo runs end to end on the live API",
         "3-minute recording linked from the README"
       ],
-      "issue": 17
+      "issue": 16
     },
     {
       "id": "F17",
@@ -253,7 +248,7 @@
         "evals/injection.jsonl with ≥15 attacks",
         "% blocked shown in report.html"
       ],
-      "issue": 18
+      "issue": 17
     },
     {
       "id": "F18",
@@ -265,7 +260,7 @@
         "pii.py redacts emails, phones and ID patterns",
         "A test proves no PII reaches logs or the LLM prompt"
       ],
-      "issue": 19
+      "issue": 18
     },
     {
       "id": "F19",
@@ -277,7 +272,7 @@
         "traces table in SQLite",
         "One SQL query shows today's cost and p95 latency"
       ],
-      "issue": 20
+      "issue": 19
     },
     {
       "id": "F20",
@@ -289,7 +284,7 @@
         "App runs against Neon via DATABASE_URL",
         "Same retrieval results as the NumPy version on the golden set"
       ],
-      "issue": 21
+      "issue": 20
     },
     {
       "id": "F21",
@@ -301,7 +296,7 @@
         "`streamlit run dashboard/app.py` shows ≥5 charts",
         "Works against Neon"
       ],
-      "issue": 22
+      "issue": 21
     },
     {
       "id": "F22",
@@ -313,7 +308,7 @@
         "Uses Gemini function calling",
         "Produces a fix suggestion for ≥3 failed cases"
       ],
-      "issue": 23
+      "issue": 22
     },
     {
       "id": "F23",
@@ -325,7 +320,7 @@
         "mcp_server.py exposes ask and run_eval",
         "Screenshot of an eval run through an MCP client"
       ],
-      "issue": 24
+      "issue": 23
     },
     {
       "id": "F24",
@@ -338,7 +333,7 @@
         "docker compose up works from a fresh clone",
         "CI builds the image"
       ],
-      "issue": 25
+      "issue": 24
     },
     {
       "id": "F25",
@@ -350,14 +345,14 @@
         "≥2 user-feedback issues closed",
         "docs/system-design.md written"
       ],
-      "issue": 26
+      "issue": 25
     }
   ],
   "later": [
     {
       "title": "Model-swap comparison (same eval set on two models, score diff)",
       "why": "Upgrade models without silent regressions. Moved out of December to make room for the customer pilot demo.",
-      "issue": 35
+      "issue": 26
     },
     {
       "title": "Hybrid search (keyword BM25 + vectors) and a reranker",

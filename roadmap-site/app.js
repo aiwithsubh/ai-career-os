@@ -68,7 +68,7 @@ function renderRoadmap(plan, issueStates) {
   const isShipped = (issue) => issueStates.states[issue] === "closed";
   const releases = plan.releases.map((release) => {
     const features = plan.features.filter((f) => f.release === release.version);
-    const done = release.version === "v0.0.1" || (features.length > 0 && features.every((f) => isShipped(f.issue)));
+    const done = (features.length > 0 && features.every((f) => isShipped(f.issue)));
     return { ...release, features, done };
   });
   const current = releases.find((r) => !r.done);

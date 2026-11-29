@@ -7,6 +7,7 @@ node_modules/
 research/jds/raw_jobs.json
 research/jds/raw_india_jobs.json
 flagship/shipready/
+flagship/shipready-archive/
 
 # Private: personal finances / salary targets. Kept local, read by Claude Code sessions.
 CLAUDE.md

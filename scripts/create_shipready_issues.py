@@ -82,19 +82,6 @@ def main():
         print("created", issue["number"], title)
         return issue
 
-    # The scaffold already shipped: record it as a closed issue in v0.0.1, then close that milestone.
-    scaffold = create_issue(
-        "F00 Scaffold: API skeleton, config, tests, CI, Docker",
-        "FastAPI with /health and /ask (fake provider), settings from env vars, LLM client interface, "
-        "6 tests, CI (lint + tests + Docker build), Dockerfile, deploy guide.\n\nShipped in v0.0.1.",
-        ["feature"], "v0.0.1",
-    )
-    if scaffold["state"] == "open":
-        gh("api", f"repos/{repo}/issues/{scaffold['number']}", "--method", "PATCH",
-           input_json={"state": "closed", "state_reason": "completed"})
-    gh("api", f"repos/{repo}/milestones/{milestones['v0.0.1']['number']}", "--method", "PATCH",
-       input_json={"state": "closed"})
-
     for feature in plan["features"]:
         day = feature["day"]
         when = (START + timedelta(days=day - 1)).strftime("%a %d %b %Y")

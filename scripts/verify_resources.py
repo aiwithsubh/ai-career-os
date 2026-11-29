@@ -53,7 +53,7 @@ def check(candidate):
             text = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", page, flags=re.S)
             words = len(text.split())
             host = urllib.parse.urlparse(url).netloc.replace("www.", "")
-            is_course = "short-courses" in url or "github.com" in url
+            is_course = "short-courses" in url or "prompt-eng-interactive-tutorial" in url  # multi-lesson courses
             item.update(type="course" if is_course else "article",
                         title=re.sub(r"\s+", " ", title.group(1)).strip() if title else url,
                         channel=host,

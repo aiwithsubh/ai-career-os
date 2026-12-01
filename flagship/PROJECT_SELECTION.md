@@ -54,19 +54,22 @@ Every feature is a GitHub issue in a release milestone on aiwithsubh/shipready. 
 
 | Release | Due | Features (one per day) | Core skills practised |
 |---|---|---|---|
-| v0.1.0 Talks to a real LLM | Day 7 | F01 project setup (uv package, tests, lint, CI) · F02 chunking · F03 document loader · F04 Gemini · F05 JSON + retries + Groq fallback · F06 cost logging | Python, LLM APIs, testing |
-| v0.2.0 Cited answers, live | Day 14 | F07 ingest + embeddings · F08 retrieval · F09 FastAPI app + cited answers · F10 Notion ingestion · F11 rate limit + cost cap · F12 deploy to Render | RAG, APIs, integrations, security, cloud |
-| v0.3.0 Ship-readiness report | Day 21 | F13 hit@k · F14 LLM judge · F15 report + one-page go-live brief · F16 customer pilot demo · F17 injection pack · F18 PII redaction | Evals, guardrails, customer communication |
-| v0.4.0 Production operations | Day 28 | F19 traces · F20 Postgres + pgvector · F21 dashboard · F22 triage agent · F23 MCP server · F24 dashboard deploy + compose | SQL, agents, MCP, Docker, CI/CD |
-| v1.0.0 Launch | Day 30 | F25 first fixes requested by real users + system-design notes | Customer feedback, communication |
-| Later | after Dec 30 | Model-swap comparison, hybrid search + reranker, PR-check GitHub Action, more providers, versioned eval sets, multi-tenant keys, Slack bot, PDF ingestion, nightly evals | (labelled `later` on GitHub) |
+| v0.1.0 Talks to a real LLM | Day 5 (Sun 6 Dec) | F01 project setup (uv package, tests, lint, CI) · F02 chunking · F03 document loader · F04 Gemini | Python, Git, LLM APIs, testing |
+| v0.2.0 Reliable LLM calls and retrieval | Day 12 (Sun 13 Dec) | F05 JSON + retries + Groq fallback · F06 cost logging · F07 ingest + embeddings · F08 retrieval | Pydantic, reliability, embeddings, vector maths |
+| v0.3.0 Cited answers, live | Day 19 (Sun 20 Dec) | F09 FastAPI app + cited answers · F10 Notion ingestion · F11 rate limit + cost cap · F12 deploy to Render · F13 hit@k | APIs, integrations, security, cloud, evals |
+| v0.4.0 Ship-readiness report | Day 26 (Sun 27 Dec) | F14 LLM judge · F15 report + one-page go-live brief · F16 customer pilot demo · F17 injection pack · F18 PII redaction | Evals, guardrails, customer communication |
+| v0.5.0 Production operations | Day 33 (Sun 3 Jan) | F19 traces · F20 Postgres + pgvector · F21 dashboard · F22 triage agent · F23 MCP server | SQL, agents, MCP |
+| v1.0.0 Launch | Day 37 (Thu 7 Jan) | F24 dashboard deploy + compose · F25 first fixes requested by real users + system-design notes | Docker, CI/CD, customer feedback |
+| Later | after 7 Jan | Model-swap comparison, hybrid search + reranker, PR-check GitHub Action, more providers, versioned eval sets, multi-tenant keys, Slack bot, PDF ingestion, nightly evals | (labelled `later` on GitHub) |
+
+**Extended 2026-12-01 to 37 days (Wed 2 Dec 2026 – Thu 7 Jan 2027).** Six depth days (Days 6, 11, 17, 24, 28, 36) add no feature: they cover what the builds use in more depth (classes, type hints, HTTP, async, cosine maths, recursion, Cohen's kappa, SQL, percentiles, pgvector indexes, pandas, LLM internals, team Git), then test it with a timed live drill (no AI, no notes). Every day ends with "Explain it" interview questions answered out loud. Same 25 features and final scope; releases moved so each lands on a real Sunday.
 
 **Reframed 2026-11-29 as a pilot-to-production kit.** Evals are asked for in 70% of Applied AI and 45% of FDE posts but only 11% of Solutions Engineer posts, which ask for demos (81%), enterprise integrations (62%) and proofs of concept (43%) (our 696-post data, `research/market-problems.md`, validation section). So F10 became Notion ingestion, F16 a customer pilot demo, F15 adds a buyer go-live brief, and model-swap comparison moved to Later.
 
-**Why it changed:** a live public API by Day 13, not Day 27, so applications from Week 2 carry a working link. A weekly tagged release with notes and a demo is the unit a reviewer actually reads; the daily issue/PR trail shows how the work happens. Daily ships must be real changes: recruiters discount padded contribution graphs ([kairne.dev](https://www.kairne.dev/blog/github-contribution-graph-recruiters)).
+**Why it changed:** a live public API by Day 16 (v0.3.0), so applications from Week 2 carry a working link. A weekly tagged release with notes and a demo is the unit a reviewer actually reads; the daily issue/PR trail shows how the work happens. Daily ships must be real changes: recruiters discount padded contribution graphs ([kairne.dev](https://www.kairne.dev/blog/github-contribution-graph-recruiters)).
 
 ## 6. Distribution plan (aiming for 100+ GitHub stars; a target, not a promise)
 - **README hook:** "Is your RAG bot safe to ship? Point ShipReady at your docs and get a scorecard in 5 minutes." Then a demo GIF above the fold and a one-command quickstart (`docker compose up`).
-- **Launch channels:** LinkedIn build-in-public posts (weekly from Week 1, launch post on Day 28), Show HN, r/LocalLLaMA, r/Rag, r/MachineLearning (weekend self-promo thread), Dev.to article on "How I evaluated a RAG bot before shipping it", and an MCP-server directory listing (M6).
+- **Launch channels:** LinkedIn build-in-public posts (weekly from Week 1, launch post on Day 37), Show HN, r/LocalLLaMA, r/Rag, r/MachineLearning (weekend self-promo thread), Dev.to article on "How I evaluated a RAG bot before shipping it", and an MCP-server directory listing (M6).
 - **Hooks for stars:** an MCP server, promptfoo-compatible export, and a "test your own bot via API URL" mode, so people can use it without adopting the whole tool.
 - **Honest note:** stars depend on reach. The plan gives the best odds, but 100+ in 30 days is not guaranteed.

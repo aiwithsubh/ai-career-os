@@ -4,10 +4,12 @@ verify_resources.py — check every learning resource link and write roadmap-sit
 YouTube: uses the public oEmbed endpoint (returns title + channel only if the video exists and is public),
          then reads the video length from the watch page.
 Other links: downloads the page; reading time = words / 200 per minute.
-Dead or private links are DROPPED and listed at the end.
+Dead or private links are DROPPED and listed at the end (Python 3.9's urllib doesn't follow HTTP 308,
+so use each link's final URL).
 
 Run:  python3 scripts/verify_resources.py
 """
+import html
 import json
 import re
 import sys
@@ -43,7 +45,7 @@ def check(candidate):
             oembed = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(url, safe="")
             _, body = fetch(oembed)
             meta = json.loads(body)
-            item.update(type="video", title=meta["title"], channel=meta["author_name"])
+            item.update(type="video", title=html.unescape(meta["title"]), channel=meta["author_name"])
             _, page = fetch(url)
             match = re.search(r'"lengthSeconds":"(\d+)"', page)
             item["duration"] = minutes_label(int(match.group(1))) if match else "UNVERIFIED"
@@ -53,9 +55,9 @@ def check(candidate):
             text = re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", page, flags=re.S)
             words = len(text.split())
             host = urllib.parse.urlparse(url).netloc.replace("www.", "")
-            is_course = "short-courses" in url or "prompt-eng-interactive-tutorial" in url  # multi-lesson courses
+            is_course = "deeplearning.ai/courses" in url or "prompt-eng-interactive-tutorial" in url  # multi-lesson courses
             item.update(type="course" if is_course else "article",
-                        title=re.sub(r"\s+", " ", title.group(1)).strip() if title else url,
+                        title=html.unescape(re.sub(r"\s+", " ", title.group(1)).strip()) if title else url,
                         channel=host,
                         duration=("self-paced course" if is_course else f"~{max(3, round(words / 200))} min read"),
                         http_status=status)

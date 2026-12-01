@@ -37,6 +37,12 @@ function saveProgress(progress) {
   }
 }
 
+const SCHEDULE_NAMES = {
+  weekday: "Feature day (Mon–Sat)",
+  depth: "Depth day (no new feature: learn, live drill, explain)",
+  sunday: "Sunday (lighter, release day)",
+};
+
 function dateForDay(startDate, day) {
   const date = new Date(startDate + "T00:00:00");
   date.setDate(date.getDate() + day - 1);
@@ -125,7 +131,7 @@ function renderCurriculum(curriculum, resources) {
         ? `<ol class="res">${res.map(resourceItem).join("")}</ol>`
         : `<p class="muted">No new resources: review, practise and catch up.</p>`;
       return `<details class="day" id="day-${d.day}">
-        <summary><span class="dnum">Day ${d.day}</span><span class="dgoal">${escapeHtml(d.goal)}</span><span class="dtype">${dateForDay(curriculum.start_date, d.day)}${d.type === "review" ? " · lighter" : ""}</span></summary>
+        <summary><span class="dnum">Day ${d.day}</span><span class="dgoal">${escapeHtml(d.goal)}</span><span class="dtype">${dateForDay(curriculum.start_date, d.day)}${d.type === "review" ? " · lighter" : d.type === "depth" ? " · depth day" : ""}</span></summary>
         <div class="day-body">
           <div><h4>Learn (in this order)</h4>${learn}</div>
           <div><h4>Build</h4>
@@ -135,6 +141,7 @@ function renderCurriculum(curriculum, resources) {
             <div class="task"><b>${d.ship ? "Feature" : "Tasks"}</b>${escapeHtml(d.build)}</div>
             <div class="task"><b>Shipped when</b>${escapeHtml(d.deliverable)}</div>
             <div class="task"><b>Job hunt slot</b>${escapeHtml(d.job_hunt)}</div>
+            ${d.explain ? `<div class="task explain"><b>Explain it (out loud, before you call the day done)</b><ul>${d.explain.map((q) => `<li>${escapeHtml(q)}</li>`).join("")}</ul></div>` : ""}
           </div>
         </div>
       </details>`;
@@ -169,7 +176,7 @@ function renderCurriculum(curriculum, resources) {
 
   // Schedules
   const schedHtml = Object.entries(curriculum.schedules).map(([name, rows]) =>
-    `<div><h4>${name === "weekday" ? "Mon–Sat" : "Sunday (lighter, release day)"}</h4><table><tbody>${rows.map(([t, a]) => `<tr><td>${t}</td><td>${escapeHtml(a)}</td></tr>`).join("")}</tbody></table></div>`
+    `<div><h4>${SCHEDULE_NAMES[name] || name}</h4><table><tbody>${rows.map(([t, a]) => `<tr><td>${t}</td><td>${escapeHtml(a)}</td></tr>`).join("")}</tbody></table></div>`
   ).join("");
   document.getElementById("schedules").innerHTML = schedHtml;
 

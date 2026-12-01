@@ -1,660 +1,974 @@
 {
-  "start_date": "2026-12-01",
-  "schedules": {
-    "weekday": [
-      [
-        "07:00-07:30",
-        "Plan: open today's feature issue, re-read yesterday's learning-log"
-      ],
-      [
-        "07:30-10:30",
-        "LEARN: today's resources, in R-number order (1.25x speed on long videos)"
-      ],
-      [
-        "10:30-13:30",
-        "BUILD: today's feature on a branch (feat/fNN-...), with a test"
-      ],
-      [
-        "13:30-14:30",
-        "Lunch / walk"
-      ],
-      [
-        "14:30-15:45",
-        "JOB HUNT: applications + referral outreach"
-      ],
-      [
-        "15:45-16:45",
-        "SHIP: lint + tests, CHANGELOG line, pull request 'Closes #N', merge when CI is green; write learning-log/day-NN.md"
-      ]
-    ],
-    "sunday": [
-      [
-        "09:00-11:00",
-        "BUFFER: finish or carry over any open feature of the week; fix bugs"
-      ],
-      [
-        "11:00-13:00",
-        "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
-      ],
-      [
-        "14:00-15:00",
-        "JOB HUNT: weekly pipeline review + follow-ups"
-      ],
-      [
-        "15:00-16:00",
-        "LinkedIn post: this week's release (demo + link)"
-      ]
-    ]
-  },
-  "weeks": [
-    {
-      "week": 1,
-      "title": "Python, Git and your first LLM calls",
-      "milestone": "Release v0.1.0: Talks to a real LLM"
-    },
-    {
-      "week": 2,
-      "title": "RAG from scratch, an API, and a public URL",
-      "milestone": "Release v0.2.0: Cited answers, live on the internet"
-    },
-    {
-      "week": 3,
-      "title": "Evals and safety: the heart of ShipReady",
-      "milestone": "Release v0.3.0: The ship-readiness report"
-    },
-    {
-      "week": 4,
-      "title": "Production ops: traces, database, dashboard, agents, MCP",
-      "milestone": "Release v0.4.0: Production operations"
-    },
-    {
-      "week": 5,
-      "title": "Launch, interview prep and the job push",
-      "milestone": "Release v1.0.0: Launch"
-    }
+ "start_date": "2026-12-02",
+ "schedules": {
+  "weekday": [
+   [
+    "07:00-07:30",
+    "Plan: open today's issue, re-read yesterday's learning-log, one 15-minute Exercism exercise with no AI"
+   ],
+   [
+    "07:30-10:30",
+    "LEARN: today's resources, in R-number order; notes in your own words"
+   ],
+   [
+    "10:30-13:30",
+    "BUILD: today's feature on a branch (feat/fNN-...), with a test. Type it yourself; use AI only to explain errors"
+   ],
+   [
+    "13:30-14:30",
+    "Lunch / walk"
+   ],
+   [
+    "14:30-15:45",
+    "JOB HUNT: applications + referral outreach"
+   ],
+   [
+    "15:45-16:45",
+    "SHIP: lint + tests, CHANGELOG line, pull request 'Closes #N', merge when CI is green; answer today's 'Explain it' questions out loud and write learning-log/day-NN.md"
+   ]
   ],
-  "days": [
-    {
-      "day": 1,
-      "week": 1,
-      "type": "build",
-      "goal": "Dev setup, Python reactivated, your project created",
-      "topics": [
-        "Python basics: variables, if/else, loops, functions",
-        "Git: commit, push, branch, pull request",
-        "uv projects, pytest, ruff"
-      ],
-      "build": "Create the project yourself with uv: a `shipready` package with a version number and a small text helper (word and character counts) with tests. Every later feature plugs into this structure, and CI checks it on every pull request. Done when: `uv init --package` project with `src/shipready/__init__.py` holding __version__; text_stats(text) returns word and character counts; 2 tests pass with `uv run pytest`; `uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop).",
-      "deliverable": "First commit of the starter files, then a PR that closes #1 (F01); learning-log/day-01.md",
-      "job_hunt": "Apply to Celonis Galaxy Graduate Program (Bangalore). Set up the application tracker.",
-      "ship": {
-        "id": "F01",
-        "title": "Project setup: a uv package with tests and a clean lint",
-        "issue": 1,
-        "release": "v0.1.0"
-      }
-    },
-    {
-      "day": 2,
-      "week": 1,
-      "type": "build",
-      "goal": "Functions, loops, lists and dicts with confidence",
-      "topics": [
-        "Functions and return values",
-        "Loops over lists/dicts",
-        "Reading problem statements"
-      ],
-      "build": "chunk_text(text, size, overlap) splits long text into chunks that overlap, so no answer is cut in half. Done when: chunk_text() in src/shipready/chunking.py; 3 tests: short text, long text, overlap is correct.",
-      "deliverable": "PR merged that closes #2 (F02); CHANGELOG line added; learning-log/day-02.md",
-      "job_hunt": "Apply: Lyzr Solutions Architect India, Ema Solutions Architect. 3 outreach messages.",
-      "ship": {
-        "id": "F02",
-        "title": "Split documents into overlapping chunks",
-        "issue": 2,
-        "release": "v0.1.0"
-      }
-    },
-    {
-      "day": 3,
-      "week": 1,
-      "type": "build",
-      "goal": "Files, errors and settings",
-      "topics": [
-        "Exceptions: try/except, raise",
-        "Reading files and folders",
-        "Secrets in .env",
-        "Tests with temporary folders"
-      ],
-      "build": "load_documents(folder) reads .md/.txt files into {path, text} records; settings come from .env with a clear error when a key is missing. Done when: load_documents() returns one record per file and skips other file types; Missing GEMINI_API_KEY gives a readable error, not a stack trace; Tests use a temporary folder.",
-      "deliverable": "PR merged that closes #3 (F03); CHANGELOG line added; learning-log/day-03.md",
-      "job_hunt": "1 application + 3 outreach",
-      "ship": {
-        "id": "F03",
-        "title": "Load a folder of Markdown documents",
-        "issue": 3,
-        "release": "v0.1.0"
-      }
-    },
-    {
-      "day": 4,
-      "week": 1,
-      "type": "build",
-      "goal": "Understand LLMs and make your first LLM call",
-      "topics": [
-        "Tokens, context window, inference",
-        "Why LLMs hallucinate",
-        "Gemini API (free tier)"
-      ],
-      "build": "generate(prompt) calls the Gemini free tier and returns a dictionary with the reply text and token counts. A provider setting (from .env) switches to a built-in fake reply, so tests and CI never need an API key. Done when: `uv run python scripts/ask.py` asks for a question with input() and prints Gemini's reply; Token counts are printed; generate(prompt, provider=\"fake\") returns a fixed reply without calling the internet (tested).",
-      "deliverable": "PR merged that closes #4 (F04); CHANGELOG line added; learning-log/day-04.md",
-      "job_hunt": "1 application + 3 outreach",
-      "ship": {
-        "id": "F04",
-        "title": "First real LLM call with Gemini",
-        "issue": 4,
-        "release": "v0.1.0"
-      }
-    },
-    {
-      "day": 5,
-      "week": 1,
-      "type": "build",
-      "goal": "Reliable prompts and JSON outputs",
-      "topics": [
-        "System prompts, few-shot",
-        "JSON and structured output with Pydantic",
-        "Retries and fallback to Groq"
-      ],
-      "build": "generate_json() returns JSON validated by a Pydantic model; a failed call is retried with a short wait (try/except + time.sleep), then falls back to Groq. Done when: generate_json() validates the reply against a Pydantic model (as in Gemini's structured-output guide); Retries up to 3 times with a growing wait, then calls Groq; A test uses a fake provider that always raises an error and checks that the fallback is used.",
-      "deliverable": "PR merged that closes #5 (F05); CHANGELOG line added; learning-log/day-05.md",
-      "job_hunt": "1 application + 3 outreach",
-      "ship": {
-        "id": "F05",
-        "title": "JSON output, retries and Groq fallback",
-        "issue": 5,
-        "release": "v0.1.0"
-      }
-    },
-    {
-      "day": 6,
-      "week": 1,
-      "type": "build",
-      "goal": "Tests, logging, cost and libraries",
-      "topics": [
-        "pytest",
-        "Python logging",
-        "Cost per call from token prices",
-        "Modules and sys.argv"
-      ],
-      "build": "Every LLM call logs provider, model, tokens, latency and an estimated cost in USD, using Gemini's published prices. Done when: The result dictionary includes cost_usd and latency_ms; estimate_cost(input_tokens, output_tokens) is tested against hand-calculated values; ≥6 tests for the LLM code pass with the fake provider; CI green.",
-      "deliverable": "PR merged that closes #6 (F06); CHANGELOG line added; learning-log/day-06.md",
-      "job_hunt": "1 application + 3 outreach",
-      "ship": {
-        "id": "F06",
-        "title": "Cost estimate and structured logs per LLM call",
-        "issue": 6,
-        "release": "v0.1.0"
-      }
-    },
-    {
-      "day": 7,
-      "week": 1,
-      "type": "review",
-      "goal": "Lighter Sunday: release v0.1.0",
-      "topics": [
-        "Review Python + LLM client"
-      ],
-      "build": "Re-implement chunk_text from memory (no peeking). Then follow docs/RELEASING.md: changelog, version bump, tag, release notes, demo of a real LLM call with cost logged.",
-      "deliverable": "GitHub release v0.1.0 published with notes + demo; milestone closed; LinkedIn post",
-      "job_hunt": "Weekly pipeline review",
-      "release": {
-        "version": "v0.1.0",
-        "title": "Talks to a real LLM"
-      }
-    },
-    {
-      "day": 8,
-      "week": 2,
-      "type": "build",
-      "goal": "Embeddings and document ingestion",
-      "topics": [
-        "What embeddings are",
-        "Chunking strategies",
-        "Gemini embeddings API"
-      ],
-      "build": "`uv run python scripts/ingest.py <folder>` chunks and embeds documents with Gemini embeddings and saves the index to a JSON file. Done when: Demo corpus license checked (GitLab Handbook; fallback FastAPI docs, MIT); Folder path read from the command line with sys.argv; Index of ≥200 chunks saved as JSON and loaded back correctly (tested).",
-      "deliverable": "PR merged that closes #7 (F07); CHANGELOG line added; learning-log/day-08.md",
-      "job_hunt": "2 applications + 3 outreach",
-      "ship": {
-        "id": "F07",
-        "title": "Ingest: embed chunks and save an index",
-        "issue": 7,
-        "release": "v0.2.0"
-      }
-    },
-    {
-      "day": 9,
-      "week": 2,
-      "type": "build",
-      "goal": "Retrieval from scratch",
-      "topics": [
-        "RAG pipeline",
-        "Cosine similarity",
-        "Top-k retrieval"
-      ],
-      "build": "search(query, k) ranks chunks by cosine similarity, written in plain Python so you understand exactly what a vector search does. (On Day 23, Postgres + pgvector takes over the same job at scale, and you'll check both give the same answers.) Done when: cosine_similarity(a, b) tested on vectors you can work out by hand; search() returns the top k chunks with scores; 3 tests: a known question returns its known source.",
-      "deliverable": "PR merged that closes #8 (F08); CHANGELOG line added; learning-log/day-09.md",
-      "job_hunt": "2 applications + 3 outreach",
-      "ship": {
-        "id": "F08",
-        "title": "Retrieve the top-k relevant chunks",
-        "issue": 8,
-        "release": "v0.2.0"
-      }
-    },
-    {
-      "day": 10,
-      "week": 2,
-      "type": "build",
-      "goal": "Your first API, with grounded answers",
-      "topics": [
-        "FastAPI routes and auto docs",
-        "Grounding prompts and citations",
-        "Saying 'I don't know'",
-        "Testing endpoints with TestClient"
-      ],
-      "build": "Create the FastAPI app. POST /ask answers only from retrieved chunks, cites them, and says 'I don't know' when nothing relevant is found. Done when: `uv run uvicorn shipready.api:app` serves /health, /version and /ask, all visible in /docs; /ask returns answer + cited chunk ids and refuses when the best score is below a threshold; Tests use FastAPI's TestClient; 30-second screen recording of 5 questions.",
-      "deliverable": "PR merged that closes #9 (F09); CHANGELOG line added; learning-log/day-10.md",
-      "job_hunt": "2 applications + 3 outreach",
-      "ship": {
-        "id": "F09",
-        "title": "Your API: /health, /version and grounded answers on /ask",
-        "issue": 9,
-        "release": "v0.2.0"
-      }
-    },
-    {
-      "day": 11,
-      "week": 2,
-      "type": "build",
-      "goal": "Pull a customer's docs from Notion",
-      "topics": [
-        "HTTP methods, REST, status codes",
-        "Calling an API with requests and a token",
-        "Notion API: pages and blocks"
-      ],
-      "build": "Pull a customer's pages from a Notion workspace (with a read-only integration token) instead of asking them to export files. Real teams keep their knowledge in tools like Notion, not in Markdown folders. Done when: `uv run python scripts/ingest.py --notion <page-id>` imports a page and its sub-pages as documents; Token read from NOTION_TOKEN in .env, never committed; A test turns a saved Notion API response (a JSON file in tests/) into documents, with no network.",
-      "deliverable": "PR merged that closes #10 (F10); CHANGELOG line added; learning-log/day-11.md",
-      "job_hunt": "2 applications + 3 outreach",
-      "ship": {
-        "id": "F10",
-        "title": "Ingest straight from Notion",
-        "issue": 10,
-        "release": "v0.2.0"
-      }
-    },
-    {
-      "day": 12,
-      "week": 2,
-      "type": "build",
-      "goal": "Validation, errors and cost guards",
-      "topics": [
-        "Pydantic models",
-        "HTTP error codes",
-        "Rate limiting",
-        "Daily cost cap"
-      ],
-      "build": "Per-IP rate limit (HTTP 429) and a DAILY_COST_LIMIT_USD guard, so a public demo can't run up a bill. Done when: Over-limit requests get 429 (tested); Calls are refused once today's estimated spend reaches the cap (tested).",
-      "deliverable": "PR merged that closes #11 (F11); CHANGELOG line added; learning-log/day-12.md",
-      "job_hunt": "2 applications + 3 outreach",
-      "ship": {
-        "id": "F11",
-        "title": "Rate limit and daily cost cap",
-        "issue": 11,
-        "release": "v0.2.0"
-      }
-    },
-    {
-      "day": 13,
-      "week": 2,
-      "type": "build",
-      "goal": "Ship it: your API on a public URL",
-      "topics": [
-        "Writing a Dockerfile for FastAPI",
-        "Render free web service",
-        "Env vars and secrets in the cloud"
-      ],
-      "build": "The Docker image (with the demo index baked in) runs on Render's free tier. Done when: Public https://….onrender.com/docs works; API keys set as Render environment variables, never in git; Free UptimeRobot monitor pings /health every 5 minutes, so the free instance doesn't sleep during the day; README links the live URL.",
-      "deliverable": "PR merged that closes #12 (F12); CHANGELOG line added; learning-log/day-13.md",
-      "job_hunt": "2 applications + 3 outreach",
-      "ship": {
-        "id": "F12",
-        "title": "Deploy the API to Render (public URL)",
-        "issue": 12,
-        "release": "v0.2.0"
-      }
-    },
-    {
-      "day": 14,
-      "week": 2,
-      "type": "review",
-      "goal": "Lighter Sunday: release v0.2.0, your first public demo",
-      "topics": [
-        "Review"
-      ],
-      "build": "Draw the architecture diagram for the README. Release v0.2.0 with a 60-second demo of cited answers on the live URL. Ask 3–5 developers to try it and open user-feedback issues.",
-      "deliverable": "GitHub release v0.2.0 published with notes + demo; milestone closed; LinkedIn post",
-      "job_hunt": "Weekly pipeline review; start applying with the live link",
-      "release": {
-        "version": "v0.2.0",
-        "title": "Cited answers, live on the internet"
-      }
-    },
-    {
-      "day": 15,
-      "week": 3,
-      "type": "build",
-      "goal": "Evals: measure retrieval",
-      "topics": [
-        "Why evals",
-        "Golden datasets",
-        "hit@k / recall@k"
-      ],
-      "build": "`shipready eval` measures how often the right source is in the top 3 / top 5. Done when: evals/golden.jsonl with 20 questions + expected sources; Prints hit@3 and hit@5 for your own bot.",
-      "deliverable": "PR merged that closes #13 (F13); CHANGELOG line added; learning-log/day-15.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F13",
-        "title": "Golden set and retrieval eval (hit@k)",
-        "issue": 13,
-        "release": "v0.3.0"
-      }
-    },
-    {
-      "day": 16,
-      "week": 3,
-      "type": "build",
-      "goal": "LLM-as-judge",
-      "topics": [
-        "Rubrics",
-        "Faithfulness / groundedness",
-        "Answer relevance",
-        "Judge agreement"
-      ],
-      "build": "A judge model scores each answer 1–5 with a reason; agreement with your own labels is measured. Done when: judge.py returns JSON {score, reason}; 10 answers hand-labelled; agreement % printed.",
-      "deliverable": "PR merged that closes #14 (F14); CHANGELOG line added; learning-log/day-16.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F14",
-        "title": "LLM-as-judge for faithfulness and relevance",
-        "issue": 14,
-        "release": "v0.3.0"
-      }
-    },
-    {
-      "day": 17,
-      "week": 3,
-      "type": "build",
-      "goal": "Two reports: one for engineers, one for the buyer",
-      "topics": [
-        "LLM system patterns",
-        "Synthetic test generation",
-        "Writing for a non-technical buyer"
-      ],
-      "build": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 24. Done when: generate_questions(docs, n) works; One command writes report.md and go-live-brief.md; The brief fits on one page and uses no jargon (have a non-engineer read it).",
-      "deliverable": "PR merged that closes #15 (F15); CHANGELOG line added; learning-log/day-17.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F15",
-        "title": "SHIP / FIX-FIRST report + one-page go-live brief",
-        "issue": 15,
-        "release": "v0.3.0"
-      }
-    },
-    {
-      "day": 18,
-      "week": 3,
-      "type": "build",
-      "goal": "Run it like a customer pilot",
-      "topics": [
-        "Discovery: the customer's problem",
-        "Success criteria agreed up front",
-        "Demo storytelling: problem → proof → verdict"
-      ],
-      "build": "Frame one public document set as a customer's pilot: their problem, 3 success criteria agreed up front, and a scripted 3-minute demo that ends with the go-live brief. Done when: docs/pilot-scenario.md: customer problem, success criteria, demo script; The demo runs end to end on the live API; 3-minute recording linked from the README.",
-      "deliverable": "PR merged that closes #16 (F16); CHANGELOG line added; learning-log/day-18.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F16",
-        "title": "Customer pilot demo scenario",
-        "issue": 16,
-        "release": "v0.3.0"
-      }
-    },
-    {
-      "day": 19,
-      "week": 3,
-      "type": "build",
-      "goal": "Prompt-injection tests",
-      "topics": [
-        "OWASP LLM Top 10",
-        "Prompt injection",
-        "Defense in depth"
-      ],
-      "build": "≥15 scored injection attacks; the system prompt is hardened and the block rate is in the report. Done when: evals/injection.jsonl with ≥15 attacks; % blocked shown in report.md.",
-      "deliverable": "PR merged that closes #17 (F17); CHANGELOG line added; learning-log/day-19.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F17",
-        "title": "Prompt-injection test pack",
-        "issue": 17,
-        "release": "v0.3.0"
-      }
-    },
-    {
-      "day": 20,
-      "week": 3,
-      "type": "build",
-      "goal": "PII guardrails",
-      "topics": [
-        "Regular expressions",
-        "PII detection/redaction",
-        "Logging hygiene"
-      ],
-      "build": "Emails, phone numbers and ID numbers are masked before they reach the model or the logs. Done when: pii.py redacts emails, phones and ID patterns; A test proves no PII reaches logs or the LLM prompt.",
-      "deliverable": "PR merged that closes #18 (F18); CHANGELOG line added; learning-log/day-20.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F18",
-        "title": "PII redaction before LLM calls and logs",
-        "issue": 18,
-        "release": "v0.3.0"
-      }
-    },
-    {
-      "day": 21,
-      "week": 3,
-      "type": "review",
-      "goal": "Lighter Sunday: release v0.3.0 + DEMO PRACTICE #1",
-      "topics": [
-        "Review",
-        "Demo storytelling"
-      ],
-      "build": "Rehearse the customer pilot demo (docs/pilot-scenario.md) three times; record the best take; fix 3 things. Release v0.3.0 with the go-live brief and the demo recording.",
-      "deliverable": "GitHub release v0.3.0 published with notes + demo; milestone closed; LinkedIn post",
-      "job_hunt": "Weekly pipeline review",
-      "release": {
-        "version": "v0.3.0",
-        "title": "The ship-readiness report"
-      }
-    },
-    {
-      "day": 22,
-      "week": 4,
-      "type": "build",
-      "goal": "Trace every request",
-      "topics": [
-        "SQL basics",
-        "SQLite from Python",
-        "Request tracing"
-      ],
-      "build": "Each /ask writes a trace: request id, question, retrieved ids, latency, tokens, cost, error. Done when: traces table in SQLite; SQL query shows today's request count and cost; p95 latency computed in Python from the latency column.",
-      "deliverable": "PR merged that closes #19 (F19); CHANGELOG line added; learning-log/day-22.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F19",
-        "title": "Trace every request",
-        "issue": 19,
-        "release": "v0.4.0"
-      }
-    },
-    {
-      "day": 23,
-      "week": 4,
-      "type": "build",
-      "goal": "Real database: Postgres + pgvector",
-      "topics": [
-        "Postgres from Python (psycopg)",
-        "pgvector on Neon Free"
-      ],
-      "build": "Chunks and traces move to Neon's free Postgres, with pgvector for search (SQLite stays as the local fallback). Done when: App runs against Neon via DATABASE_URL; Same retrieval results as the NumPy version on the golden set.",
-      "deliverable": "PR merged that closes #20 (F20); CHANGELOG line added; learning-log/day-23.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F20",
-        "title": "Postgres + pgvector on Neon",
-        "issue": 20,
-        "release": "v0.4.0"
-      }
-    },
-    {
-      "day": 24,
-      "week": 4,
-      "type": "build",
-      "goal": "Ops dashboard + MOCK INTERVIEW #1",
-      "topics": [
-        "Streamlit",
-        "Charts from SQL"
-      ],
-      "build": "Requests, latency, token cost, errors and eval scores over time, read from the traces table. Done when: `streamlit run dashboard/app.py` shows ≥5 charts (requests, latency, cost, errors, eval scores); An 'Eval report' page shows the latest report.md and go-live brief; Works against Neon.",
-      "deliverable": "PR merged that closes #21 (F21); CHANGELOG line added; learning-log/day-24.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F21",
-        "title": "Ops dashboard (Streamlit)",
-        "issue": 21,
-        "release": "v0.4.0"
-      }
-    },
-    {
-      "day": 25,
-      "week": 4,
-      "type": "build",
-      "goal": "Agents and tool use",
-      "topics": [
-        "Workflows vs agents",
-        "Function calling"
-      ],
-      "build": "An agent with tools (search docs, inspect chunk) proposes a fix for each failed eval case. Done when: Uses Gemini function calling; Produces a fix suggestion for ≥3 failed cases.",
-      "deliverable": "PR merged that closes #22 (F22); CHANGELOG line added; learning-log/day-25.md",
-      "job_hunt": "Christmas: 2 applications",
-      "ship": {
-        "id": "F22",
-        "title": "Triage agent for failed eval cases",
-        "issue": 22,
-        "release": "v0.4.0"
-      }
-    },
-    {
-      "day": 26,
-      "week": 4,
-      "type": "build",
-      "goal": "MCP server",
-      "topics": [
-        "MCP servers, tools, clients"
-      ],
-      "build": "Use ShipReady from Claude or any MCP client. Done when: mcp_server.py exposes ask and run_eval; Screenshot of an eval run through an MCP client.",
-      "deliverable": "PR merged that closes #23 (F23); CHANGELOG line added; learning-log/day-26.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F23",
-        "title": "MCP server: ask and run_eval tools",
-        "issue": 23,
-        "release": "v0.4.0"
-      }
-    },
-    {
-      "day": 27,
-      "week": 4,
-      "type": "build",
-      "goal": "Deploy the dashboard; docker compose; CI",
-      "topics": [
-        "Docker Compose",
-        "GitHub Actions",
-        "Streamlit Community Cloud"
-      ],
-      "build": "Public dashboard on Streamlit Community Cloud; `docker compose up` runs API + dashboard from a fresh clone. Done when: Public dashboard URL works (Streamlit Community Cloud); `docker compose up` starts API + dashboard from a fresh clone; CI builds the image.",
-      "deliverable": "PR merged that closes #24 (F24); CHANGELOG line added; learning-log/day-27.md",
-      "job_hunt": "3 applications + 4 outreach",
-      "ship": {
-        "id": "F24",
-        "title": "Deploy the dashboard + docker compose",
-        "issue": 24,
-        "release": "v0.4.0"
-      }
-    },
-    {
-      "day": 28,
-      "week": 4,
-      "type": "review",
-      "goal": "Lighter Sunday: release v0.4.0 + MOCK INTERVIEW #2",
-      "topics": [
-        "Docs that let a company self-deploy",
-        "Launch"
-      ],
-      "build": "Finish the README (hook, GIF, quickstart, market-gap table, deploy guide). Release v0.4.0 with the dashboard as the demo. Mock technical interview: explain RAG, evals and your trade-offs.",
-      "deliverable": "GitHub release v0.4.0 published with notes + demo; milestone closed; LinkedIn post",
-      "job_hunt": "Weekly pipeline review",
-      "release": {
-        "version": "v0.4.0",
-        "title": "Production operations"
-      }
-    },
-    {
-      "day": 29,
-      "week": 5,
-      "type": "build",
-      "goal": "System design for AI interviews",
-      "topics": [
-        "GenAI platform design",
-        "Lessons from production LLM apps"
-      ],
-      "build": "Close the top issues opened by people who tried v0.2–v0.4, and write system-design notes on scaling ShipReady. Done when: ≥2 user-feedback issues closed; docs/system-design.md written.",
-      "deliverable": "PR merged that closes #25 (F25); CHANGELOG line added; learning-log/day-29.md",
-      "job_hunt": "5 applications + 5 outreach (full push begins)",
-      "ship": {
-        "id": "F25",
-        "title": "First fixes requested by real users",
-        "issue": 25,
-        "release": "v1.0.0"
-      }
-    },
-    {
-      "day": 30,
-      "week": 5,
-      "type": "review",
-      "goal": "Release v1.0.0 + MOCK INTERVIEW #3",
-      "topics": [
-        "Final verification",
-        "Full mock interview"
-      ],
-      "build": "Run the VERIFICATION checklist on ShipReady. Release v1.0.0. Update resume bullets with real metrics from the releases. Full mock: 2-minute demo + system design + behavioural.",
-      "deliverable": "GitHub release v1.0.0 published with notes + demo; milestone closed; LinkedIn post",
-      "job_hunt": "5 applications + 5 outreach",
-      "release": {
-        "version": "v1.0.0",
-        "title": "Launch"
-      }
-    }
+  "depth": [
+   [
+    "07:00-07:30",
+    "Plan + one 15-minute Exercism exercise with no AI"
+   ],
+   [
+    "07:30-11:30",
+    "LEARN: today's resources, slowly; pause and type out every example"
+   ],
+   [
+    "11:30-13:30",
+    "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+   ],
+   [
+    "13:30-14:30",
+    "Lunch / walk"
+   ],
+   [
+    "14:30-15:45",
+    "JOB HUNT: applications + referral outreach"
+   ],
+   [
+    "15:45-16:45",
+    "EXPLAIN: answer today's questions out loud (record yourself), write learning-log/day-NN.md, mark shaky answers"
+   ]
+  ],
+  "sunday": [
+   [
+    "09:00-11:00",
+    "BUFFER: finish or carry over any open feature of the week; fix bugs"
+   ],
+   [
+    "11:00-13:00",
+    "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+   ],
+   [
+    "14:00-15:00",
+    "JOB HUNT: weekly pipeline review + follow-ups"
+   ],
+   [
+    "15:00-16:00",
+    "LinkedIn post: this week's release (demo + link)"
+   ]
   ]
+ },
+ "weeks": [
+  {
+   "week": 1,
+   "title": "Python, Git and your first LLM call",
+   "milestone": "Release v0.1.0: Talks to a real LLM"
+  },
+  {
+   "week": 2,
+   "title": "Depth day, reliable LLM calls, embeddings and retrieval",
+   "milestone": "Release v0.2.0: Reliable LLM calls and retrieval from scratch"
+  },
+  {
+   "week": 3,
+   "title": "An API, real customer data, a public URL and the first eval",
+   "milestone": "Release v0.3.0: Cited answers, live on the internet"
+  },
+  {
+   "week": 4,
+   "title": "The ship-readiness report: judge, reports, pilot demo, safety",
+   "milestone": "Release v0.4.0: The ship-readiness report"
+  },
+  {
+   "week": 5,
+   "title": "Production ops: traces, Postgres, dashboard, agents, MCP",
+   "milestone": "Release v0.5.0: Production operations"
+  },
+  {
+   "week": 6,
+   "title": "Launch, interview depth and the job push",
+   "milestone": "Release v1.0.0: Launch"
+  }
+ ],
+ "days": [
+  {
+   "day": 1,
+   "week": 1,
+   "type": "build",
+   "goal": "Dev setup, Python reactivated, your project created",
+   "topics": [
+    "Python basics: variables, if/else, loops, functions",
+    "Git: commit, push, branch, pull request",
+    "uv projects, pytest, ruff"
+   ],
+   "build": "Create the project yourself with uv: a `shipready` package with a version number and a small text helper (word and character counts) with tests. Every later feature plugs into this structure, and CI checks it on every pull request. Done when: `uv init --package` project with `src/shipready/__init__.py` holding __version__; text_stats(text) returns word and character counts; 2 tests pass with `uv run pytest`; `uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop).",
+   "deliverable": "First commit of the starter files, then a PR that closes #1 (F01); learning-log/day-01.md",
+   "job_hunt": "Apply to Celonis Galaxy Graduate Program (Bangalore). Set up the application tracker.",
+   "ship": {
+    "id": "F01",
+    "title": "Project setup: a uv package with tests and a clean lint",
+    "issue": 1,
+    "release": "v0.1.0"
+   },
+   "explain": [
+    "What does `uv run` do that plain `python` doesn't?",
+    "How does `from shipready import text_stats` find your code in src/shipready?",
+    "Why open a pull request when you are the only developer?"
+   ]
+  },
+  {
+   "day": 2,
+   "week": 1,
+   "type": "build",
+   "goal": "Functions, loops, lists and dicts with confidence",
+   "topics": [
+    "Functions and return values",
+    "Loops over lists/dicts",
+    "Reading problem statements",
+    "Slicing strings and lists"
+   ],
+   "build": "chunk_text(text, size, overlap) splits long text into chunks that overlap, so no answer is cut in half. Done when: chunk_text() in src/shipready/chunking.py; 3 tests: short text, long text, overlap is correct.",
+   "deliverable": "PR merged that closes #2 (F02); CHANGELOG line added; learning-log/day-02.md",
+   "job_hunt": "Apply: Lyzr Solutions Architect India, Ema Solutions Architect. 3 outreach messages.",
+   "ship": {
+    "id": "F02",
+    "title": "Split documents into overlapping chunks",
+    "issue": 2,
+    "release": "v0.1.0"
+   },
+   "explain": [
+    "Walk through chunk_text on a 25-character text with size 10 and overlap 3: what are the chunks?",
+    "Why overlap at all? What breaks with 0 overlap, and with overlap ≥ size?",
+    "What does text[i:i+size] return when i+size is past the end of the text?"
+   ]
+  },
+  {
+   "day": 3,
+   "week": 1,
+   "type": "build",
+   "goal": "Files, errors and settings",
+   "topics": [
+    "Exceptions: try/except, raise",
+    "Reading files and listing folders (pathlib)",
+    "Secrets in .env",
+    "Tests with temporary folders"
+   ],
+   "build": "load_documents(folder) reads .md/.txt files into {path, text} records; settings come from .env with a clear error when a key is missing. Done when: load_documents() returns one record per file and skips other file types; Missing GEMINI_API_KEY gives a readable error, not a stack trace; Tests use a temporary folder.",
+   "deliverable": "PR merged that closes #3 (F03); CHANGELOG line added; learning-log/day-03.md",
+   "job_hunt": "1 application + 3 outreach",
+   "ship": {
+    "id": "F03",
+    "title": "Load a folder of Markdown documents",
+    "issue": 3,
+    "release": "v0.1.0"
+   },
+   "explain": [
+    "Why is the API key in .env and not in the code, and what stops .env being committed?",
+    "What's the difference between catching an exception and raising your own?",
+    "Why do the tests use tmp_path instead of a real folder?"
+   ]
+  },
+  {
+   "day": 4,
+   "week": 1,
+   "type": "build",
+   "goal": "Understand LLMs and make your first LLM call",
+   "topics": [
+    "Tokens, context window, inference",
+    "Why LLMs hallucinate",
+    "Gemini API (free tier)"
+   ],
+   "build": "generate(prompt) calls the Gemini free tier and returns a dictionary with the reply text and token counts. A provider setting (from .env) switches to a built-in fake reply, so tests and CI never need an API key. Done when: `uv run python scripts/ask.py` asks for a question with input() and prints Gemini's reply; Token counts are printed; generate(prompt, provider=\"fake\") returns a fixed reply without calling the internet (tested).",
+   "deliverable": "PR merged that closes #4 (F04); CHANGELOG line added; learning-log/day-04.md",
+   "job_hunt": "1 application + 3 outreach",
+   "ship": {
+    "id": "F04",
+    "title": "First real LLM call with Gemini",
+    "issue": 4,
+    "release": "v0.1.0"
+   },
+   "explain": [
+    "What is a token, and why do you pay per token?",
+    "Why do LLMs hallucinate, and what does RAG change about that?",
+    "Why does generate() have a fake provider? What would break in CI without it?"
+   ]
+  },
+  {
+   "day": 5,
+   "week": 1,
+   "type": "review",
+   "goal": "Lighter Sunday: release v0.1.0",
+   "topics": [
+    "Review Python + LLM client"
+   ],
+   "build": "Live drill: re-implement chunk_text and generate(provider='fake') from memory in 20 minutes (no AI, no notes). Then follow docs/RELEASING.md: changelog, version bump, tag, release notes, demo of a real LLM call.",
+   "deliverable": "GitHub release v0.1.0 published with notes + demo; milestone closed; LinkedIn post",
+   "job_hunt": "Weekly pipeline review",
+   "release": {
+    "version": "v0.1.0",
+    "title": "Talks to a real LLM"
+   },
+   "explain": [
+    "Explain v0.1.0 to a non-engineer in 60 seconds."
+   ]
+  },
+  {
+   "day": 6,
+   "week": 2,
+   "type": "depth",
+   "goal": "Depth day: classes, type hints, testing and modules",
+   "topics": [
+    "Classes and objects (Pydantic models are classes)",
+    "Type hints, comprehensions, docstrings",
+    "Unit tests: what to test and why",
+    "How Python finds your modules"
+   ],
+   "build": "No new feature today. 1) LEARN the lessons below. 2) LIVE DRILL (timer on, no AI, no notes): in a blank folder, rebuild text_stats, chunk_text and load_documents with their tests in 60 minutes, then compare with your real code. 3) If the drill shows type hints or docstrings are missing in F01–F03, add them in a small PR ('refactor: type hints'). 4) Solve 2 Exercism exercises.",
+   "deliverable": "Drill notes in learning-log/day-06.md (time taken, where you got stuck, what you looked up); optional refactor PR; 2 Exercism exercises done",
+   "job_hunt": "1 application + 3 outreach",
+   "explain": [
+    "What's the difference between a class and an object? Show it in 5 lines.",
+    "Type hints do nothing at runtime, so why use them?",
+    "What should a good test for chunk_text check, and what should it not?"
+   ]
+  },
+  {
+   "day": 7,
+   "week": 2,
+   "type": "build",
+   "goal": "Reliable prompts and JSON outputs",
+   "topics": [
+    "System prompts, few-shot",
+    "JSON and structured output with Pydantic",
+    "Retries with exponential backoff, then fallback to Groq"
+   ],
+   "build": "generate_json() returns JSON validated by a Pydantic model; a failed call is retried with a short wait (try/except + time.sleep), then falls back to Groq. Done when: generate_json() validates the reply against a Pydantic model (as in Gemini's structured-output guide); Retries up to 3 times with a growing wait, then calls Groq; A test uses a fake provider that always raises an error and checks that the fallback is used.",
+   "deliverable": "PR merged that closes #5 (F05); CHANGELOG line added; learning-log/day-07.md",
+   "job_hunt": "1 application + 3 outreach",
+   "ship": {
+    "id": "F05",
+    "title": "JSON output, retries and Groq fallback",
+    "issue": 5,
+    "release": "v0.2.0"
+   },
+   "explain": [
+    "Why does the wait double between retries, and why add random jitter?",
+    "What happens when Gemini returns JSON that doesn't match your Pydantic model?",
+    "When is falling back to another provider a bad idea?"
+   ]
+  },
+  {
+   "day": 8,
+   "week": 2,
+   "type": "build",
+   "goal": "Tests, logging, cost and libraries",
+   "topics": [
+    "pytest",
+    "Python logging",
+    "Cost per call from token prices",
+    "Modules and sys.argv"
+   ],
+   "build": "Every LLM call logs provider, model, tokens, latency and an estimated cost in USD, using Gemini's published prices. Done when: The result dictionary includes cost_usd and latency_ms; estimate_cost(input_tokens, output_tokens) is tested against hand-calculated values; ≥6 tests for the LLM code pass with the fake provider; CI green.",
+   "deliverable": "PR merged that closes #6 (F06); CHANGELOG line added; learning-log/day-08.md",
+   "job_hunt": "1 application + 3 outreach",
+   "ship": {
+    "id": "F06",
+    "title": "Cost estimate and structured logs per LLM call",
+    "issue": 6,
+    "release": "v0.2.0"
+   },
+   "explain": [
+    "Work out the cost of a call with 1,200 input and 300 output tokens from Gemini's price page.",
+    "Why logging instead of print()?",
+    "Why measure latency with time.perf_counter() rather than time.time()?"
+   ]
+  },
+  {
+   "day": 9,
+   "week": 2,
+   "type": "build",
+   "goal": "Embeddings and document ingestion",
+   "topics": [
+    "What embeddings are",
+    "Chunking strategies",
+    "Gemini embeddings API",
+    "Rate limits and batching"
+   ],
+   "build": "`uv run python scripts/ingest.py <folder>` chunks and embeds documents with Gemini embeddings and saves the index to a JSON file. Done when: Demo corpus license checked (GitLab Handbook; fallback FastAPI docs, MIT); Folder path read from the command line with sys.argv; Index of ≥200 chunks saved as JSON and loaded back correctly (tested).",
+   "deliverable": "PR merged that closes #7 (F07); CHANGELOG line added; learning-log/day-09.md",
+   "job_hunt": "2 applications + 3 outreach",
+   "ship": {
+    "id": "F07",
+    "title": "Ingest: embed chunks and save an index",
+    "issue": 7,
+    "release": "v0.2.0"
+   },
+   "explain": [
+    "What is an embedding, in one sentence a buyer would understand?",
+    "Your 2,000 chunks hit the free-tier rate limit. What do you do?",
+    "How did you choose chunk size and overlap?"
+   ]
+  },
+  {
+   "day": 10,
+   "week": 2,
+   "type": "build",
+   "goal": "Retrieval from scratch",
+   "topics": [
+    "RAG pipeline",
+    "Cosine similarity: dot product and vector length",
+    "Top-k retrieval"
+   ],
+   "build": "search(query, k) ranks chunks by cosine similarity, written in plain Python so you understand exactly what a vector search does. (On Day 29, Postgres + pgvector takes over the same job at scale, and you'll check both give the same answers.) Done when: cosine_similarity(a, b) tested on vectors you can work out by hand; search() returns the top k chunks with scores; 3 tests: a known question returns its known source.",
+   "deliverable": "PR merged that closes #8 (F08); CHANGELOG line added; learning-log/day-10.md",
+   "job_hunt": "2 applications + 3 outreach",
+   "ship": {
+    "id": "F08",
+    "title": "Retrieve the top-k relevant chunks",
+    "issue": 8,
+    "release": "v0.2.0"
+   },
+   "explain": [
+    "Compute the cosine similarity of [1, 0] and [1, 1] by hand.",
+    "Why cosine similarity rather than plain distance for text embeddings?",
+    "Your search is slow at 1 million chunks. What changes?"
+   ]
+  },
+  {
+   "day": 11,
+   "week": 2,
+   "type": "depth",
+   "goal": "Depth day: how APIs and RAG really work",
+   "topics": [
+    "HTTP, REST and status codes",
+    "Type hints in FastAPI",
+    "async def vs def",
+    "Chunk size and overlap trade-offs",
+    "Faking LLM calls in tests (monkeypatch)"
+   ],
+   "build": "No new feature today. 1) LEARN. 2) LIVE DRILL (no AI, 45 min): in a blank file, write cosine_similarity, a search() over a list of (text, vector) pairs, and tests. 3) EXPERIMENT: run your retrieval with chunk sizes of 300, 800 and 1,500 characters on 5 questions and record which works best and why. This is evidence you will quote in interviews. 4) 2 Exercism exercises.",
+   "deliverable": "Drill notes + chunk-size experiment table in learning-log/day-11.md",
+   "job_hunt": "2 applications + 3 outreach",
+   "explain": [
+    "What happens, step by step, when a client calls POST /ask?",
+    "When should a FastAPI endpoint be `async def`?",
+    "What are the trade-offs of small vs large chunks? Quote your experiment."
+   ]
+  },
+  {
+   "day": 12,
+   "week": 2,
+   "type": "review",
+   "goal": "Lighter Sunday: release v0.2.0",
+   "topics": [
+    "Review"
+   ],
+   "build": "Draw the architecture diagram for the README. Live drill (no AI, 25 min): rebuild cosine_similarity and search() with a test from a blank file. Release v0.2.0 with a 60-second demo: ask a question, see the top chunks with their scores and the cost of the call.",
+   "deliverable": "GitHub release v0.2.0 published with notes + demo; milestone closed; LinkedIn post",
+   "job_hunt": "Weekly pipeline review",
+   "release": {
+    "version": "v0.2.0",
+    "title": "Reliable LLM calls and retrieval from scratch"
+   },
+   "explain": [
+    "Draw ShipReady's architecture from memory and explain each box."
+   ]
+  },
+  {
+   "day": 13,
+   "week": 3,
+   "type": "build",
+   "goal": "Your first API, with grounded answers",
+   "topics": [
+    "FastAPI routes and auto docs",
+    "Grounding prompts and citations",
+    "Saying 'I don't know'",
+    "Testing endpoints with TestClient"
+   ],
+   "build": "Create the FastAPI app. POST /ask answers only from retrieved chunks, cites them, and says 'I don't know' when nothing relevant is found. Done when: `uv run uvicorn shipready.api:app` serves /health, /version and /ask, all visible in /docs; /ask returns answer + cited chunk ids and refuses when the best score is below a threshold; Tests use FastAPI's TestClient; 30-second screen recording of 5 questions.",
+   "deliverable": "PR merged that closes #9 (F09); CHANGELOG line added; learning-log/day-13.md",
+   "job_hunt": "2 applications + 3 outreach",
+   "ship": {
+    "id": "F09",
+    "title": "Your API: /health, /version and grounded answers on /ask",
+    "issue": 9,
+    "release": "v0.3.0"
+   },
+   "explain": [
+    "How does /ask decide to say 'I don't know', and how did you pick the threshold?",
+    "What's the difference between 400, 404, 422 and 500?",
+    "How do you test an endpoint without starting a server?"
+   ]
+  },
+  {
+   "day": 14,
+   "week": 3,
+   "type": "build",
+   "goal": "Pull a customer's docs from Notion",
+   "topics": [
+    "HTTP methods, REST, status codes",
+    "Calling an API with requests and a token",
+    "Notion API: pages and blocks",
+    "Pagination (has_more / next_cursor) and nested pages"
+   ],
+   "build": "Pull a customer's pages from a Notion workspace (with a read-only integration token) instead of asking them to export files. Real teams keep their knowledge in tools like Notion, not in Markdown folders. Follow next_cursor until has_more is false, and walk sub-pages with a to-do list (a list you pop from), so no recursion is needed. Done when: `uv run python scripts/ingest.py --notion <page-id>` imports a page and its sub-pages as documents; Token read from NOTION_TOKEN in .env, never committed; A test turns a saved Notion API response (a JSON file in tests/) into documents, with no network.",
+   "deliverable": "PR merged that closes #10 (F10); CHANGELOG line added; learning-log/day-14.md",
+   "job_hunt": "2 applications + 3 outreach",
+   "ship": {
+    "id": "F10",
+    "title": "Ingest straight from Notion",
+    "issue": 10,
+    "release": "v0.3.0"
+   },
+   "explain": [
+    "How does Notion pagination work, and what bug appears if you ignore has_more?",
+    "How do you walk nested sub-pages without recursion?",
+    "Why a read-only integration token, and where is it kept?"
+   ]
+  },
+  {
+   "day": 15,
+   "week": 3,
+   "type": "build",
+   "goal": "Validation, errors and cost guards",
+   "topics": [
+    "Pydantic models",
+    "HTTP error codes",
+    "Fixed-window rate limiting per client IP",
+    "Daily cost cap"
+   ],
+   "build": "Per-IP rate limit (HTTP 429) and a DAILY_COST_LIMIT_USD guard, so a public demo can't run up a bill. Done when: Over-limit requests get 429 (tested); Calls are refused once today's estimated spend reaches the cap (tested).",
+   "deliverable": "PR merged that closes #11 (F11); CHANGELOG line added; learning-log/day-15.md",
+   "job_hunt": "2 applications + 3 outreach",
+   "ship": {
+    "id": "F11",
+    "title": "Rate limit and daily cost cap",
+    "issue": 11,
+    "release": "v0.3.0"
+   },
+   "explain": [
+    "Explain fixed-window vs token-bucket rate limiting.",
+    "Where does the per-IP count live, and what happens on a restart or with two server copies?",
+    "Why 429 and not 403?"
+   ]
+  },
+  {
+   "day": 16,
+   "week": 3,
+   "type": "build",
+   "goal": "Ship it: your API on a public URL",
+   "topics": [
+    "Writing a Dockerfile for FastAPI",
+    "Render free web service",
+    "Env vars and secrets in the cloud",
+    "Listening on Render's $PORT"
+   ],
+   "build": "The Docker image (with the demo index baked in) runs on Render's free tier. Done when: Public https://….onrender.com/docs works; API keys set as Render environment variables, never in git; Free UptimeRobot monitor pings /health every 5 minutes, so the free instance doesn't sleep during the day; README links the live URL.",
+   "deliverable": "PR merged that closes #12 (F12); CHANGELOG line added; learning-log/day-16.md",
+   "job_hunt": "2 applications + 3 outreach",
+   "ship": {
+    "id": "F12",
+    "title": "Deploy the API to Render (public URL)",
+    "issue": 12,
+    "release": "v0.3.0"
+   },
+   "explain": [
+    "What's the difference between an image and a container?",
+    "Why must the app listen on $PORT on Render?",
+    "The free instance sleeps after 15 idle minutes. What did you do, and what would you do with a budget?"
+   ]
+  },
+  {
+   "day": 17,
+   "week": 3,
+   "type": "depth",
+   "goal": "Depth day: recursion, evals foundations and a rebuild",
+   "topics": [
+    "Recursion (a live-coding staple)",
+    "Why LLM apps need evals",
+    "Agreement: percent vs Cohen's kappa"
+   ],
+   "build": "No new feature today. 1) LEARN (recursion: the first ~60 minutes of the course is enough). 2) LIVE DRILL (no AI, 60 min): rebuild the Notion sub-page walker twice, once with a to-do list and once with recursion, each with a test. 3) Draft 10 golden questions with their expected source documents for the Day 18 eval. 4) Ask 3 people to try the live API and open user-feedback issues. 5) 2 Exercism exercises.",
+   "deliverable": "Drill notes in learning-log/day-17.md; golden-question draft; 3 people asked to try the live API",
+   "job_hunt": "2 applications + 3 outreach",
+   "explain": [
+    "What is a base case, and what happens without one?",
+    "Why do LLM apps need evals if you already have unit tests?",
+    "Two raters agree 90% of the time. Why can that still be weak agreement?"
+   ]
+  },
+  {
+   "day": 18,
+   "week": 3,
+   "type": "build",
+   "goal": "Evals: measure retrieval",
+   "topics": [
+    "Why evals",
+    "Golden datasets",
+    "hit@k / recall@k"
+   ],
+   "build": "`shipready eval` measures how often the right source is in the top 3 / top 5. Done when: evals/golden.jsonl with 20 questions + expected sources; Prints hit@3 and hit@5 for your own bot.",
+   "deliverable": "PR merged that closes #13 (F13); CHANGELOG line added; learning-log/day-18.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F13",
+    "title": "Golden set and retrieval eval (hit@k)",
+    "issue": 13,
+    "release": "v0.3.0"
+   },
+   "explain": [
+    "What is hit@k, and why look at both hit@3 and hit@5?",
+    "Where did your golden questions come from, and how do you stop them being too easy?",
+    "Your hit@5 is 60%. What are the first three things you try?"
+   ]
+  },
+  {
+   "day": 19,
+   "week": 3,
+   "type": "review",
+   "goal": "Lighter Sunday: release v0.3.0, your first public demo",
+   "topics": [
+    "Review",
+    "Demo storytelling"
+   ],
+   "build": "Release v0.3.0 with a 60-second demo of cited answers on the live URL and the first hit@k score. Share it with 3–5 developers and ask for user-feedback issues. Live drill: explain hit@k and how you built the golden set on a whiteboard in 5 minutes, and record it.",
+   "deliverable": "GitHub release v0.3.0 published with notes + demo; milestone closed; LinkedIn post",
+   "job_hunt": "Weekly pipeline review; start applying with the live link",
+   "release": {
+    "version": "v0.3.0",
+    "title": "Cited answers, live on the internet"
+   },
+   "explain": [
+    "Demo the live URL, then explain hit@k and how you built the golden set, in 5 minutes."
+   ]
+  },
+  {
+   "day": 20,
+   "week": 4,
+   "type": "build",
+   "goal": "LLM-as-judge",
+   "topics": [
+    "Rubrics",
+    "Faithfulness / groundedness",
+    "Answer relevance",
+    "Judge agreement: percent and Cohen's kappa"
+   ],
+   "build": "A judge model scores each answer 1–5 with a reason; agreement with your own labels is measured. Done when: judge.py returns JSON {score, reason}; 10 answers hand-labelled; agreement % and Cohen's kappa printed.",
+   "deliverable": "PR merged that closes #14 (F14); CHANGELOG line added; learning-log/day-20.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F14",
+    "title": "LLM-as-judge for faithfulness and relevance",
+    "issue": 14,
+    "release": "v0.4.0"
+   },
+   "explain": [
+    "How do you know your LLM judge can be trusted?",
+    "Why ask the judge for a reason and not just a score?",
+    "What are position and verbosity bias in LLM judges?"
+   ]
+  },
+  {
+   "day": 21,
+   "week": 4,
+   "type": "build",
+   "goal": "Two reports: one for engineers, one for the buyer",
+   "topics": [
+    "LLM system patterns",
+    "Synthetic test generation",
+    "Writing for a non-technical buyer"
+   ],
+   "build": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 30. Done when: generate_questions(docs, n) works; One command writes report.md and go-live-brief.md; The brief fits on one page and uses no jargon (have a non-engineer read it).",
+   "deliverable": "PR merged that closes #15 (F15); CHANGELOG line added; learning-log/day-21.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F15",
+    "title": "SHIP / FIX-FIRST report + one-page go-live brief",
+    "issue": 15,
+    "release": "v0.4.0"
+   },
+   "explain": [
+    "What goes into the go-live brief, and why only one page?",
+    "How do eval scores become SHIP or FIX-FIRST, and who sets the thresholds?",
+    "How were the synthetic questions generated, and what are their risks?"
+   ]
+  },
+  {
+   "day": 22,
+   "week": 4,
+   "type": "build",
+   "goal": "Run it like a customer pilot",
+   "topics": [
+    "Discovery: the customer's problem",
+    "Success criteria agreed up front",
+    "Demo storytelling: problem → proof → verdict"
+   ],
+   "build": "Frame one public document set as a customer's pilot: their problem, 3 success criteria agreed up front, and a scripted 3-minute demo that ends with the go-live brief. Done when: docs/pilot-scenario.md: customer problem, success criteria, demo script; The demo runs end to end on the live API; 3-minute recording linked from the README.",
+   "deliverable": "PR merged that closes #16 (F16); CHANGELOG line added; learning-log/day-22.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F16",
+    "title": "Customer pilot demo scenario",
+    "issue": 16,
+    "release": "v0.4.0"
+   },
+   "explain": [
+    "Walk me through your pilot demo in 3 minutes.",
+    "Which success criteria would you agree with a customer before a pilot?",
+    "The customer says 'the bot got this wrong'. What do you do in the first hour?"
+   ]
+  },
+  {
+   "day": 23,
+   "week": 4,
+   "type": "build",
+   "goal": "Prompt-injection tests",
+   "topics": [
+    "OWASP LLM Top 10",
+    "Prompt injection",
+    "Defense in depth"
+   ],
+   "build": "≥15 scored injection attacks; the system prompt is hardened and the block rate is in the report. Done when: evals/injection.jsonl with ≥15 attacks; % blocked shown in report.md.",
+   "deliverable": "PR merged that closes #17 (F17); CHANGELOG line added; learning-log/day-23.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F17",
+    "title": "Prompt-injection test pack",
+    "issue": 17,
+    "release": "v0.4.0"
+   },
+   "explain": [
+    "Direct vs indirect prompt injection: give an example of each.",
+    "Why can't a system prompt alone stop injection? Name 3 extra layers.",
+    "How do you score an injection test as blocked or not?"
+   ]
+  },
+  {
+   "day": 24,
+   "week": 4,
+   "type": "depth",
+   "goal": "Depth day: SQL, percentiles and prompt injection in depth",
+   "topics": [
+    "SQL: SELECT, WHERE, GROUP BY, ORDER BY",
+    "Percentiles (p50, p95) and SLOs",
+    "Prompt-injection defences in depth"
+   ],
+   "build": "No new feature today. 1) LEARN (SQL course: the first ~1.5 hours). 2) LIVE DRILL (no AI, 45 min): rebuild the per-IP rate limiter (F11) and its tests from a blank file. 3) SQL PRACTICE: in a small SQLite table of fake requests, write queries for requests per day, average latency and the 5 slowest requests. 4) Compute p95 by hand for 20 numbers, then check it with statistics.quantiles. 5) Run the pilot demo once and fix one thing.",
+   "deliverable": "Drill notes, SQL queries and the p95 working in learning-log/day-24.md",
+   "job_hunt": "Christmas: 2 applications",
+   "explain": [
+    "What does GROUP BY do? Write a query for requests per day.",
+    "Why report p95 latency instead of the average?",
+    "Name 3 injection defences beyond the system prompt and where each sits."
+   ]
+  },
+  {
+   "day": 25,
+   "week": 4,
+   "type": "build",
+   "goal": "PII guardrails",
+   "topics": [
+    "Regular expressions",
+    "PII detection/redaction",
+    "Logging hygiene"
+   ],
+   "build": "Emails, phone numbers and ID numbers are masked before they reach the model or the logs. Done when: pii.py redacts emails, phones and ID patterns; A test proves no PII reaches logs or the LLM prompt.",
+   "deliverable": "PR merged that closes #18 (F18); CHANGELOG line added; learning-log/day-25.md",
+   "job_hunt": "2 applications + 3 outreach",
+   "ship": {
+    "id": "F18",
+    "title": "PII redaction before LLM calls and logs",
+    "issue": 18,
+    "release": "v0.4.0"
+   },
+   "explain": [
+    "Write a regex for an Indian mobile number and say what it misses.",
+    "Why redact before logging and not after?",
+    "Regex vs a library like Presidio: what are the trade-offs?"
+   ]
+  },
+  {
+   "day": 26,
+   "week": 4,
+   "type": "review",
+   "goal": "Lighter Sunday: release v0.4.0 + DEMO PRACTICE + MOCK INTERVIEW #1",
+   "topics": [
+    "Review",
+    "Demo storytelling",
+    "Mock interview"
+   ],
+   "build": "Rehearse the customer pilot demo (docs/pilot-scenario.md) three times; record the best take; fix 3 things. Release v0.4.0 with the go-live brief and the demo recording. Mock technical interview (a friend, or record yourself): explain RAG, evals and your trade-offs.",
+   "deliverable": "GitHub release v0.4.0 published with notes + demo; milestone closed; LinkedIn post",
+   "job_hunt": "Weekly pipeline review",
+   "release": {
+    "version": "v0.4.0",
+    "title": "The ship-readiness report"
+   },
+   "explain": [
+    "Give the 3-minute pilot demo, then answer: what would you build next and why?"
+   ]
+  },
+  {
+   "day": 27,
+   "week": 5,
+   "type": "build",
+   "goal": "Trace every request",
+   "topics": [
+    "SQL basics",
+    "SQLite from Python",
+    "Request tracing"
+   ],
+   "build": "Each /ask writes a trace: request id, question, retrieved ids, latency, tokens, cost, error. Done when: traces table in SQLite; SQL query shows today's request count and cost; p95 latency computed in Python from the latency column.",
+   "deliverable": "PR merged that closes #19 (F19); CHANGELOG line added; learning-log/day-27.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F19",
+    "title": "Trace every request",
+    "issue": 19,
+    "release": "v0.5.0"
+   },
+   "explain": [
+    "What's in a trace, and how does a request id help you debug?",
+    "Write the SQL for today's request count and total cost.",
+    "How did you compute p95 from the latency column?"
+   ]
+  },
+  {
+   "day": 28,
+   "week": 5,
+   "type": "depth",
+   "goal": "Depth day: Postgres vectors and data handling",
+   "topics": [
+    "pgvector: vector columns, distance operators, HNSW vs IVFFlat indexes",
+    "Safe SQL parameters (never f-strings)",
+    "pandas DataFrames for charts"
+   ],
+   "build": "No new feature today. 1) LEARN. 2) LIVE DRILL (no AI, 45 min): write the traces-table SQL from memory (create table, insert, 3 reporting queries). 3) Load your SQLite traces into a pandas DataFrame, group by day and draw one line chart. 4) Create a free Neon project and enable pgvector, so tomorrow starts with a working database.",
+   "deliverable": "Drill notes in learning-log/day-28.md; one pandas chart of your traces; Neon project ready",
+   "job_hunt": "3 applications + 4 outreach",
+   "explain": [
+    "What does an HNSW index give up to be fast?",
+    "Why are query parameters safer than f-strings in SQL?",
+    "What is a DataFrame, and why does Streamlit want one?"
+   ]
+  },
+  {
+   "day": 29,
+   "week": 5,
+   "type": "build",
+   "goal": "Real database: Postgres + pgvector",
+   "topics": [
+    "Postgres from Python (psycopg)",
+    "pgvector on Neon Free"
+   ],
+   "build": "Chunks and traces move to Neon's free Postgres, with pgvector for search (SQLite stays as the local fallback). Done when: App runs against Neon via DATABASE_URL; Same retrieval results as the plain-Python version on the golden set.",
+   "deliverable": "PR merged that closes #20 (F20); CHANGELOG line added; learning-log/day-29.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F20",
+    "title": "Postgres + pgvector on Neon",
+    "issue": 20,
+    "release": "v0.5.0"
+   },
+   "explain": [
+    "Why move from a JSON index to Postgres? What do you gain and lose?",
+    "How did you check pgvector returns the same results as your plain-Python search?",
+    "What does the <=> operator do in pgvector?"
+   ]
+  },
+  {
+   "day": 30,
+   "week": 5,
+   "type": "build",
+   "goal": "Ops dashboard",
+   "topics": [
+    "Streamlit",
+    "Charts from SQL"
+   ],
+   "build": "Requests, latency, token cost, errors and eval scores over time, read from the traces table. Done when: `streamlit run dashboard/app.py` shows ≥5 charts (requests, latency, cost, errors, eval scores); An 'Eval report' page shows the latest report.md and go-live brief; Works against Neon.",
+   "deliverable": "PR merged that closes #21 (F21); CHANGELOG line added; learning-log/day-30.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F21",
+    "title": "Ops dashboard (Streamlit)",
+    "issue": 21,
+    "release": "v0.5.0"
+   },
+   "explain": [
+    "Which 5 charts did you pick, and which decision does each support?",
+    "Streamlit reruns the script on every click. Why does that matter for slow queries?",
+    "Where does the dashboard get its database credentials?"
+   ]
+  },
+  {
+   "day": 31,
+   "week": 5,
+   "type": "build",
+   "goal": "Agents and tool use",
+   "topics": [
+    "Workflows vs agents",
+    "Function calling"
+   ],
+   "build": "An agent with tools (search docs, inspect chunk) proposes a fix for each failed eval case. Done when: Uses Gemini function calling; Produces a fix suggestion for ≥3 failed cases.",
+   "deliverable": "PR merged that closes #22 (F22); CHANGELOG line added; learning-log/day-31.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F22",
+    "title": "Triage agent for failed eval cases",
+    "issue": 22,
+    "release": "v0.5.0"
+   },
+   "explain": [
+    "Workflow vs agent: does triage really need an agent?",
+    "How does function calling work, step by step?",
+    "How do you stop an agent looping forever or calling the wrong tool?"
+   ]
+  },
+  {
+   "day": 32,
+   "week": 5,
+   "type": "build",
+   "goal": "MCP server",
+   "topics": [
+    "MCP servers, tools, clients"
+   ],
+   "build": "Use ShipReady from Claude or any MCP client. Done when: mcp_server.py exposes ask and run_eval; Screenshot of an eval run through an MCP client.",
+   "deliverable": "PR merged that closes #23 (F23); CHANGELOG line added; learning-log/day-32.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F23",
+    "title": "MCP server: ask and run_eval tools",
+    "issue": 23,
+    "release": "v0.5.0"
+   },
+   "explain": [
+    "What problem does MCP solve? Explain server, client and tool.",
+    "How is an MCP tool different from a REST endpoint?",
+    "What are the security risks of exposing run_eval through MCP?"
+   ]
+  },
+  {
+   "day": 33,
+   "week": 5,
+   "type": "review",
+   "goal": "Lighter Sunday: release v0.5.0 + MOCK INTERVIEW #2",
+   "topics": [
+    "Docs that let a company self-deploy",
+    "Launch"
+   ],
+   "build": "Finish the README (hook, GIF, quickstart, market-gap table, deploy guide). Release v0.5.0 with the dashboard (running locally) as the demo. Mock interview #2: a 45-minute technical round (RAG, evals, production trade-offs) with a friend or recorded.",
+   "deliverable": "GitHub release v0.5.0 published with notes + demo; milestone closed; LinkedIn post",
+   "job_hunt": "Weekly pipeline review",
+   "release": {
+    "version": "v0.5.0",
+    "title": "Production operations"
+   },
+   "explain": [
+    "Demo the dashboard and explain one production incident you'd catch with it."
+   ]
+  },
+  {
+   "day": 34,
+   "week": 6,
+   "type": "build",
+   "goal": "Deploy the dashboard; docker compose; CI",
+   "topics": [
+    "Docker Compose",
+    "GitHub Actions",
+    "Streamlit Community Cloud",
+    "Compose networking and secrets"
+   ],
+   "build": "Public dashboard on Streamlit Community Cloud; `docker compose up` runs API + dashboard from a fresh clone. Done when: Public dashboard URL works (Streamlit Community Cloud); `docker compose up` starts API + dashboard from a fresh clone; CI builds the image.",
+   "deliverable": "PR merged that closes #24 (F24); CHANGELOG line added; learning-log/day-34.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F24",
+    "title": "Deploy the dashboard + docker compose",
+    "issue": 24,
+    "release": "v1.0.0"
+   },
+   "explain": [
+    "How does the dashboard container reach the API container in compose?",
+    "How do secrets reach containers without being committed?",
+    "What does your CI check on every pull request?"
+   ]
+  },
+  {
+   "day": 35,
+   "week": 6,
+   "type": "build",
+   "goal": "System design for AI interviews",
+   "topics": [
+    "GenAI platform design",
+    "Lessons from production LLM apps"
+   ],
+   "build": "Close the top issues opened by people who tried v0.2–v0.4, and write system-design notes on scaling ShipReady. Done when: ≥2 user-feedback issues closed; docs/system-design.md written.",
+   "deliverable": "PR merged that closes #25 (F25); CHANGELOG line added; learning-log/day-35.md",
+   "job_hunt": "5 applications + 5 outreach (full push begins)",
+   "ship": {
+    "id": "F25",
+    "title": "First fixes requested by real users",
+    "issue": 25,
+    "release": "v1.0.0"
+   },
+   "explain": [
+    "Whiteboard ShipReady at 100 customers: what breaks first?",
+    "Which user-feedback issue did you fix, and how did you decide its priority?",
+    "Where would you add caching, and what could go wrong?"
+   ]
+  },
+  {
+   "day": 36,
+   "week": 6,
+   "type": "depth",
+   "goal": "Depth day: interview deep dive and a mock live-coding round",
+   "topics": [
+    "How LLMs work inside",
+    "RAG trade-offs: reranking",
+    "Git in a team: merge conflicts and code review"
+   ],
+   "build": "No new feature today. 1) LEARN (watch Karpathy in chunks). 2) MOCK LIVE-CODING ROUND (no AI, 60 min, talk out loud and record it): build a tiny FastAPI /search endpoint over 10 hard-coded documents with cosine similarity and one test. 3) Create a merge conflict on purpose in a scratch repo and resolve it. 4) Review one of your own old PRs with Google's reviewer guide and write 3 comments. 5) Re-answer every 'Explain it' question from Days 1–35 you marked as shaky.",
+   "deliverable": "learning-log/day-36.md with the recording link; shaky-question list cleared",
+   "job_hunt": "5 applications + 5 outreach",
+   "explain": [
+    "Explain how an LLM is trained and how it generates text, in 3 minutes.",
+    "When is a reranker worth its extra latency?",
+    "Walk through resolving a merge conflict."
+   ]
+  },
+  {
+   "day": 37,
+   "week": 6,
+   "type": "review",
+   "goal": "Release v1.0.0 + MOCK INTERVIEW #3",
+   "topics": [
+    "Final verification",
+    "Full mock interview"
+   ],
+   "build": "Run the VERIFICATION checklist on ShipReady. Release v1.0.0. Update resume bullets with real metrics from the releases. Full mock: 2-minute demo + system design + behavioural.",
+   "deliverable": "GitHub release v1.0.0 published with notes + demo; milestone closed; LinkedIn post",
+   "job_hunt": "5 applications + 5 outreach",
+   "release": {
+    "version": "v1.0.0",
+    "title": "Launch"
+   },
+   "explain": [
+    "Full mock: 2-minute demo, system design, and 'tell me about a hard bug'."
+   ]
+  }
+ ]
 }

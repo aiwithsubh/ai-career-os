@@ -13,7 +13,7 @@ from pathlib import Path
 
 FEATURES_FILE = Path(__file__).resolve().parent.parent / "roadmap-site" / "data" / "features.json"
 SITE = "https://aiwithsubh.github.io/ai-career-os/"
-START = date(2026, 12, 1)  # Day 1
+START = date(2026, 12, 2)  # Day 1
 
 LABELS = {
     "feature": ("0b6e4f", "One shippable feature (about a day of work)"),
@@ -48,14 +48,16 @@ def main():
     milestones = {m["title"]: m for m in gh("api", f"repos/{repo}/milestones?state=all&per_page=100")}
     for release in plan["releases"]:
         description = f"{release['title']}. {release['summary']}"
-        if release["version"] in milestones and milestones[release["version"]]["description"] != description:
-            number = milestones[release["version"]]["number"]
-            gh("api", f"repos/{repo}/milestones/{number}", "--method", "PATCH", input_json={"description": description})
+        due_on = f"{release['due']}T18:00:00Z"
+        current = milestones.get(release["version"])
+        if current and (current["description"] != description or (current["due_on"] or "")[:10] != release["due"]):
+            gh("api", f"repos/{repo}/milestones/{current['number']}", "--method", "PATCH",
+               input_json={"description": description, "due_on": due_on})
         if release["version"] not in milestones:
             milestones[release["version"]] = gh("api", f"repos/{repo}/milestones", "--method", "POST", input_json={
                 "title": release["version"],
-                "description": f"{release['title']}. {release['summary']}",
-                "due_on": f"{release['due']}T18:00:00Z",
+                "description": description,
+                "due_on": due_on,
             })
     print("milestones ok")
 

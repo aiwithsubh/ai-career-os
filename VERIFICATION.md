@@ -4,11 +4,11 @@
 |---|---|---|---|
 | 1 | JDs actually analysed; CSV row count matches | ✅ **696 unique postings**; `research/jds/jds.csv` has 696 data rows. 933 title matches → 824 after the relevance filter → 696 after dedupe. | `scripts/analyze_jds.py` output; `research/jd-analysis.md` §1 |
 | 1b | "200+ *early-career* JDs" | ⚠️ **Not met as literally worded.** Only 28 postings *explicitly* accept 0–1 years, with 248 "possible". No padding was done. | `jd-analysis.md` §1–2 |
-| 2 | Every resource link re-checked | ✅ **47 / 47** verified on 2026-11-29 (YouTube via oEmbed plus video length from the watch page; other links fetched). 3 bad candidates were replaced: one dead CS50P link, one 14-hour course, one moved Presidio URL. | `scripts/verify_resources.py`; `roadmap-site/data/resources.json` |
+| 2 | Every resource link re-checked | ✅ **102 / 102** verified on 2026-12-01 after adding the depth resources (earlier: 47 / 47 on 2026-11-29) (YouTube via oEmbed plus video length from the watch page; other links fetched). 3 bad candidates were replaced: one dead CS50P link, one 14-hour course, one moved Presidio URL. | `scripts/verify_resources.py`; `roadmap-site/data/resources.json` |
 | 3 | Salary, program and pricing claims have source URLs | ✅ Each claim in the research/strategy docs carries its URL. Blog salary guides and the Glassdoor snippet are explicitly labelled `UNVERIFIED` and not used as evidence. | `jd-analysis.md` §5, `programs.md`, `PROJECT_SELECTION.md` §4 |
 | 4 | Tool spend ≤ ₹1,000 beyond Claude Pro | ✅ **Planned spend ₹0** (itemised below) | below |
-| 5 | Site builds and deploys; curriculum links clickable; mobile | ✅ Live at **https://aiwithsubh.github.io/ai-career-os/**: 30 day modules, 47 resource links (all `target=_blank`), 30-day tracker. At 375px width there's no horizontal overflow and no console errors. | Checked in the in-app browser, locally and on the live URL |
-| 6 | Flagship repo: README, CI, roadmap automation | ✅ https://github.com/aiwithsubh/shipready (fresh public repo, 2026-11-29) has the README, CI, issue/PR templates, roadmap workflow and 34 issues across 5 milestones. ⚠️ **No app code yet, by design:** you write it from Day 1 (F01 is the project skeleton). The earlier Claude-written scaffold is archived in the private repo `shipready-archive`. | `gh issue list --repo aiwithsubh/shipready` |
+| 5 | Site builds and deploys; curriculum links clickable; mobile | ✅ Live at **https://aiwithsubh.github.io/ai-career-os/**: 37 day modules (6 depth days, an 'Explain it' list on every day), 102 resource links (all `target=_blank`), 37-day tracker. At 375px width there's no horizontal overflow and no console errors. | Checked in the in-app browser, locally and on the live URL |
+| 6 | Flagship repo: README, CI, roadmap automation | ✅ https://github.com/aiwithsubh/shipready (fresh public repo, 2026-11-29) has the README, CI, issue/PR templates, roadmap workflow and 35 issues across 6 milestones. ⚠️ **No app code yet, by design:** you write it from Day 1 (F01 is the project skeleton). The earlier Claude-written scaffold is archived in the private repo `shipready-archive`. | `gh issue list --repo aiwithsubh/shipready` |
 | 7 | `CLAUDE.md` updated | ✅ Updated with all decisions and next actions. **It's kept local-only** (git-ignored) because it holds your runway and salary target. | `CLAUDE.md` |
 
 ## Spend (beyond Claude Pro + Google AI Pro, which you already pay for)
@@ -29,9 +29,9 @@
 - **Levels.fyi ML/AI page:** returned 403, so only the general entry-level SWE Bengaluru page is cited.
 - **Exact INR pay for AI-native India roles:** no posting states it, so "₹25L+ at Tier A" is judgement.
 - **Neon free-plan storage and compute limits:** the plan exists, but its exact quotas weren't captured.
-- **Gemini free-tier rate limits (RPM/RPD) per model:** not captured. Check https://ai.google.dev/gemini-api/docs/rate-limits on Day 4.
-- **GitLab Handbook license** for the demo corpus: to be confirmed on Day 8 (fallback: FastAPI docs, MIT).
+- **Gemini free-tier rate limits (RPM/RPD) per model:** not captured. The rate-limits page is a Day 9 resource; read the numbers there.
+- **GitLab Handbook license** for the demo corpus: to be confirmed on Day 9 (fallback: FastAPI docs, MIT).
 - **Ema "AI Resident" eligibility text:** not fetched.
 - **Article reading times:** computed from page word count, so they're rough for JavaScript-heavy docs pages.
-- **Flagship live API URL and dashboard URL:** placeholders until v0.2.0 (Day 13, API) and v0.4.0 (Day 27, dashboard), by design.
+- **Flagship live API URL and dashboard URL:** placeholders until v0.3.0 (Day 16, API) and v1.0.0 (Day 34, public dashboard), by design.
 - **100+ GitHub stars:** a goal with a distribution plan, not a guarantee.

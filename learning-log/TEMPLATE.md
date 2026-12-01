@@ -11,6 +11,9 @@
 ## Explain it (answer each question from today's card in 3–5 sentences, without notes; mark shaky ones)
 -
 
+## Exercism (exercise name, minutes taken, solved without AI? yes/no)
+-
+
 ## Live drill (depth days and Sundays: time taken, what I had to look up)
 -
 

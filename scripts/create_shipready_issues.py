@@ -13,7 +13,7 @@ from pathlib import Path
 
 FEATURES_FILE = Path(__file__).resolve().parent.parent / "roadmap-site" / "data" / "features.json"
 SITE = "https://aiwithsubh.github.io/ai-career-os/"
-START = date(2026, 12, 2)  # Day 1
+START = date(2026, 12, 3)  # Day 1 (Day 0, the setup day, is Wed 2 Dec)
 
 LABELS = {
     "feature": ("0b6e4f", "One shippable feature (about a day of work)"),

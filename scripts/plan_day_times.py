@@ -7,6 +7,7 @@ BUILD time depends on the kind of day:
   build  (feature day): LEARN + BUILD = 6 hours, but BUILD never gets less than 2.5 hours
   depth  (depth day):   BUILD = a live drill with no AI: 2 hours, or 1 hour when the lessons run past 4.5 hours
   review (Sunday):      no new lessons; BUILD = 2 h buffer + 2 h release
+  setup  (Day 0):       BUILD = 4 hours of installs, accounts and checks
   light  (holiday):     a short reading + a 1h 15m small task; at most 3 hours for the whole day
 
 Writes "times" and "schedule" into roadmap-site/data/curriculum.json.
@@ -54,7 +55,7 @@ def plan_day(day, learn):
     if kind == "build":
         build = max(150, 360 - learn)
         blocks = [
-            (30, "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"),
+            (30, "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"),
             (learn, "LEARN: today's resources, in order; notes in your own words"),
             (build, "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"),
             (60, "Lunch / walk"),
@@ -66,7 +67,7 @@ def plan_day(day, learn):
     elif kind == "depth":
         build = min(120, max(60, 390 - learn))  # long-lesson depth days get a shorter (1 h) drill
         blocks = [
-            (30, "Plan + one 15-minute Exercism exercise with no AI"),
+            (30, "Plan + today's Exercism exercise (15–20 min, no AI)"),
             (learn, "LEARN: today's resources, slowly; pause and type out every example"),
             (build, "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"),
             (60, "Lunch / walk"),
@@ -86,10 +87,21 @@ def plan_day(day, learn):
         ]
         build_label = f"BUILD - {label(build)} (buffer 2h + release 2h)"
         start = 9 * 60
+    elif kind == "setup":
+        build = 240
+        blocks = [
+            (learn, "LEARN: the setup guides for today, in order"),
+            (build, "SETUP: tools, Exercism (hello-world), free accounts and keys, Docker, workspace"),
+            (60, "Lunch / walk"),
+            (45, "JOB HUNT: create the application tracker and add 10 target companies"),
+            (30, "Write learning-log/day-00.md; answer the 'Explain it' questions"),
+        ]
+        build_label = f"BUILD (setup) - {label(build)}"
+        start = 9 * 60
     elif kind == "light":
         build = 75
         blocks = [
-            (15, "Optional: one Exercism exercise with no AI"),
+            (15, "Optional: today's tiny Exercism exercise, no AI"),
             (learn, "LEARN: today's short reading, no rush"),
             (build, "BUILD (light): today's small task, nothing more"),
             (15, "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."),

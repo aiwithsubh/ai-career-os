@@ -4,39 +4,39 @@
   "releases": [
     {
       "version": "v0.1.0",
-      "title": "Talks to a real LLM",
+      "title": "Loads and chunks your documents",
       "due": "2026-12-06",
-      "summary": "Load documents, split them into chunks, and make a first real Gemini call, with a fake provider so tests never need a key."
+      "summary": "A uv package with tests and CI that loads a folder of Markdown documents and splits them into overlapping chunks."
     },
     {
       "version": "v0.2.0",
-      "title": "Reliable LLM calls and retrieval from scratch",
+      "title": "Talks to a real LLM, reliably, and retrieves from scratch",
       "due": "2026-12-13",
-      "summary": "JSON validated with Pydantic, retries with backoff and a Groq fallback, cost and latency logging, embeddings, and top-k retrieval written in plain Python."
+      "summary": "A first Gemini call with a fake provider for tests, JSON validated with Pydantic, retries with a Groq fallback, cost logging, embeddings and top-k retrieval in plain Python."
     },
     {
       "version": "v0.3.0",
       "title": "Cited answers, live on the internet",
       "due": "2026-12-20",
-      "summary": "A FastAPI service that answers with citations or says 'I don't know', ingests from Notion, has rate and cost limits, runs on a public URL, and reports hit@k. Start applying with this link."
+      "summary": "A FastAPI service that answers with citations or says 'I don't know', ingests from Notion, has rate and cost limits, and runs on a public URL. Start applying with this link."
     },
     {
       "version": "v0.4.0",
-      "title": "The ship-readiness report",
+      "title": "Evals and the ship-readiness report",
       "due": "2026-12-27",
-      "summary": "An LLM judge checked against human labels, injection and PII checks, an engineer report and a one-page go-live brief, shown in a customer pilot demo."
+      "summary": "A golden set with hit@k, an LLM judge checked against human labels, an engineer report and a one-page go-live brief, a customer pilot demo and prompt-injection tests."
     },
     {
       "version": "v0.5.0",
-      "title": "Production operations",
+      "title": "Guardrails and production data",
       "due": "2027-01-03",
-      "summary": "Every request traced, Postgres + pgvector on Neon, and an ops dashboard for requests, latency, cost, errors and eval scores."
+      "summary": "PII redaction before LLM calls and logs, every request traced, and Postgres + pgvector on Neon."
     },
     {
       "version": "v1.0.0",
       "title": "Launch",
       "due": "2027-01-10",
-      "summary": "A triage agent and an MCP server, a public dashboard and one-command docker compose, first fixes requested by real users, system-design notes."
+      "summary": "An ops dashboard, a triage agent and an MCP server, a public dashboard and one-command docker compose, first fixes requested by real users, system-design notes."
     }
   ],
   "features": [
@@ -80,8 +80,8 @@
     },
     {
       "id": "F04",
-      "day": 4,
-      "release": "v0.1.0",
+      "day": 5,
+      "release": "v0.2.0",
       "title": "First real LLM call with Gemini",
       "what": "generate(prompt) calls the Gemini free tier and returns a dictionary with the reply text and token counts. A provider setting (from .env) switches to a built-in fake reply, so tests and CI never need an API key.",
       "done_when": [
@@ -135,7 +135,7 @@
       "day": 10,
       "release": "v0.2.0",
       "title": "Retrieve the top-k relevant chunks",
-      "what": "search(query, k) ranks chunks by cosine similarity, written in plain Python so you understand exactly what a vector search does. (On Day 29, Postgres + pgvector takes over the same job at scale, and you'll check both give the same answers.)",
+      "what": "search(query, k) ranks chunks by cosine similarity, written in plain Python so you understand exactly what a vector search does. (On Day 31, Postgres + pgvector takes over the same job at scale, and you'll check both give the same answers.)",
       "done_when": [
         "cosine_similarity(a, b) tested on vectors you can work out by hand",
         "search() returns the top k chunks with scores",
@@ -197,8 +197,8 @@
     },
     {
       "id": "F13",
-      "day": 18,
-      "release": "v0.3.0",
+      "day": 19,
+      "release": "v0.4.0",
       "title": "Golden set and retrieval eval (hit@k)",
       "what": "`shipready eval` measures how often the right source is in the top 3 / top 5.",
       "done_when": [
@@ -224,7 +224,7 @@
       "day": 21,
       "release": "v0.4.0",
       "title": "SHIP / FIX-FIRST report + one-page go-live brief",
-      "what": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 32.",
+      "what": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 33.",
       "done_when": [
         "generate_questions(docs, n) works",
         "One command writes report.md and go-live-brief.md",
@@ -247,7 +247,7 @@
     },
     {
       "id": "F17",
-      "day": 23,
+      "day": 24,
       "release": "v0.4.0",
       "title": "Prompt-injection test pack",
       "what": "≥15 scored injection attacks; the system prompt is hardened and the block rate is in the report.",
@@ -259,8 +259,8 @@
     },
     {
       "id": "F18",
-      "day": 25,
-      "release": "v0.4.0",
+      "day": 26,
+      "release": "v0.5.0",
       "title": "PII redaction before LLM calls and logs",
       "what": "Emails, phone numbers and ID numbers are masked before they reach the model or the logs.",
       "done_when": [
@@ -283,7 +283,7 @@
     },
     {
       "id": "F20",
-      "day": 29,
+      "day": 31,
       "release": "v0.5.0",
       "title": "Postgres + pgvector on Neon",
       "what": "Chunks and traces move to Neon's free Postgres, with pgvector for search (SQLite stays as the local fallback).",
@@ -295,8 +295,8 @@
     },
     {
       "id": "F21",
-      "day": 32,
-      "release": "v0.5.0",
+      "day": 33,
+      "release": "v1.0.0",
       "title": "Ops dashboard (Streamlit)",
       "what": "Requests, latency, token cost, errors and eval scores over time, read from the traces table.",
       "done_when": [
@@ -308,7 +308,7 @@
     },
     {
       "id": "F22",
-      "day": 34,
+      "day": 35,
       "release": "v1.0.0",
       "title": "Triage agent for failed eval cases",
       "what": "An agent with tools (search docs, inspect chunk) proposes a fix for each failed eval case.",

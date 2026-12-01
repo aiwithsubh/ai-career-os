@@ -42,9 +42,10 @@ const SCHEDULE_NAMES = {
   depth: "Depth day (no new feature: learn, live drill, explain)",
   sunday: "Sunday (lighter, release day)",
   light: "Holiday (light: about 2 hours in total)",
+  setup: "Day 0: setup day",
 };
 
-const DAY_TAGS = { review: " · lighter", depth: " · depth day", light: " · light day" };
+const DAY_TAGS = { review: " · lighter", depth: " · depth day", light: " · light day", setup: " · setup day" };
 
 function dateForDay(startDate, day) {
   const date = new Date(startDate + "T00:00:00");
@@ -149,6 +150,7 @@ function renderCurriculum(curriculum, resources) {
           <div><h4>${d.times ? timedHeading(d.times.build_label) : "Build"}</h4>
             ${d.ship ? `<div class="ship"><span class="ship-k">Ship today</span><a href="${ISSUE_URL(d.ship.issue)}" target="_blank" rel="noopener">${d.ship.id} ${escapeHtml(d.ship.title)} (#${d.ship.issue})</a><span class="ship-r">→ ${d.ship.release}</span></div>` : ""}
             ${d.release ? `<div class="ship release"><span class="ship-k">Release day</span><a href="https://github.com/${REPO}/releases" target="_blank" rel="noopener">${d.release.version}: ${escapeHtml(d.release.title)}</a></div>` : ""}
+            ${d.exercism ? `<div class="task exercism"><b>Exercism warm-up (${d.type === "light" ? "optional, " : ""}15–20 min, no AI)</b><a href="${escapeHtml(d.exercism.url)}" target="_blank" rel="noopener">${escapeHtml(d.exercism.slug)}</a> · ${escapeHtml(d.exercism.why)}<code class="excmd">exercism download --track=python --exercise=${escapeHtml(d.exercism.slug)}</code></div>` : ""}
             <div class="task"><b>Topics</b>${d.topics.map(escapeHtml).join(" · ")}</div>
             <div class="task"><b>${d.ship ? "Feature" : "Tasks"}</b>${escapeHtml(d.build)}</div>
             <div class="task"><b>Shipped when</b>${escapeHtml(d.deliverable)}</div>

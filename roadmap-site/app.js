@@ -41,7 +41,10 @@ const SCHEDULE_NAMES = {
   weekday: "Feature day (Mon–Sat)",
   depth: "Depth day (no new feature: learn, live drill, explain)",
   sunday: "Sunday (lighter, release day)",
+  light: "Holiday (light: about 2 hours in total)",
 };
+
+const DAY_TAGS = { review: " · lighter", depth: " · depth day", light: " · light day" };
 
 function dateForDay(startDate, day) {
   const date = new Date(startDate + "T00:00:00");
@@ -103,9 +106,16 @@ function renderRoadmap(plan, issueStates) {
     : `Showing the plan (GitHub was unreachable, so live status isn't shown).`;
 }
 
+// "LEARN (IN THIS ORDER) - 2h 30m" -> heading text plus a time that keeps its lower-case letters
+function timedHeading(text) {
+  const [name, time] = text.split(" - ");
+  return time ? `${escapeHtml(name)} - <span class="dur">${escapeHtml(time)}</span>` : escapeHtml(name);
+}
+
 function resourceItem(r) {
   return `<li><span class="rid">${r.id}</span><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener">${escapeHtml(r.title)}</a>
     <span class="rmeta">${escapeHtml(r.channel)} · ${escapeHtml(r.duration)} · ${r.type}</span>
+    ${r.plan_note ? `<span class="rplan">Today: ${r.plan_minutes} min (${escapeHtml(r.plan_note)})</span>` : ""}
     <span class="rwhy"><em>Why:</em> ${escapeHtml(r.why)}</span>
     <span class="rwhy"><em>After:</em> ${escapeHtml(r.after_this_you_can)}</span></li>`;
 }
@@ -131,16 +141,17 @@ function renderCurriculum(curriculum, resources) {
         ? `<ol class="res">${res.map(resourceItem).join("")}</ol>`
         : `<p class="muted">No new resources: review, practise and catch up.</p>`;
       return `<details class="day" id="day-${d.day}">
-        <summary><span class="dnum">Day ${d.day}</span><span class="dgoal">${escapeHtml(d.goal)}</span><span class="dtype">${dateForDay(curriculum.start_date, d.day)}${d.type === "review" ? " · lighter" : d.type === "depth" ? " · depth day" : ""}</span></summary>
+        <summary><span class="dnum">Day ${d.day}</span><span class="dgoal">${escapeHtml(d.goal)}</span><span class="dtype">${dateForDay(curriculum.start_date, d.day)}${DAY_TAGS[d.type] || ""}${d.times ? ` · ${d.times.total_label}` : ""}</span></summary>
         <div class="day-body">
-          <div><h4>Learn (in this order)</h4>${learn}</div>
-          <div><h4>Build</h4>
+          <div><h4>${d.times ? timedHeading(d.times.learn_label) : "Learn (in this order)"}</h4>${learn}</div>
+          <div><h4>${d.times ? timedHeading(d.times.build_label) : "Build"}</h4>
             ${d.ship ? `<div class="ship"><span class="ship-k">Ship today</span><a href="${ISSUE_URL(d.ship.issue)}" target="_blank" rel="noopener">${d.ship.id} ${escapeHtml(d.ship.title)} (#${d.ship.issue})</a><span class="ship-r">→ ${d.ship.release}</span></div>` : ""}
             ${d.release ? `<div class="ship release"><span class="ship-k">Release day</span><a href="https://github.com/${REPO}/releases" target="_blank" rel="noopener">${d.release.version}: ${escapeHtml(d.release.title)}</a></div>` : ""}
             <div class="task"><b>Topics</b>${d.topics.map(escapeHtml).join(" · ")}</div>
             <div class="task"><b>${d.ship ? "Feature" : "Tasks"}</b>${escapeHtml(d.build)}</div>
             <div class="task"><b>Shipped when</b>${escapeHtml(d.deliverable)}</div>
             <div class="task"><b>Job hunt slot</b>${escapeHtml(d.job_hunt)}</div>
+            ${d.schedule ? `<div class="task timetable"><b>Today's timetable (${escapeHtml(d.times.total_label)} of work)</b><table><tbody>${d.schedule.map(([t, a]) => `<tr><td>${t}</td><td>${escapeHtml(a)}</td></tr>`).join("")}</tbody></table></div>` : ""}
             ${d.explain ? `<div class="task explain"><b>Explain it (out loud, before you call the day done)</b><ul>${d.explain.map((q) => `<li>${escapeHtml(q)}</li>`).join("")}</ul></div>` : ""}
           </div>
         </div>

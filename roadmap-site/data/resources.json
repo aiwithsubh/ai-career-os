@@ -8,6 +8,7 @@
   "title": "Python for Beginners - Learn Coding with Python in 1 Hour",
   "channel": "Programming with Mosh",
   "duration": "1h 0m",
+  "plan_minutes": 60,
   "verified_on": "2026-12-01",
   "id": "R001",
   "order": 1
@@ -21,6 +22,7 @@
   "title": "Git and GitHub for Beginners - Crash Course",
   "channel": "freeCodeCamp.org",
   "duration": "1h 8m",
+  "plan_minutes": 68,
   "verified_on": "2026-12-01",
   "id": "R002",
   "order": 2
@@ -35,6 +37,7 @@
   "channel": "docs.astral.sh",
   "duration": "~3 min read",
   "http_status": 200,
+  "plan_minutes": 3,
   "verified_on": "2026-12-01",
   "id": "R003",
   "order": 3
@@ -48,6 +51,7 @@
   "title": "pytest Tutorial for Beginners: Your First Automated Test in 5 Minutes",
   "channel": "Easy AI & Python",
   "duration": "5 min",
+  "plan_minutes": 5,
   "verified_on": "2026-12-01",
   "id": "R004",
   "order": 4
@@ -62,6 +66,7 @@
   "channel": "docs.astral.sh",
   "duration": "~8 min read",
   "http_status": 200,
+  "plan_minutes": 8,
   "verified_on": "2026-12-01",
   "id": "R005",
   "order": 5
@@ -76,6 +81,7 @@
   "channel": "docs.astral.sh",
   "duration": "~5 min read",
   "http_status": 200,
+  "plan_minutes": 5,
   "verified_on": "2026-12-01",
   "id": "R006",
   "order": 6
@@ -89,6 +95,7 @@
   "title": "CS50P - Lecture 0 - Functions, Variables",
   "channel": "CS50",
   "duration": "1h 46m",
+  "plan_minutes": 106,
   "verified_on": "2026-12-01",
   "id": "R007",
   "order": 7
@@ -102,6 +109,7 @@
   "title": "CS50P - Lecture 2 - Loops",
   "channel": "CS50",
   "duration": "1h 21m",
+  "plan_minutes": 81,
   "verified_on": "2026-12-01",
   "id": "R008",
   "order": 8
@@ -116,6 +124,7 @@
   "channel": "docs.python.org",
   "duration": "~18 min read",
   "http_status": 200,
+  "plan_minutes": 18,
   "verified_on": "2026-12-01",
   "id": "R009",
   "order": 9
@@ -130,6 +139,7 @@
   "channel": "exercism.org",
   "duration": "~4 min read",
   "http_status": 200,
+  "plan_minutes": 4,
   "verified_on": "2026-12-01",
   "id": "R010",
   "order": 10
@@ -143,6 +153,7 @@
   "title": "CS50P - Lecture 3 - Exceptions",
   "channel": "CS50",
   "duration": "45 min",
+  "plan_minutes": 45,
   "verified_on": "2026-12-01",
   "id": "R011",
   "order": 11
@@ -156,6 +167,7 @@
   "title": "CS50P - Lecture 6 - File I/O",
   "channel": "CS50",
   "duration": "1h 32m",
+  "plan_minutes": 92,
   "verified_on": "2026-12-01",
   "id": "R012",
   "order": 12
@@ -170,6 +182,7 @@
   "channel": "github.com",
   "duration": "~8 min read",
   "http_status": 200,
+  "plan_minutes": 8,
   "verified_on": "2026-12-01",
   "id": "R013",
   "order": 13
@@ -184,6 +197,7 @@
   "channel": "docs.pytest.org",
   "duration": "~5 min read",
   "http_status": 200,
+  "plan_minutes": 5,
   "verified_on": "2026-12-01",
   "id": "R014",
   "order": 14
@@ -198,6 +212,8 @@
   "channel": "docs.python.org",
   "duration": "~50 min read",
   "http_status": 200,
+  "plan_minutes": 20,
+  "plan_note": "'Basic use' and Path.glob()",
   "verified_on": "2026-12-01",
   "id": "R015",
   "order": 15
@@ -211,6 +227,7 @@
   "title": "[1hr Talk] Intro to Large Language Models",
   "channel": "Andrej Karpathy",
   "duration": "1h 0m",
+  "plan_minutes": 60,
   "verified_on": "2026-12-01",
   "id": "R016",
   "order": 16
@@ -224,6 +241,7 @@
   "title": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
   "channel": "3Blue1Brown",
   "duration": "27 min",
+  "plan_minutes": 27,
   "verified_on": "2026-12-01",
   "id": "R017",
   "order": 17
@@ -238,6 +256,7 @@
   "channel": "ai.google.dev",
   "duration": "~42 min read",
   "http_status": 200,
+  "plan_minutes": 42,
   "verified_on": "2026-12-01",
   "id": "R018",
   "order": 18
@@ -250,8 +269,9 @@
   "type": "course",
   "title": "ChatGPT Prompt Engineering for Developers - DeepLearning.AI",
   "channel": "deeplearning.ai",
-  "duration": "self-paced course",
+  "duration": "self-paced course, 1h 40m",
   "http_status": 200,
+  "plan_minutes": 100,
   "verified_on": "2026-12-01",
   "id": "R019",
   "order": 19
@@ -265,6 +285,7 @@
   "title": "CS50P - Lecture 8 - Object-Oriented Programming",
   "channel": "CS50",
   "duration": "2h 48m",
+  "plan_minutes": 168,
   "verified_on": "2026-12-01",
   "id": "R020",
   "order": 20
@@ -278,6 +299,8 @@
   "title": "CS50P - Lecture 9 - Et Cetera",
   "channel": "CS50",
   "duration": "2h 29m",
+  "plan_minutes": 90,
+  "plan_note": "type hints, docstrings, comprehensions, unpacking; skip argparse",
   "verified_on": "2026-12-01",
   "id": "R021",
   "order": 21
@@ -292,6 +315,7 @@
   "channel": "docs.python.org",
   "duration": "~20 min read",
   "http_status": 200,
+  "plan_minutes": 20,
   "verified_on": "2026-12-01",
   "id": "R022",
   "order": 22
@@ -305,6 +329,7 @@
   "title": "Python Tutorial: Working with JSON Data using the json Module",
   "channel": "Corey Schafer",
   "duration": "21 min",
+  "plan_minutes": 21,
   "verified_on": "2026-12-01",
   "id": "R023",
   "order": 23
@@ -319,6 +344,8 @@
   "channel": "github.com",
   "duration": "self-paced course",
   "http_status": 200,
+  "plan_minutes": 90,
+  "plan_note": "chapters 1–4 (UNVERIFIED estimate: the course states no time)",
   "verified_on": "2026-12-01",
   "id": "R024",
   "order": 24
@@ -333,6 +360,7 @@
   "channel": "ai.google.dev",
   "duration": "~28 min read",
   "http_status": 200,
+  "plan_minutes": 28,
   "verified_on": "2026-12-01",
   "id": "R025",
   "order": 25
@@ -347,6 +375,7 @@
   "channel": "console.groq.com",
   "duration": "~3 min read",
   "http_status": 200,
+  "plan_minutes": 3,
   "verified_on": "2026-12-01",
   "id": "R026",
   "order": 26
@@ -361,6 +390,7 @@
   "channel": "docs.pydantic.dev",
   "duration": "~38 min read",
   "http_status": 200,
+  "plan_minutes": 38,
   "verified_on": "2026-12-01",
   "id": "R027",
   "order": 27
@@ -375,6 +405,7 @@
   "channel": "aws.amazon.com",
   "duration": "~10 min read",
   "http_status": 200,
+  "plan_minutes": 10,
   "verified_on": "2026-12-01",
   "id": "R028",
   "order": 28
@@ -388,6 +419,7 @@
   "title": "Python Tutorial: Logging Basics - Logging to Files, Setting Levels, and Formatting",
   "channel": "Corey Schafer",
   "duration": "14 min",
+  "plan_minutes": 14,
   "verified_on": "2026-12-01",
   "id": "R029",
   "order": 29
@@ -401,6 +433,7 @@
   "title": "CS50P - Lecture 4 - Libraries",
   "channel": "CS50",
   "duration": "1h 17m",
+  "plan_minutes": 77,
   "verified_on": "2026-12-01",
   "id": "R030",
   "order": 30
@@ -415,6 +448,8 @@
   "channel": "ai.google.dev",
   "duration": "~88 min read",
   "http_status": 200,
+  "plan_minutes": 15,
+  "plan_note": "the free tier and the Flash model rows",
   "verified_on": "2026-12-01",
   "id": "R031",
   "order": 31
@@ -428,6 +463,7 @@
   "title": "CS50P - Lecture 5 - Unit Tests",
   "channel": "CS50",
   "duration": "51 min",
+  "plan_minutes": 51,
   "verified_on": "2026-12-01",
   "id": "R032",
   "order": 32
@@ -442,6 +478,8 @@
   "channel": "docs.python.org",
   "duration": "~26 min read",
   "http_status": 200,
+  "plan_minutes": 10,
+  "plan_note": "time.perf_counter() and time.sleep()",
   "verified_on": "2026-12-01",
   "id": "R033",
   "order": 33
@@ -455,6 +493,7 @@
   "title": "Vector databases are so hot right now. WTF are they?",
   "channel": "Fireship",
   "duration": "3 min",
+  "plan_minutes": 3,
   "verified_on": "2026-12-01",
   "id": "R034",
   "order": 34
@@ -469,6 +508,7 @@
   "channel": "ai.google.dev",
   "duration": "~29 min read",
   "http_status": 200,
+  "plan_minutes": 29,
   "verified_on": "2026-12-01",
   "id": "R035",
   "order": 35
@@ -483,6 +523,7 @@
   "channel": "ai.google.dev",
   "duration": "~10 min read",
   "http_status": 200,
+  "plan_minutes": 10,
   "verified_on": "2026-12-01",
   "id": "R036",
   "order": 36
@@ -496,6 +537,7 @@
   "title": "What is Retrieval-Augmented Generation (RAG)?",
   "channel": "IBM Technology",
   "duration": "7 min",
+  "plan_minutes": 7,
   "verified_on": "2026-12-01",
   "id": "R037",
   "order": 37
@@ -509,6 +551,8 @@
   "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
   "channel": "freeCodeCamp.org",
   "duration": "2h 33m",
+  "plan_minutes": 45,
+  "plan_note": "the first ~45 minutes",
   "verified_on": "2026-12-01",
   "id": "R038",
   "order": 38
@@ -522,6 +566,7 @@
   "title": "Cosine Similarity, Clearly Explained!!!",
   "channel": "StatQuest with Josh Starmer",
   "duration": "10 min",
+  "plan_minutes": 10,
   "verified_on": "2026-12-01",
   "id": "R039",
   "order": 39
@@ -535,6 +580,7 @@
   "title": "Dot products and duality | Chapter 9, Essence of linear algebra",
   "channel": "3Blue1Brown",
   "duration": "14 min",
+  "plan_minutes": 14,
   "verified_on": "2026-12-01",
   "id": "R040",
   "order": 40
@@ -548,6 +594,8 @@
   "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
   "channel": "freeCodeCamp.org",
   "duration": "2h 20m",
+  "plan_minutes": 70,
+  "plan_note": "the first ~70 minutes",
   "verified_on": "2026-12-01",
   "id": "R041",
   "order": 41
@@ -562,6 +610,7 @@
   "channel": "fastapi.tiangolo.com",
   "duration": "~14 min read",
   "http_status": 200,
+  "plan_minutes": 14,
   "verified_on": "2026-12-01",
   "id": "R042",
   "order": 42
@@ -576,6 +625,7 @@
   "channel": "fastapi.tiangolo.com",
   "duration": "~22 min read",
   "http_status": 200,
+  "plan_minutes": 22,
   "verified_on": "2026-12-01",
   "id": "R043",
   "order": 43
@@ -590,6 +640,7 @@
   "channel": "pinecone.io",
   "duration": "~14 min read",
   "http_status": 200,
+  "plan_minutes": 14,
   "verified_on": "2026-12-01",
   "id": "R044",
   "order": 44
@@ -604,6 +655,7 @@
   "channel": "docs.pytest.org",
   "duration": "~12 min read",
   "http_status": 200,
+  "plan_minutes": 12,
   "verified_on": "2026-12-01",
   "id": "R045",
   "order": 45
@@ -618,6 +670,7 @@
   "channel": "docs.anthropic.com",
   "duration": "~4 min read",
   "http_status": 200,
+  "plan_minutes": 4,
   "verified_on": "2026-12-01",
   "id": "R046",
   "order": 46
@@ -631,6 +684,7 @@
   "title": "FastAPI Course for Beginners",
   "channel": "freeCodeCamp.org",
   "duration": "1h 5m",
+  "plan_minutes": 65,
   "verified_on": "2026-12-01",
   "id": "R047",
   "order": 47
@@ -645,6 +699,7 @@
   "channel": "fastapi.tiangolo.com",
   "duration": "~13 min read",
   "http_status": 200,
+  "plan_minutes": 13,
   "verified_on": "2026-12-01",
   "id": "R048",
   "order": 48
@@ -658,6 +713,7 @@
   "title": "Python Requests Tutorial: Request Web Pages, Download Images, POST Data, Read JSON, and More",
   "channel": "Corey Schafer",
   "duration": "25 min",
+  "plan_minutes": 25,
   "verified_on": "2026-12-01",
   "id": "R049",
   "order": 49
@@ -672,6 +728,7 @@
   "channel": "developers.notion.com",
   "duration": "~16 min read",
   "http_status": 200,
+  "plan_minutes": 16,
   "verified_on": "2026-12-01",
   "id": "R050",
   "order": 50
@@ -686,6 +743,7 @@
   "channel": "developers.notion.com",
   "duration": "~8 min read",
   "http_status": 200,
+  "plan_minutes": 8,
   "verified_on": "2026-12-01",
   "id": "R051",
   "order": 51
@@ -700,6 +758,7 @@
   "channel": "developers.notion.com",
   "duration": "~34 min read",
   "http_status": 200,
+  "plan_minutes": 34,
   "verified_on": "2026-12-01",
   "id": "R052",
   "order": 52
@@ -714,6 +773,7 @@
   "channel": "fastapi.tiangolo.com",
   "duration": "~10 min read",
   "http_status": 200,
+  "plan_minutes": 10,
   "verified_on": "2026-12-01",
   "id": "R053",
   "order": 53
@@ -728,6 +788,7 @@
   "channel": "fastapi.tiangolo.com",
   "duration": "~14 min read",
   "http_status": 200,
+  "plan_minutes": 14,
   "verified_on": "2026-12-01",
   "id": "R054",
   "order": 54
@@ -742,6 +803,7 @@
   "channel": "stripe.com",
   "duration": "~17 min read",
   "http_status": 200,
+  "plan_minutes": 17,
   "verified_on": "2026-12-01",
   "id": "R055",
   "order": 55
@@ -756,6 +818,7 @@
   "channel": "fastapi.tiangolo.com",
   "duration": "~5 min read",
   "http_status": 200,
+  "plan_minutes": 5,
   "verified_on": "2026-12-01",
   "id": "R056",
   "order": 56
@@ -769,6 +832,7 @@
   "title": "Docker in 100 Seconds",
   "channel": "Fireship",
   "duration": "2 min",
+  "plan_minutes": 2,
   "verified_on": "2026-12-01",
   "id": "R057",
   "order": 57
@@ -783,6 +847,7 @@
   "channel": "render.com",
   "duration": "~3 min read",
   "http_status": 200,
+  "plan_minutes": 3,
   "verified_on": "2026-12-01",
   "id": "R058",
   "order": 58
@@ -797,6 +862,7 @@
   "channel": "fastapi.tiangolo.com",
   "duration": "~25 min read",
   "http_status": 200,
+  "plan_minutes": 25,
   "verified_on": "2026-12-01",
   "id": "R059",
   "order": 59
@@ -811,6 +877,7 @@
   "channel": "render.com",
   "duration": "~7 min read",
   "http_status": 200,
+  "plan_minutes": 7,
   "verified_on": "2026-12-01",
   "id": "R060",
   "order": 60
@@ -825,6 +892,7 @@
   "channel": "render.com",
   "duration": "~10 min read",
   "http_status": 200,
+  "plan_minutes": 10,
   "verified_on": "2026-12-01",
   "id": "R061",
   "order": 61
@@ -838,6 +906,8 @@
   "title": "Recursion in Programming - Full Course",
   "channel": "freeCodeCamp.org",
   "duration": "1h 52m",
+  "plan_minutes": 60,
+  "plan_note": "the first hour",
   "verified_on": "2026-12-01",
   "id": "R062",
   "order": 62
@@ -852,6 +922,7 @@
   "channel": "en.wikipedia.org",
   "duration": "~26 min read",
   "http_status": 200,
+  "plan_minutes": 26,
   "verified_on": "2026-12-01",
   "id": "R063",
   "order": 63
@@ -866,6 +937,7 @@
   "channel": "hamel.dev",
   "duration": "~21 min read",
   "http_status": 200,
+  "plan_minutes": 21,
   "verified_on": "2026-12-01",
   "id": "R064",
   "order": 64
@@ -878,8 +950,9 @@
   "type": "course",
   "title": "Building and Evaluating Advanced RAG - DeepLearning.AI",
   "channel": "deeplearning.ai",
-  "duration": "self-paced course",
+  "duration": "self-paced course, 2h 5m",
   "http_status": 200,
+  "plan_minutes": 125,
   "verified_on": "2026-12-01",
   "id": "R065",
   "order": 65
@@ -894,6 +967,7 @@
   "channel": "hamel.dev",
   "duration": "~41 min read",
   "http_status": 200,
+  "plan_minutes": 41,
   "verified_on": "2026-12-01",
   "id": "R066",
   "order": 66
@@ -908,6 +982,7 @@
   "channel": "eugeneyan.com",
   "duration": "~67 min read",
   "http_status": 200,
+  "plan_minutes": 67,
   "verified_on": "2026-12-01",
   "id": "R067",
   "order": 67
@@ -922,6 +997,7 @@
   "channel": "promptfoo.dev",
   "duration": "~3 min read",
   "http_status": 200,
+  "plan_minutes": 3,
   "verified_on": "2026-12-01",
   "id": "R068",
   "order": 68
@@ -936,6 +1012,7 @@
   "channel": "genai.owasp.org",
   "duration": "~3 min read",
   "http_status": 200,
+  "plan_minutes": 3,
   "verified_on": "2026-12-01",
   "id": "R069",
   "order": 69
@@ -949,6 +1026,7 @@
   "title": "Prompt Injection Explained | AI & LLM Security",
   "channel": "Security Masterclass",
   "duration": "9 min",
+  "plan_minutes": 9,
   "verified_on": "2026-12-01",
   "id": "R070",
   "order": 70
@@ -963,6 +1041,7 @@
   "channel": "genai.owasp.org",
   "duration": "~9 min read",
   "http_status": 200,
+  "plan_minutes": 9,
   "verified_on": "2026-12-01",
   "id": "R071",
   "order": 71
@@ -977,22 +1056,10 @@
   "channel": "docs.anthropic.com",
   "duration": "~10 min read",
   "http_status": 200,
+  "plan_minutes": 10,
   "verified_on": "2026-12-01",
   "id": "R072",
   "order": 72
- },
- {
-  "day": 24,
-  "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
-  "why": "freeCodeCamp SQL course. Watch the first ~1.5 hours (SELECT, INSERT, WHERE, GROUP BY).",
-  "after_this_you_can": "Write SQL to store and query request logs (count, average latency, cost per day).",
-  "type": "video",
-  "title": "SQL Tutorial - Full Database Course for Beginners",
-  "channel": "freeCodeCamp.org",
-  "duration": "4h 21m",
-  "verified_on": "2026-12-01",
-  "id": "R073",
-  "order": 73
  },
  {
   "day": 24,
@@ -1004,37 +1071,11 @@
   "channel": "simonwillison.net",
   "duration": "~9 min read",
   "http_status": 200,
+  "plan_minutes": 30,
+  "plan_note": "the first 3–4 posts",
   "verified_on": "2026-12-01",
-  "id": "R074",
-  "order": 74
- },
- {
-  "day": 24,
-  "url": "https://sre.google/sre-book/service-level-objectives/",
-  "why": "Google's SRE book on service level objectives: why teams track p95/p99 latency, not averages.",
-  "after_this_you_can": "Explain percentiles and set a sensible latency target for ShipReady.",
-  "type": "article",
-  "title": "Google SRE - Defining slo: service level objective meaning",
-  "channel": "sre.google",
-  "duration": "~21 min read",
-  "http_status": 200,
-  "verified_on": "2026-12-01",
-  "id": "R075",
-  "order": 75
- },
- {
-  "day": 24,
-  "url": "https://docs.python.org/3/library/statistics.html",
-  "why": "Python's statistics module: statistics.quantiles() computes p95 for you once you understand it by hand.",
-  "after_this_you_can": "Compute p50 and p95 from a list of latencies.",
-  "type": "article",
-  "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
-  "channel": "docs.python.org",
-  "duration": "~35 min read",
-  "http_status": 200,
-  "verified_on": "2026-12-01",
-  "id": "R076",
-  "order": 76
+  "id": "R073",
+  "order": 73
  },
  {
   "day": 25,
@@ -1046,9 +1087,10 @@
   "channel": "data-privacy-stack.github.io",
   "duration": "~4 min read",
   "http_status": 200,
+  "plan_minutes": 4,
   "verified_on": "2026-12-01",
-  "id": "R077",
-  "order": 77
+  "id": "R074",
+  "order": 74
  },
  {
   "day": 25,
@@ -1059,9 +1101,25 @@
   "title": "CS50P - Lecture 7 - Regular Expressions",
   "channel": "CS50",
   "duration": "2h 5m",
+  "plan_minutes": 125,
   "verified_on": "2026-12-01",
-  "id": "R078",
-  "order": 78
+  "id": "R075",
+  "order": 75
+ },
+ {
+  "day": 27,
+  "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+  "why": "freeCodeCamp SQL course. Watch the first ~1.5 hours (SELECT, INSERT, WHERE, GROUP BY).",
+  "after_this_you_can": "Write SQL to store and query request logs (count, average latency, cost per day).",
+  "type": "video",
+  "title": "SQL Tutorial - Full Database Course for Beginners",
+  "channel": "freeCodeCamp.org",
+  "duration": "4h 21m",
+  "plan_minutes": 90,
+  "plan_note": "the first ~1.5 hours",
+  "verified_on": "2026-12-01",
+  "id": "R076",
+  "order": 76
  },
  {
   "day": 27,
@@ -1072,6 +1130,38 @@
   "title": "Python SQLite Tutorial: Complete Overview - Creating a Database, Table, and Running Queries",
   "channel": "Corey Schafer",
   "duration": "30 min",
+  "plan_minutes": 30,
+  "verified_on": "2026-12-01",
+  "id": "R077",
+  "order": 77
+ },
+ {
+  "day": 28,
+  "url": "https://sre.google/sre-book/service-level-objectives/",
+  "why": "Google's SRE book on service level objectives: why teams track p95/p99 latency, not averages.",
+  "after_this_you_can": "Explain percentiles and set a sensible latency target for ShipReady.",
+  "type": "article",
+  "title": "Google SRE - Defining slo: service level objective meaning",
+  "channel": "sre.google",
+  "duration": "~21 min read",
+  "http_status": 200,
+  "plan_minutes": 21,
+  "verified_on": "2026-12-01",
+  "id": "R078",
+  "order": 78
+ },
+ {
+  "day": 28,
+  "url": "https://docs.python.org/3/library/statistics.html",
+  "why": "Python's statistics module: statistics.quantiles() computes p95 for you once you understand it by hand.",
+  "after_this_you_can": "Compute p50 and p95 from a list of latencies.",
+  "type": "article",
+  "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
+  "channel": "docs.python.org",
+  "duration": "~35 min read",
+  "http_status": 200,
+  "plan_minutes": 10,
+  "plan_note": "mean, median and quantiles",
   "verified_on": "2026-12-01",
   "id": "R079",
   "order": 79
@@ -1086,6 +1176,7 @@
   "channel": "github.com",
   "duration": "~28 min read",
   "http_status": 200,
+  "plan_minutes": 28,
   "verified_on": "2026-12-01",
   "id": "R080",
   "order": 80
@@ -1100,6 +1191,7 @@
   "channel": "github.com",
   "duration": "~16 min read",
   "http_status": 200,
+  "plan_minutes": 16,
   "verified_on": "2026-12-01",
   "id": "R081",
   "order": 81
@@ -1114,6 +1206,7 @@
   "channel": "psycopg.org",
   "duration": "~9 min read",
   "http_status": 200,
+  "plan_minutes": 9,
   "verified_on": "2026-12-01",
   "id": "R082",
   "order": 82
@@ -1127,6 +1220,7 @@
   "title": "Python Pandas Tutorial (Part 1): Getting Started with Data Analysis - Installation and Loading Data",
   "channel": "Corey Schafer",
   "duration": "23 min",
+  "plan_minutes": 23,
   "verified_on": "2026-12-01",
   "id": "R083",
   "order": 83
@@ -1141,6 +1235,7 @@
   "channel": "pandas.pydata.org",
   "duration": "~29 min read",
   "http_status": 200,
+  "plan_minutes": 29,
   "verified_on": "2026-12-01",
   "id": "R084",
   "order": 84
@@ -1155,6 +1250,7 @@
   "channel": "neon.com",
   "duration": "~22 min read",
   "http_status": 200,
+  "plan_minutes": 22,
   "verified_on": "2026-12-01",
   "id": "R085",
   "order": 85
@@ -1169,6 +1265,7 @@
   "channel": "psycopg.org",
   "duration": "~8 min read",
   "http_status": 200,
+  "plan_minutes": 8,
   "verified_on": "2026-12-01",
   "id": "R086",
   "order": 86
@@ -1183,6 +1280,7 @@
   "channel": "docs.streamlit.io",
   "duration": "~11 min read",
   "http_status": 200,
+  "plan_minutes": 11,
   "verified_on": "2026-12-01",
   "id": "R087",
   "order": 87
@@ -1197,12 +1295,13 @@
   "channel": "anthropic.com",
   "duration": "~14 min read",
   "http_status": 200,
+  "plan_minutes": 14,
   "verified_on": "2026-12-01",
   "id": "R088",
   "order": 88
  },
  {
-  "day": 31,
+  "day": 34,
   "url": "https://ai.google.dev/gemini-api/docs/function-calling",
   "why": "Official Gemini function-calling docs: tool use is how agents act.",
   "after_this_you_can": "Let the model call your Python functions with structured arguments.",
@@ -1211,12 +1310,13 @@
   "channel": "ai.google.dev",
   "duration": "~57 min read",
   "http_status": 200,
+  "plan_minutes": 57,
   "verified_on": "2026-12-01",
   "id": "R089",
   "order": 89
  },
  {
-  "day": 32,
+  "day": 35,
   "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
   "why": "Official Model Context Protocol docs: MCP shows up in agent/tool JDs.",
   "after_this_you_can": "Explain MCP servers, tools and clients.",
@@ -1225,26 +1325,28 @@
   "channel": "modelcontextprotocol.io",
   "duration": "~11 min read",
   "http_status": 200,
+  "plan_minutes": 11,
   "verified_on": "2026-12-01",
   "id": "R090",
   "order": 90
  },
  {
-  "day": 32,
+  "day": 36,
   "url": "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic",
   "why": "DeepLearning.AI x Anthropic MCP short course: build an MCP server hands-on.",
   "after_this_you_can": "Build and connect a Python MCP server exposing your own tools.",
   "type": "course",
   "title": "MCP: Build Rich-Context AI Apps with Anthropic - DeepLearning.AI",
   "channel": "deeplearning.ai",
-  "duration": "self-paced course",
+  "duration": "self-paced course, 1h 58m",
   "http_status": 200,
+  "plan_minutes": 118,
   "verified_on": "2026-12-01",
   "id": "R091",
   "order": 91
  },
  {
-  "day": 34,
+  "day": 37,
   "url": "https://www.youtube.com/watch?v=3c-iBn73dDE",
   "why": "TechWorld with Nana's Docker tutorial. You already wrote a Dockerfile on Day 16, so focus on the Docker Compose chapters (running several containers together).",
   "after_this_you_can": "Write a docker-compose.yml that starts the API and the dashboard with one command.",
@@ -1252,12 +1354,14 @@
   "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
   "channel": "TechWorld with Nana",
   "duration": "2h 46m",
+  "plan_minutes": 75,
+  "plan_note": "the Docker Compose chapters",
   "verified_on": "2026-12-01",
   "id": "R092",
   "order": 92
  },
  {
-  "day": 34,
+  "day": 37,
   "url": "https://www.youtube.com/watch?v=R8_veQiYBjI",
   "why": "TechWorld with Nana's GitHub Actions tutorial: CI/CD from zero.",
   "after_this_you_can": "Write a workflow that installs deps and runs pytest on every push.",
@@ -1265,12 +1369,13 @@
   "title": "GitHub Actions Tutorial - Basic Concepts and CI/CD Pipeline with Docker",
   "channel": "TechWorld with Nana",
   "duration": "32 min",
+  "plan_minutes": 32,
   "verified_on": "2026-12-01",
   "id": "R093",
   "order": 93
  },
  {
-  "day": 34,
+  "day": 37,
   "url": "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app",
   "why": "Streamlit Community Cloud deploy guide: how the ops dashboard gets a free public URL.",
   "after_this_you_can": "Deploy a Streamlit app from a GitHub repo and add secrets.",
@@ -1279,12 +1384,13 @@
   "channel": "docs.streamlit.io",
   "duration": "~3 min read",
   "http_status": 200,
+  "plan_minutes": 3,
   "verified_on": "2026-12-01",
   "id": "R094",
   "order": 94
  },
  {
-  "day": 34,
+  "day": 37,
   "url": "https://docs.docker.com/compose/how-tos/networking/",
   "why": "Docker's Compose networking guide: containers reach each other by service name, which is how the dashboard calls the API.",
   "after_this_you_can": "Connect two containers in compose by service name.",
@@ -1293,12 +1399,13 @@
   "channel": "docs.docker.com",
   "duration": "~17 min read",
   "http_status": 200,
+  "plan_minutes": 17,
   "verified_on": "2026-12-01",
   "id": "R095",
   "order": 95
  },
  {
-  "day": 34,
+  "day": 37,
   "url": "https://docs.docker.com/compose/how-tos/environment-variables/set-environment-variables/",
   "why": "Docker's guide to environment variables in Compose: pass API keys from a .env file without committing them.",
   "after_this_you_can": "Give containers secrets through env_file and environment.",
@@ -1307,12 +1414,13 @@
   "channel": "docs.docker.com",
   "duration": "~10 min read",
   "http_status": 200,
+  "plan_minutes": 10,
   "verified_on": "2026-12-01",
   "id": "R096",
   "order": 96
  },
  {
-  "day": 35,
+  "day": 38,
   "url": "https://huyenchip.com/2024/07/25/genai-platform.html",
   "why": "Chip Huyen's 'Building a Generative AI Platform': the system-design map for AI engineering interviews.",
   "after_this_you_can": "Whiteboard a production RAG/agent platform (gateway, guardrails, cache, evals, observability).",
@@ -1321,12 +1429,13 @@
   "channel": "huyenchip.com",
   "duration": "~41 min read",
   "http_status": 200,
+  "plan_minutes": 41,
   "verified_on": "2026-12-01",
   "id": "R097",
   "order": 97
  },
  {
-  "day": 35,
+  "day": 38,
   "url": "https://applied-llms.org/",
   "why": "'What We Learned from a Year of Building with LLMs': practitioner lessons interviewers love to probe.",
   "after_this_you_can": "Discuss tactical/operational lessons (evals, RAG pitfalls, cost) with real examples.",
@@ -1335,12 +1444,13 @@
   "channel": "applied-llms.org",
   "duration": "~74 min read",
   "http_status": 200,
+  "plan_minutes": 74,
   "verified_on": "2026-12-01",
   "id": "R098",
   "order": 98
  },
  {
-  "day": 35,
+  "day": 38,
   "url": "https://www.pinecone.io/learn/series/rag/rerankers/",
   "why": "Pinecone on rerankers: the standard way to improve RAG precision, and its latency cost. A favourite interview follow-up.",
   "after_this_you_can": "Explain when a reranker is worth adding and how you'd measure it with your evals.",
@@ -1349,12 +1459,13 @@
   "channel": "pinecone.io",
   "duration": "~13 min read",
   "http_status": 200,
+  "plan_minutes": 13,
   "verified_on": "2026-12-01",
   "id": "R099",
   "order": 99
  },
  {
-  "day": 36,
+  "day": 39,
   "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
   "why": "Karpathy's 3.5-hour deep dive into LLMs. Watch it in chunks: it's the interview-depth lesson.",
   "after_this_you_can": "Answer deeper 'how does an LLM work' interview questions confidently.",
@@ -1362,12 +1473,13 @@
   "title": "Deep Dive into LLMs like ChatGPT",
   "channel": "Andrej Karpathy",
   "duration": "3h 31m",
+  "plan_minutes": 211,
   "verified_on": "2026-12-01",
   "id": "R100",
   "order": 100
  },
  {
-  "day": 36,
+  "day": 39,
   "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line",
   "why": "GitHub's guide to resolving merge conflicts on the command line: you will hit one on your first team.",
   "after_this_you_can": "Resolve a merge conflict confidently.",
@@ -1376,12 +1488,13 @@
   "channel": "docs.github.com",
   "duration": "~5 min read",
   "http_status": 200,
+  "plan_minutes": 5,
   "verified_on": "2026-12-01",
   "id": "R101",
   "order": 101
  },
  {
-  "day": 36,
+  "day": 39,
   "url": "https://google.github.io/eng-practices/review/reviewer/",
   "why": "Google's code-review guide: what reviewers look for. Shows you can work in a team, not just alone.",
   "after_this_you_can": "Review a pull request and write useful comments.",
@@ -1390,6 +1503,7 @@
   "channel": "google.github.io",
   "duration": "~3 min read",
   "http_status": 200,
+  "plan_minutes": 3,
   "verified_on": "2026-12-01",
   "id": "R102",
   "order": 102

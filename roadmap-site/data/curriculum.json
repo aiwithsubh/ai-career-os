@@ -70,6 +70,24 @@
     "15:00-16:00",
     "LinkedIn post: this week's release (demo + link)"
    ]
+  ],
+  "light": [
+   [
+    "10:00-10:15",
+    "Optional: one Exercism exercise with no AI"
+   ],
+   [
+    "10:15-10:45",
+    "LEARN: today's short reading, no rush"
+   ],
+   [
+    "10:45-11:45",
+    "BUILD (light): today's small task, nothing more"
+   ],
+   [
+    "11:45-12:00",
+    "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+   ]
   ]
  },
  "weeks": [
@@ -95,12 +113,12 @@
   },
   {
    "week": 5,
-   "title": "Production ops: traces, Postgres, dashboard, agents, MCP",
+   "title": "Production ops: traces, Postgres, dashboard (with a light New Year)",
    "milestone": "Release v0.5.0: Production operations"
   },
   {
    "week": 6,
-   "title": "Launch, interview depth and the job push",
+   "title": "Agents, MCP, launch, interview depth and the job push",
    "milestone": "Release v1.0.0: Launch"
   }
  ],
@@ -128,6 +146,39 @@
     "What does `uv run` do that plain `python` doesn't?",
     "How does `from shipready import text_stats` find your code in src/shipready?",
     "Why open a pull request when you are the only developer?"
+   ],
+   "times": {
+    "learn_minutes": 150,
+    "build_minutes": 210,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
+    "build_label": "BUILD - 3h 30m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-10:00",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "10:00-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -154,6 +205,39 @@
     "Walk through chunk_text on a 25-character text with size 10 and overlap 3: what are the chunks?",
     "Why overlap at all? What breaks with 0 overlap, and with overlap ≥ size?",
     "What does text[i:i+size] return when i+size is past the end of the text?"
+   ],
+   "times": {
+    "learn_minutes": 210,
+    "build_minutes": 150,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
+    "build_label": "BUILD - 2h 30m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-11:00",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "11:00-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -180,6 +264,39 @@
     "Why is the API key in .env and not in the code, and what stops .env being committed?",
     "What's the difference between catching an exception and raising your own?",
     "Why do the tests use tmp_path instead of a real folder?"
+   ],
+   "times": {
+    "learn_minutes": 180,
+    "build_minutes": 180,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h",
+    "build_label": "BUILD - 3h",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-10:30",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "10:30-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -205,6 +322,39 @@
     "What is a token, and why do you pay per token?",
     "Why do LLMs hallucinate, and what does RAG change about that?",
     "Why does generate() have a fake provider? What would break in CI without it?"
+   ],
+   "times": {
+    "learn_minutes": 240,
+    "build_minutes": 150,
+    "learn_label": "LEARN (IN THIS ORDER) - 4h",
+    "build_label": "BUILD - 2h 30m",
+    "total_label": "9h 15m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-11:30",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "11:30-14:00",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "14:00-15:00",
+     "Lunch / walk"
+    ],
+    [
+     "15:00-16:15",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "16:15-17:15",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -224,6 +374,35 @@
    },
    "explain": [
     "Explain v0.1.0 to a non-engineer in 60 seconds."
+   ],
+   "times": {
+    "learn_minutes": 0,
+    "build_minutes": 240,
+    "learn_label": "LEARN - no new lessons today",
+    "build_label": "BUILD - 4h (buffer 2h + release 2h)",
+    "total_label": "6h"
+   },
+   "schedule": [
+    [
+     "09:00-11:00",
+     "BUFFER: finish or carry over any open feature of the week; fix bugs"
+    ],
+    [
+     "11:00-13:00",
+     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+    ],
+    [
+     "13:00-14:00",
+     "Lunch / walk"
+    ],
+    [
+     "14:00-15:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "15:00-16:00",
+     "LinkedIn post: this week's release (demo + link)"
+    ]
    ]
   },
   {
@@ -244,6 +423,39 @@
     "What's the difference between a class and an object? Show it in 5 lines.",
     "Type hints do nothing at runtime, so why use them?",
     "What should a good test for chunk_text check, and what should it not?"
+   ],
+   "times": {
+    "learn_minutes": 285,
+    "build_minutes": 120,
+    "learn_label": "LEARN (IN THIS ORDER) - 4h 45m",
+    "build_label": "BUILD (live drill, no AI) - 2h",
+    "total_label": "9h 30m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan + one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-12:15",
+     "LEARN: today's resources, slowly; pause and type out every example"
+    ],
+    [
+     "12:15-14:15",
+     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "14:15-15:15",
+     "Lunch / walk"
+    ],
+    [
+     "15:15-16:30",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "16:30-17:30",
+     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+    ]
    ]
   },
   {
@@ -269,6 +481,39 @@
     "Why does the wait double between retries, and why add random jitter?",
     "What happens when Gemini returns JSON that doesn't match your Pydantic model?",
     "When is falling back to another provider a bad idea?"
+   ],
+   "times": {
+    "learn_minutes": 195,
+    "build_minutes": 165,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h 15m",
+    "build_label": "BUILD - 2h 45m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-10:45",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "10:45-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -295,6 +540,39 @@
     "Work out the cost of a call with 1,200 input and 300 output tokens from Gemini's price page.",
     "Why logging instead of print()?",
     "Why measure latency with time.perf_counter() rather than time.time()?"
+   ],
+   "times": {
+    "learn_minutes": 180,
+    "build_minutes": 180,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h",
+    "build_label": "BUILD - 3h",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-10:30",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "10:30-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -321,6 +599,39 @@
     "What is an embedding, in one sentence a buyer would understand?",
     "Your 2,000 chunks hit the free-tier rate limit. What do you do?",
     "How did you choose chunk size and overlap?"
+   ],
+   "times": {
+    "learn_minutes": 45,
+    "build_minutes": 315,
+    "learn_label": "LEARN (IN THIS ORDER) - 45 min",
+    "build_label": "BUILD - 5h 15m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-08:15",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "08:15-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -346,6 +657,39 @@
     "Compute the cosine similarity of [1, 0] and [1, 1] by hand.",
     "Why cosine similarity rather than plain distance for text embeddings?",
     "Your search is slow at 1 million chunks. What changes?"
+   ],
+   "times": {
+    "learn_minutes": 90,
+    "build_minutes": 270,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
+    "build_label": "BUILD - 4h 30m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-09:00",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "09:00-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -367,6 +711,39 @@
     "What happens, step by step, when a client calls POST /ask?",
     "When should a FastAPI endpoint be `async def`?",
     "What are the trade-offs of small vs large chunks? Quote your experiment."
+   ],
+   "times": {
+    "learn_minutes": 135,
+    "build_minutes": 120,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 15m",
+    "build_label": "BUILD (live drill, no AI) - 2h",
+    "total_label": "7h"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan + one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-09:45",
+     "LEARN: today's resources, slowly; pause and type out every example"
+    ],
+    [
+     "09:45-11:45",
+     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "11:45-12:45",
+     "Lunch / walk"
+    ],
+    [
+     "12:45-14:00",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "14:00-15:00",
+     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+    ]
    ]
   },
   {
@@ -386,6 +763,35 @@
    },
    "explain": [
     "Draw ShipReady's architecture from memory and explain each box."
+   ],
+   "times": {
+    "learn_minutes": 0,
+    "build_minutes": 240,
+    "learn_label": "LEARN - no new lessons today",
+    "build_label": "BUILD - 4h (buffer 2h + release 2h)",
+    "total_label": "6h"
+   },
+   "schedule": [
+    [
+     "09:00-11:00",
+     "BUFFER: finish or carry over any open feature of the week; fix bugs"
+    ],
+    [
+     "11:00-13:00",
+     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+    ],
+    [
+     "13:00-14:00",
+     "Lunch / walk"
+    ],
+    [
+     "14:00-15:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "15:00-16:00",
+     "LinkedIn post: this week's release (demo + link)"
+    ]
    ]
   },
   {
@@ -412,6 +818,39 @@
     "How does /ask decide to say 'I don't know', and how did you pick the threshold?",
     "What's the difference between 400, 404, 422 and 500?",
     "How do you test an endpoint without starting a server?"
+   ],
+   "times": {
+    "learn_minutes": 90,
+    "build_minutes": 270,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
+    "build_label": "BUILD - 4h 30m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-09:00",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "09:00-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -438,6 +877,39 @@
     "How does Notion pagination work, and what bug appears if you ignore has_more?",
     "How do you walk nested sub-pages without recursion?",
     "Why a read-only integration token, and where is it kept?"
+   ],
+   "times": {
+    "learn_minutes": 90,
+    "build_minutes": 270,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
+    "build_label": "BUILD - 4h 30m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-09:00",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "09:00-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -464,6 +936,39 @@
     "Explain fixed-window vs token-bucket rate limiting.",
     "Where does the per-IP count live, and what happens on a restart or with two server copies?",
     "Why 429 and not 403?"
+   ],
+   "times": {
+    "learn_minutes": 60,
+    "build_minutes": 300,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h",
+    "build_label": "BUILD - 5h",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-08:30",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "08:30-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -490,6 +995,39 @@
     "What's the difference between an image and a container?",
     "Why must the app listen on $PORT on Render?",
     "The free instance sleeps after 15 idle minutes. What did you do, and what would you do with a budget?"
+   ],
+   "times": {
+    "learn_minutes": 60,
+    "build_minutes": 300,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h",
+    "build_label": "BUILD - 5h",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-08:30",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "08:30-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -509,6 +1047,39 @@
     "What is a base case, and what happens without one?",
     "Why do LLM apps need evals if you already have unit tests?",
     "Two raters agree 90% of the time. Why can that still be weak agreement?"
+   ],
+   "times": {
+    "learn_minutes": 90,
+    "build_minutes": 120,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
+    "build_label": "BUILD (live drill, no AI) - 2h",
+    "total_label": "6h 15m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan + one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-09:00",
+     "LEARN: today's resources, slowly; pause and type out every example"
+    ],
+    [
+     "09:00-11:00",
+     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "11:00-12:00",
+     "Lunch / walk"
+    ],
+    [
+     "12:00-13:15",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "13:15-14:15",
+     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+    ]
    ]
   },
   {
@@ -534,6 +1105,39 @@
     "What is hit@k, and why look at both hit@3 and hit@5?",
     "Where did your golden questions come from, and how do you stop them being too easy?",
     "Your hit@5 is 60%. What are the first three things you try?"
+   ],
+   "times": {
+    "learn_minutes": 150,
+    "build_minutes": 210,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
+    "build_label": "BUILD - 3h 30m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-10:00",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "10:00-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -554,6 +1158,35 @@
    },
    "explain": [
     "Demo the live URL, then explain hit@k and how you built the golden set, in 5 minutes."
+   ],
+   "times": {
+    "learn_minutes": 0,
+    "build_minutes": 240,
+    "learn_label": "LEARN - no new lessons today",
+    "build_label": "BUILD - 4h (buffer 2h + release 2h)",
+    "total_label": "6h"
+   },
+   "schedule": [
+    [
+     "09:00-11:00",
+     "BUFFER: finish or carry over any open feature of the week; fix bugs"
+    ],
+    [
+     "11:00-13:00",
+     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+    ],
+    [
+     "13:00-14:00",
+     "Lunch / walk"
+    ],
+    [
+     "14:00-15:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "15:00-16:00",
+     "LinkedIn post: this week's release (demo + link)"
+    ]
    ]
   },
   {
@@ -580,6 +1213,39 @@
     "How do you know your LLM judge can be trusted?",
     "Why ask the judge for a reason and not just a score?",
     "What are position and verbosity bias in LLM judges?"
+   ],
+   "times": {
+    "learn_minutes": 45,
+    "build_minutes": 315,
+    "learn_label": "LEARN (IN THIS ORDER) - 45 min",
+    "build_label": "BUILD - 5h 15m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-08:15",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "08:15-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -605,6 +1271,39 @@
     "What goes into the go-live brief, and why only one page?",
     "How do eval scores become SHIP or FIX-FIRST, and who sets the thresholds?",
     "How were the synthetic questions generated, and what are their risks?"
+   ],
+   "times": {
+    "learn_minutes": 75,
+    "build_minutes": 285,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 15m",
+    "build_label": "BUILD - 4h 45m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-08:45",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "08:45-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -630,6 +1329,35 @@
     "Walk me through your pilot demo in 3 minutes.",
     "Which success criteria would you agree with a customer before a pilot?",
     "The customer says 'the bot got this wrong'. What do you do in the first hour?"
+   ],
+   "times": {
+    "learn_minutes": 0,
+    "build_minutes": 360,
+    "learn_label": "LEARN - no new lessons today",
+    "build_label": "BUILD - 6h",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -655,25 +1383,79 @@
     "Direct vs indirect prompt injection: give an example of each.",
     "Why can't a system prompt alone stop injection? Name 3 extra layers.",
     "How do you score an injection test as blocked or not?"
+   ],
+   "times": {
+    "learn_minutes": 45,
+    "build_minutes": 315,
+    "learn_label": "LEARN (IN THIS ORDER) - 45 min",
+    "build_label": "BUILD - 5h 15m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-08:15",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "08:15-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
    "day": 24,
    "week": 4,
-   "type": "depth",
-   "goal": "Depth day: SQL, percentiles and prompt injection in depth",
+   "type": "light",
+   "goal": "Christmas: light day (about 2 hours, then enjoy the day)",
    "topics": [
-    "SQL: SELECT, WHERE, GROUP BY, ORDER BY",
-    "Percentiles (p50, p95) and SLOs",
-    "Prompt-injection defences in depth"
+    "Prompt-injection defences (reading only)"
    ],
-   "build": "No new feature today. 1) LEARN (SQL course: the first ~1.5 hours). 2) LIVE DRILL (no AI, 45 min): rebuild the per-IP rate limiter (F11) and its tests from a blank file. 3) SQL PRACTICE: in a small SQLite table of fake requests, write queries for requests per day, average latency and the 5 slowest requests. 4) Compute p95 by hand for 20 numbers, then check it with statistics.quantiles. 5) Run the pilot demo once and fix one thing.",
-   "deliverable": "Drill notes, SQL queries and the p95 working in learning-log/day-24.md",
-   "job_hunt": "Christmas: 2 applications",
+   "build": "No feature and no drill today. 1) Read the first 3–4 posts of Simon Willison's prompt-injection series. 2) Run yesterday's injection tests once and write 5 lines in the learning log: what they catch, what they would miss. 3) Answer today's one 'Explain it' question out loud. Then stop.",
+   "deliverable": "5 lines in learning-log/day-24.md",
+   "job_hunt": "Off for Christmas",
    "explain": [
-    "What does GROUP BY do? Write a query for requests per day.",
-    "Why report p95 latency instead of the average?",
     "Name 3 injection defences beyond the system prompt and where each sits."
+   ],
+   "times": {
+    "learn_minutes": 30,
+    "build_minutes": 60,
+    "learn_label": "LEARN (IN THIS ORDER) - 30 min",
+    "build_label": "BUILD (light) - 1h",
+    "total_label": "2h"
+   },
+   "schedule": [
+    [
+     "10:00-10:15",
+     "Optional: one Exercism exercise with no AI"
+    ],
+    [
+     "10:15-10:45",
+     "LEARN: today's short reading, no rush"
+    ],
+    [
+     "10:45-11:45",
+     "BUILD (light): today's small task, nothing more"
+    ],
+    [
+     "11:45-12:00",
+     "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+    ]
    ]
   },
   {
@@ -699,6 +1481,39 @@
     "Write a regex for an Indian mobile number and say what it misses.",
     "Why redact before logging and not after?",
     "Regex vs a library like Presidio: what are the trade-offs?"
+   ],
+   "times": {
+    "learn_minutes": 135,
+    "build_minutes": 225,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 15m",
+    "build_label": "BUILD - 3h 45m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-09:45",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "09:45-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -720,6 +1535,35 @@
    },
    "explain": [
     "Give the 3-minute pilot demo, then answer: what would you build next and why?"
+   ],
+   "times": {
+    "learn_minutes": 0,
+    "build_minutes": 240,
+    "learn_label": "LEARN - no new lessons today",
+    "build_label": "BUILD - 4h (buffer 2h + release 2h)",
+    "total_label": "6h"
+   },
+   "schedule": [
+    [
+     "09:00-11:00",
+     "BUFFER: finish or carry over any open feature of the week; fix bugs"
+    ],
+    [
+     "11:00-13:00",
+     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+    ],
+    [
+     "13:00-14:00",
+     "Lunch / walk"
+    ],
+    [
+     "14:00-15:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "15:00-16:00",
+     "LinkedIn post: this week's release (demo + link)"
+    ]
    ]
   },
   {
@@ -728,7 +1572,7 @@
    "type": "build",
    "goal": "Trace every request",
    "topics": [
-    "SQL basics",
+    "SQL: SELECT, WHERE, GROUP BY, ORDER BY",
     "SQLite from Python",
     "Request tracing"
    ],
@@ -743,8 +1587,41 @@
    },
    "explain": [
     "What's in a trace, and how does a request id help you debug?",
-    "Write the SQL for today's request count and total cost.",
+    "What does GROUP BY do? Write the SQL for requests per day and total cost.",
     "How did you compute p95 from the latency column?"
+   ],
+   "times": {
+    "learn_minutes": 120,
+    "build_minutes": 240,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h",
+    "build_label": "BUILD - 4h",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-09:30",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "09:30-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -755,15 +1632,50 @@
    "topics": [
     "pgvector: vector columns, distance operators, HNSW vs IVFFlat indexes",
     "Safe SQL parameters (never f-strings)",
-    "pandas DataFrames for charts"
+    "pandas DataFrames for charts",
+    "Percentiles (p50, p95) and SLOs"
    ],
-   "build": "No new feature today. 1) LEARN. 2) LIVE DRILL (no AI, 45 min): write the traces-table SQL from memory (create table, insert, 3 reporting queries). 3) Load your SQLite traces into a pandas DataFrame, group by day and draw one line chart. 4) Create a free Neon project and enable pgvector, so tomorrow starts with a working database.",
-   "deliverable": "Drill notes in learning-log/day-28.md; one pandas chart of your traces; Neon project ready",
+   "build": "No new feature today. 1) LEARN. 2) LIVE DRILL (no AI, 45 min): write the traces-table SQL from memory (create table, insert, 3 reporting queries). 3) Compute p95 by hand for 20 latency numbers, then check it with statistics.quantiles. 4) Load your SQLite traces into a pandas DataFrame, group by day and draw one line chart. 5) Create a free Neon project and enable pgvector, so tomorrow starts with a working database.",
+   "deliverable": "Drill notes and the p95 check in learning-log/day-28.md; one pandas chart of your traces; Neon project ready",
    "job_hunt": "3 applications + 4 outreach",
    "explain": [
     "What does an HNSW index give up to be fast?",
     "Why are query parameters safer than f-strings in SQL?",
-    "What is a DataFrame, and why does Streamlit want one?"
+    "What is a DataFrame, and why does Streamlit want one?",
+    "Why report p95 latency instead of the average?"
+   ],
+   "times": {
+    "learn_minutes": 150,
+    "build_minutes": 120,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
+    "build_label": "BUILD (live drill, no AI) - 2h",
+    "total_label": "7h 15m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan + one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-10:00",
+     "LEARN: today's resources, slowly; pause and type out every example"
+    ],
+    [
+     "10:00-12:00",
+     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "12:00-13:00",
+     "Lunch / walk"
+    ],
+    [
+     "13:00-14:15",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "14:15-15:15",
+     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+    ]
    ]
   },
   {
@@ -788,10 +1700,125 @@
     "Why move from a JSON index to Postgres? What do you gain and lose?",
     "How did you check pgvector returns the same results as your plain-Python search?",
     "What does the <=> operator do in pgvector?"
+   ],
+   "times": {
+    "learn_minutes": 30,
+    "build_minutes": 330,
+    "learn_label": "LEARN (IN THIS ORDER) - 30 min",
+    "build_label": "BUILD - 5h 30m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-08:00",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "08:00-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
    "day": 30,
+   "week": 5,
+   "type": "light",
+   "goal": "New Year's Eve: light day (about 2 hours)",
+   "topics": [
+    "Streamlit basics (reading only)",
+    "Planning charts"
+   ],
+   "build": "No feature today. 1) Read Streamlit's basic concepts. 2) On paper, sketch the 5 dashboard charts (requests, latency, cost, errors, eval scores) and write the SQL query for each against your traces table; try them in a SQL shell. This makes Day 32 (the dashboard) much faster. Then stop.",
+   "deliverable": "5 chart sketches + 5 queries in learning-log/day-30.md",
+   "job_hunt": "Off",
+   "explain": [
+    "Which chart would tell you first that the assistant got slower today, and which query feeds it?"
+   ],
+   "times": {
+    "learn_minutes": 30,
+    "build_minutes": 60,
+    "learn_label": "LEARN (IN THIS ORDER) - 30 min",
+    "build_label": "BUILD (light) - 1h",
+    "total_label": "2h"
+   },
+   "schedule": [
+    [
+     "10:00-10:15",
+     "Optional: one Exercism exercise with no AI"
+    ],
+    [
+     "10:15-10:45",
+     "LEARN: today's short reading, no rush"
+    ],
+    [
+     "10:45-11:45",
+     "BUILD (light): today's small task, nothing more"
+    ],
+    [
+     "11:45-12:00",
+     "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+    ]
+   ]
+  },
+  {
+   "day": 31,
+   "week": 5,
+   "type": "light",
+   "goal": "New Year's Day: light day (about 2 hours)",
+   "topics": [
+    "Workflows vs agents (reading only)",
+    "Month review"
+   ],
+   "build": "No feature today. 1) Read Anthropic's 'Building effective agents' slowly. 2) Month review: skim learning logs Days 1–30, copy your 5 shakiest 'Explain it' answers into learning-log/shaky.md, and update the application tracker. Then stop.",
+   "deliverable": "learning-log/shaky.md with 5 questions; tracker up to date",
+   "job_hunt": "15 min: update the tracker only",
+   "explain": [
+    "In your own words: what is the difference between a workflow and an agent?"
+   ],
+   "times": {
+    "learn_minutes": 30,
+    "build_minutes": 60,
+    "learn_label": "LEARN (IN THIS ORDER) - 30 min",
+    "build_label": "BUILD (light) - 1h",
+    "total_label": "2h"
+   },
+   "schedule": [
+    [
+     "10:00-10:15",
+     "Optional: one Exercism exercise with no AI"
+    ],
+    [
+     "10:15-10:45",
+     "LEARN: today's short reading, no rush"
+    ],
+    [
+     "10:45-11:45",
+     "BUILD (light): today's small task, nothing more"
+    ],
+    [
+     "11:45-12:00",
+     "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+    ]
+   ]
+  },
+  {
+   "day": 32,
    "week": 5,
    "type": "build",
    "goal": "Ops dashboard",
@@ -800,7 +1827,7 @@
     "Charts from SQL"
    ],
    "build": "Requests, latency, token cost, errors and eval scores over time, read from the traces table. Done when: `streamlit run dashboard/app.py` shows ≥5 charts (requests, latency, cost, errors, eval scores); An 'Eval report' page shows the latest report.md and go-live brief; Works against Neon.",
-   "deliverable": "PR merged that closes #21 (F21); CHANGELOG line added; learning-log/day-30.md",
+   "deliverable": "PR merged that closes #21 (F21); CHANGELOG line added; learning-log/day-32.md",
    "job_hunt": "3 applications + 4 outreach",
    "ship": {
     "id": "F21",
@@ -812,53 +1839,35 @@
     "Which 5 charts did you pick, and which decision does each support?",
     "Streamlit reruns the script on every click. Why does that matter for slow queries?",
     "Where does the dashboard get its database credentials?"
-   ]
-  },
-  {
-   "day": 31,
-   "week": 5,
-   "type": "build",
-   "goal": "Agents and tool use",
-   "topics": [
-    "Workflows vs agents",
-    "Function calling"
    ],
-   "build": "An agent with tools (search docs, inspect chunk) proposes a fix for each failed eval case. Done when: Uses Gemini function calling; Produces a fix suggestion for ≥3 failed cases.",
-   "deliverable": "PR merged that closes #22 (F22); CHANGELOG line added; learning-log/day-31.md",
-   "job_hunt": "3 applications + 4 outreach",
-   "ship": {
-    "id": "F22",
-    "title": "Triage agent for failed eval cases",
-    "issue": 22,
-    "release": "v0.5.0"
+   "times": {
+    "learn_minutes": 0,
+    "build_minutes": 360,
+    "learn_label": "LEARN - no new lessons today",
+    "build_label": "BUILD - 6h",
+    "total_label": "8h 45m"
    },
-   "explain": [
-    "Workflow vs agent: does triage really need an agent?",
-    "How does function calling work, step by step?",
-    "How do you stop an agent looping forever or calling the wrong tool?"
-   ]
-  },
-  {
-   "day": 32,
-   "week": 5,
-   "type": "build",
-   "goal": "MCP server",
-   "topics": [
-    "MCP servers, tools, clients"
-   ],
-   "build": "Use ShipReady from Claude or any MCP client. Done when: mcp_server.py exposes ask and run_eval; Screenshot of an eval run through an MCP client.",
-   "deliverable": "PR merged that closes #23 (F23); CHANGELOG line added; learning-log/day-32.md",
-   "job_hunt": "3 applications + 4 outreach",
-   "ship": {
-    "id": "F23",
-    "title": "MCP server: ask and run_eval tools",
-    "issue": 23,
-    "release": "v0.5.0"
-   },
-   "explain": [
-    "What problem does MCP solve? Explain server, client and tool.",
-    "How is an MCP tool different from a REST endpoint?",
-    "What are the security risks of exposing run_eval through MCP?"
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
@@ -870,7 +1879,7 @@
     "Docs that let a company self-deploy",
     "Launch"
    ],
-   "build": "Finish the README (hook, GIF, quickstart, market-gap table, deploy guide). Release v0.5.0 with the dashboard (running locally) as the demo. Mock interview #2: a 45-minute technical round (RAG, evals, production trade-offs) with a friend or recorded.",
+   "build": "Finish the README (hook, GIF, quickstart, market-gap table, deploy guide). Release v0.5.0 (traces, Postgres + pgvector, ops dashboard) with the dashboard running locally as the demo. Mock interview #2: a 45-minute technical round (RAG, evals, production trade-offs) with a friend or recorded.",
    "deliverable": "GitHub release v0.5.0 published with notes + demo; milestone closed; LinkedIn post",
    "job_hunt": "Weekly pipeline review",
    "release": {
@@ -879,10 +1888,192 @@
    },
    "explain": [
     "Demo the dashboard and explain one production incident you'd catch with it."
+   ],
+   "times": {
+    "learn_minutes": 0,
+    "build_minutes": 240,
+    "learn_label": "LEARN - no new lessons today",
+    "build_label": "BUILD - 4h (buffer 2h + release 2h)",
+    "total_label": "6h"
+   },
+   "schedule": [
+    [
+     "09:00-11:00",
+     "BUFFER: finish or carry over any open feature of the week; fix bugs"
+    ],
+    [
+     "11:00-13:00",
+     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+    ],
+    [
+     "13:00-14:00",
+     "Lunch / walk"
+    ],
+    [
+     "14:00-15:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "15:00-16:00",
+     "LinkedIn post: this week's release (demo + link)"
+    ]
    ]
   },
   {
    "day": 34,
+   "week": 6,
+   "type": "build",
+   "goal": "Agents and tool use",
+   "topics": [
+    "Workflows vs agents",
+    "Function calling"
+   ],
+   "build": "An agent with tools (search docs, inspect chunk) proposes a fix for each failed eval case. Done when: Uses Gemini function calling; Produces a fix suggestion for ≥3 failed cases.",
+   "deliverable": "PR merged that closes #22 (F22); CHANGELOG line added; learning-log/day-34.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F22",
+    "title": "Triage agent for failed eval cases",
+    "issue": 22,
+    "release": "v1.0.0"
+   },
+   "explain": [
+    "Workflow vs agent: does triage really need an agent?",
+    "How does function calling work, step by step?",
+    "How do you stop an agent looping forever or calling the wrong tool?"
+   ],
+   "times": {
+    "learn_minutes": 60,
+    "build_minutes": 300,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h",
+    "build_label": "BUILD - 5h",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-08:30",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "08:30-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
+   ]
+  },
+  {
+   "day": 35,
+   "week": 6,
+   "type": "light",
+   "goal": "Your birthday: light day (about 2 hours)",
+   "topics": [
+    "What MCP is (reading only)"
+   ],
+   "build": "No feature today. 1) Read 'What is MCP?'. 2) In learning-log/day-35.md, list the 2 tools your MCP server will expose tomorrow (ask, run_eval): name, inputs, output. No code. Then celebrate.",
+   "deliverable": "MCP tool list in learning-log/day-35.md",
+   "job_hunt": "Off",
+   "explain": [
+    "What problem does MCP solve? Explain server, client and tool in 3 sentences."
+   ],
+   "times": {
+    "learn_minutes": 30,
+    "build_minutes": 60,
+    "learn_label": "LEARN (IN THIS ORDER) - 30 min",
+    "build_label": "BUILD (light) - 1h",
+    "total_label": "2h"
+   },
+   "schedule": [
+    [
+     "10:00-10:15",
+     "Optional: one Exercism exercise with no AI"
+    ],
+    [
+     "10:15-10:45",
+     "LEARN: today's short reading, no rush"
+    ],
+    [
+     "10:45-11:45",
+     "BUILD (light): today's small task, nothing more"
+    ],
+    [
+     "11:45-12:00",
+     "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+    ]
+   ]
+  },
+  {
+   "day": 36,
+   "week": 6,
+   "type": "build",
+   "goal": "MCP server",
+   "topics": [
+    "MCP servers, tools, clients"
+   ],
+   "build": "Use ShipReady from Claude or any MCP client. Done when: mcp_server.py exposes ask and run_eval; Screenshot of an eval run through an MCP client.",
+   "deliverable": "PR merged that closes #23 (F23); CHANGELOG line added; learning-log/day-36.md",
+   "job_hunt": "3 applications + 4 outreach",
+   "ship": {
+    "id": "F23",
+    "title": "MCP server: ask and run_eval tools",
+    "issue": 23,
+    "release": "v1.0.0"
+   },
+   "explain": [
+    "How is an MCP tool different from a REST endpoint?",
+    "What are the security risks of exposing run_eval through MCP?",
+    "Walk through what happens when a client calls run_eval."
+   ],
+   "times": {
+    "learn_minutes": 120,
+    "build_minutes": 240,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h",
+    "build_label": "BUILD - 4h",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-09:30",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "09:30-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
+   ]
+  },
+  {
+   "day": 37,
    "week": 6,
    "type": "build",
    "goal": "Deploy the dashboard; docker compose; CI",
@@ -893,8 +2084,8 @@
     "Compose networking and secrets"
    ],
    "build": "Public dashboard on Streamlit Community Cloud; `docker compose up` runs API + dashboard from a fresh clone. Done when: Public dashboard URL works (Streamlit Community Cloud); `docker compose up` starts API + dashboard from a fresh clone; CI builds the image.",
-   "deliverable": "PR merged that closes #24 (F24); CHANGELOG line added; learning-log/day-34.md",
-   "job_hunt": "3 applications + 4 outreach",
+   "deliverable": "PR merged that closes #24 (F24); CHANGELOG line added; learning-log/day-37.md",
+   "job_hunt": "4 applications + 4 outreach",
    "ship": {
     "id": "F24",
     "title": "Deploy the dashboard + docker compose",
@@ -905,10 +2096,43 @@
     "How does the dashboard container reach the API container in compose?",
     "How do secrets reach containers without being committed?",
     "What does your CI check on every pull request?"
+   ],
+   "times": {
+    "learn_minutes": 150,
+    "build_minutes": 210,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
+    "build_label": "BUILD - 3h 30m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-10:00",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "10:00-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
-   "day": 35,
+   "day": 38,
    "week": 6,
    "type": "build",
    "goal": "System design for AI interviews",
@@ -917,7 +2141,7 @@
     "Lessons from production LLM apps"
    ],
    "build": "Close the top issues opened by people who tried v0.2–v0.4, and write system-design notes on scaling ShipReady. Done when: ≥2 user-feedback issues closed; docs/system-design.md written.",
-   "deliverable": "PR merged that closes #25 (F25); CHANGELOG line added; learning-log/day-35.md",
+   "deliverable": "PR merged that closes #25 (F25); CHANGELOG line added; learning-log/day-38.md",
    "job_hunt": "5 applications + 5 outreach (full push begins)",
    "ship": {
     "id": "F25",
@@ -929,10 +2153,43 @@
     "Whiteboard ShipReady at 100 customers: what breaks first?",
     "Which user-feedback issue did you fix, and how did you decide its priority?",
     "Where would you add caching, and what could go wrong?"
+   ],
+   "times": {
+    "learn_minutes": 135,
+    "build_minutes": 225,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 15m",
+    "build_label": "BUILD - 3h 45m",
+    "total_label": "8h 45m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-09:45",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "09:45-13:30",
+     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "13:30-14:30",
+     "Lunch / walk"
+    ],
+    [
+     "14:30-15:45",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:45-16:45",
+     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+    ]
    ]
   },
   {
-   "day": 36,
+   "day": 39,
    "week": 6,
    "type": "depth",
    "goal": "Depth day: interview deep dive and a mock live-coding round",
@@ -941,20 +2198,53 @@
     "RAG trade-offs: reranking",
     "Git in a team: merge conflicts and code review"
    ],
-   "build": "No new feature today. 1) LEARN (watch Karpathy in chunks). 2) MOCK LIVE-CODING ROUND (no AI, 60 min, talk out loud and record it): build a tiny FastAPI /search endpoint over 10 hard-coded documents with cosine similarity and one test. 3) Create a merge conflict on purpose in a scratch repo and resolve it. 4) Review one of your own old PRs with Google's reviewer guide and write 3 comments. 5) Re-answer every 'Explain it' question from Days 1–35 you marked as shaky.",
-   "deliverable": "learning-log/day-36.md with the recording link; shaky-question list cleared",
+   "build": "No new feature today. 1) LEARN (watch Karpathy in chunks). 2) MOCK LIVE-CODING ROUND (no AI, 60 min, talk out loud and record it): build a tiny FastAPI /search endpoint over 10 hard-coded documents with cosine similarity and one test. 3) Create a merge conflict on purpose in a scratch repo and resolve it. 4) Review one of your own old PRs with Google's reviewer guide and write 3 comments. 5) Re-answer every 'Explain it' question from Days 1–38 you marked as shaky.",
+   "deliverable": "learning-log/day-39.md with the recording link; shaky-question list cleared",
    "job_hunt": "5 applications + 5 outreach",
    "explain": [
     "Explain how an LLM is trained and how it generates text, in 3 minutes.",
     "When is a reranker worth its extra latency?",
     "Walk through resolving a merge conflict."
+   ],
+   "times": {
+    "learn_minutes": 225,
+    "build_minutes": 120,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h 45m",
+    "build_label": "BUILD (live drill, no AI) - 2h",
+    "total_label": "8h 30m"
+   },
+   "schedule": [
+    [
+     "07:00-07:30",
+     "Plan + one 15-minute Exercism exercise with no AI"
+    ],
+    [
+     "07:30-11:15",
+     "LEARN: today's resources, slowly; pause and type out every example"
+    ],
+    [
+     "11:15-13:15",
+     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "13:15-14:15",
+     "Lunch / walk"
+    ],
+    [
+     "14:15-15:30",
+     "JOB HUNT: applications + referral outreach"
+    ],
+    [
+     "15:30-16:30",
+     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+    ]
    ]
   },
   {
-   "day": 37,
+   "day": 40,
    "week": 6,
    "type": "review",
-   "goal": "Release v1.0.0 + MOCK INTERVIEW #3",
+   "goal": "Lighter Sunday: release v1.0.0 + MOCK INTERVIEW #3",
    "topics": [
     "Final verification",
     "Full mock interview"
@@ -968,6 +2258,35 @@
    },
    "explain": [
     "Full mock: 2-minute demo, system design, and 'tell me about a hard bug'."
+   ],
+   "times": {
+    "learn_minutes": 0,
+    "build_minutes": 240,
+    "learn_label": "LEARN - no new lessons today",
+    "build_label": "BUILD - 4h (buffer 2h + release 2h)",
+    "total_label": "6h"
+   },
+   "schedule": [
+    [
+     "09:00-11:00",
+     "BUFFER: finish or carry over any open feature of the week; fix bugs"
+    ],
+    [
+     "11:00-13:00",
+     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+    ],
+    [
+     "13:00-14:00",
+     "Lunch / walk"
+    ],
+    [
+     "14:00-15:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "15:00-16:00",
+     "LinkedIn post: this week's release (demo + link)"
+    ]
    ]
   }
  ]

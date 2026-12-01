@@ -20,7 +20,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from resource_candidates import CANDIDATES  # noqa: E402
+from resource_candidates import CANDIDATES, COURSE_LENGTH, PLANNED_MINUTES  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent / "roadmap-site" / "data" / "resources.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (resource link checker)"}
@@ -35,6 +35,23 @@ def fetch(url, timeout=25):
 def minutes_label(seconds):
     minutes = round(seconds / 60)
     return f"{minutes // 60}h {minutes % 60}m" if minutes >= 60 else f"{minutes} min"
+
+
+def to_minutes(duration):
+    """'1h 8m' -> 68, '45 min' -> 45, '~8 min read' -> 8, 'self-paced course, 1h 40m' -> 100."""
+    hours = re.search(r"(\d+)h", duration)
+    minutes = re.search(r"(\d+) ?m", duration)
+    if not hours and not minutes:
+        return None
+    return (int(hours.group(1)) * 60 if hours else 0) + (int(minutes.group(1)) if minutes else 0)
+
+
+def add_plan(item):
+    """How many minutes to spend on this resource today (the whole thing unless PLANNED_MINUTES says less)."""
+    if item["url"] in PLANNED_MINUTES:
+        item["plan_minutes"], item["plan_note"] = PLANNED_MINUTES[item["url"]]
+    else:
+        item["plan_minutes"] = to_minutes(item["duration"])
 
 
 def check(candidate):
@@ -59,8 +76,10 @@ def check(candidate):
             item.update(type="course" if is_course else "article",
                         title=html.unescape(re.sub(r"\s+", " ", title.group(1)).strip()) if title else url,
                         channel=host,
-                        duration=("self-paced course" if is_course else f"~{max(3, round(words / 200))} min read"),
+                        duration=(f"self-paced course, {COURSE_LENGTH[url]}" if url in COURSE_LENGTH
+                                  else "self-paced course" if is_course else f"~{max(3, round(words / 200))} min read"),
                         http_status=status)
+        add_plan(item)
         item["verified_on"] = date.today().isoformat()
         item["ok"] = True
     except Exception as error:  # noqa: BLE001 — we want to report any failure

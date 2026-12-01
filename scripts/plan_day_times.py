@@ -1,0 +1,135 @@
+"""
+plan_day_times.py — work out how long each day's LEARN and BUILD parts take, and write a timetable for every day.
+
+LEARN time = the planned minutes of that day's resources (resources.json, field plan_minutes), rounded up to 15 min.
+BUILD time depends on the kind of day:
+  build  (feature day): LEARN + BUILD = 6 hours, but BUILD never gets less than 2.5 hours
+  depth  (depth day):   BUILD = a 2-hour live drill with no AI
+  review (Sunday):      no new lessons; BUILD = 2 h buffer + 2 h release
+  light  (holiday):     30+ min reading + 1 h small task; at most 3 hours for the whole day
+
+Writes "times" and "schedule" into roadmap-site/data/curriculum.json.
+Run after verify_resources.py:  python3 scripts/plan_day_times.py
+"""
+import json
+import math
+from pathlib import Path
+
+DATA = Path(__file__).resolve().parent.parent / "roadmap-site" / "data"
+CURRICULUM_FILE = DATA / "curriculum.json"
+RESOURCES_FILE = DATA / "resources.json"
+
+LIGHT_DAY_LIMIT = 180  # minutes: holidays stay at 2-3 hours
+
+
+def round_up_15(minutes):
+    return math.ceil(minutes / 15) * 15
+
+
+def label(minutes):
+    """90 -> '1h 30m', 45 -> '45 min', 120 -> '2h'."""
+    if minutes < 60:
+        return f"{minutes} min"
+    hours, rest = divmod(minutes, 60)
+    return f"{hours}h {rest}m" if rest else f"{hours}h"
+
+
+def clock(minutes_after_midnight):
+    hours, minutes = divmod(minutes_after_midnight, 60)
+    return f"{hours:02d}:{minutes:02d}"
+
+
+def build_timetable(start, blocks):
+    """blocks = [(minutes, text), ...] -> [["07:00-07:30", text], ...]"""
+    rows, now = [], start
+    for minutes, text in blocks:
+        rows.append([f"{clock(now)}-{clock(now + minutes)}", text])
+        now += minutes
+    return rows
+
+
+def plan_day(day, learn):
+    kind = day["type"]
+    if kind == "build":
+        build = max(150, 360 - learn)
+        blocks = [
+            (30, "Plan: open today's issue, re-read yesterday's learning log, one 15-minute Exercism exercise with no AI"),
+            (learn, "LEARN: today's resources, in order; notes in your own words"),
+            (build, "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"),
+            (60, "Lunch / walk"),
+            (75, "JOB HUNT: applications + referral outreach"),
+            (60, "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"),
+        ]
+        build_label = f"BUILD - {label(build)}"
+        start = 7 * 60
+    elif kind == "depth":
+        build = 120
+        blocks = [
+            (30, "Plan + one 15-minute Exercism exercise with no AI"),
+            (learn, "LEARN: today's resources, slowly; pause and type out every example"),
+            (build, "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"),
+            (60, "Lunch / walk"),
+            (75, "JOB HUNT: applications + referral outreach"),
+            (60, "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"),
+        ]
+        build_label = f"BUILD (live drill, no AI) - {label(build)}"
+        start = 7 * 60
+    elif kind == "review":
+        build = 240
+        blocks = [
+            (120, "BUFFER: finish or carry over any open feature of the week; fix bugs"),
+            (120, "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"),
+            (60, "Lunch / walk"),
+            (60, "JOB HUNT: weekly pipeline review + follow-ups"),
+            (60, "LinkedIn post: this week's release (demo + link)"),
+        ]
+        build_label = f"BUILD - {label(build)} (buffer 2h + release 2h)"
+        start = 9 * 60
+    elif kind == "light":
+        learn = max(learn, 30)  # read slowly; holidays still get a real (small) lesson
+        build = 60
+        blocks = [
+            (15, "Optional: one Exercism exercise with no AI"),
+            (learn, "LEARN: today's short reading, no rush"),
+            (build, "BUILD (light): today's small task, nothing more"),
+            (15, "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."),
+        ]
+        build_label = f"BUILD (light) - {label(build)}"
+        start = 10 * 60
+        total = sum(minutes for minutes, _ in blocks)
+        assert total <= LIGHT_DAY_LIMIT, f"Day {day['day']} is a light day but needs {total} min"
+    else:
+        raise ValueError(f"unknown day type {kind}")
+
+    blocks = [(minutes, text) for minutes, text in blocks if minutes > 0]
+    learn_label = f"LEARN (IN THIS ORDER) - {label(learn)}" if learn else "LEARN - no new lessons today"
+    day["times"] = {
+        "learn_minutes": learn,
+        "build_minutes": build,
+        "learn_label": learn_label,
+        "build_label": build_label,
+        # working time for the whole day, not counting lunch
+        "total_label": label(sum(minutes for minutes, text in blocks if not text.startswith("Lunch"))),
+    }
+    day["schedule"] = build_timetable(start, blocks)
+
+
+def main():
+    curriculum = json.loads(CURRICULUM_FILE.read_text())
+    resources = json.loads(RESOURCES_FILE.read_text())
+    learn_by_day = {}
+    for resource in resources:
+        learn_by_day[resource["day"]] = learn_by_day.get(resource["day"], 0) + resource["plan_minutes"]
+
+    for day in curriculum["days"]:
+        learn = round_up_15(learn_by_day.get(day["day"], 0))
+        plan_day(day, learn)
+        times = day["times"]
+        print(f"Day {day['day']:2d} {day['type']:6s} {times['learn_label']:34s} | "
+              f"{times['build_label']:42s} | whole day {times['total_label']}")
+
+    CURRICULUM_FILE.write_text(json.dumps(curriculum, indent=1, ensure_ascii=False) + "\n")
+
+
+if __name__ == "__main__":
+    main()

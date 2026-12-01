@@ -30,13 +30,13 @@
       "version": "v0.5.0",
       "title": "Production operations",
       "due": "2027-01-03",
-      "summary": "Every request traced, Postgres + pgvector on Neon, a live ops dashboard, a triage agent and an MCP server."
+      "summary": "Every request traced, Postgres + pgvector on Neon, and an ops dashboard for requests, latency, cost, errors and eval scores."
     },
     {
       "version": "v1.0.0",
       "title": "Launch",
-      "due": "2027-01-07",
-      "summary": "Public dashboard and one-command docker compose, first fixes requested by real users, system-design notes."
+      "due": "2027-01-10",
+      "summary": "A triage agent and an MCP server, a public dashboard and one-command docker compose, first fixes requested by real users, system-design notes."
     }
   ],
   "features": [
@@ -224,7 +224,7 @@
       "day": 21,
       "release": "v0.4.0",
       "title": "SHIP / FIX-FIRST report + one-page go-live brief",
-      "what": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 30.",
+      "what": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 32.",
       "done_when": [
         "generate_questions(docs, n) works",
         "One command writes report.md and go-live-brief.md",
@@ -295,7 +295,7 @@
     },
     {
       "id": "F21",
-      "day": 30,
+      "day": 32,
       "release": "v0.5.0",
       "title": "Ops dashboard (Streamlit)",
       "what": "Requests, latency, token cost, errors and eval scores over time, read from the traces table.",
@@ -308,8 +308,8 @@
     },
     {
       "id": "F22",
-      "day": 31,
-      "release": "v0.5.0",
+      "day": 34,
+      "release": "v1.0.0",
       "title": "Triage agent for failed eval cases",
       "what": "An agent with tools (search docs, inspect chunk) proposes a fix for each failed eval case.",
       "done_when": [
@@ -320,8 +320,8 @@
     },
     {
       "id": "F23",
-      "day": 32,
-      "release": "v0.5.0",
+      "day": 36,
+      "release": "v1.0.0",
       "title": "MCP server: ask and run_eval tools",
       "what": "Use ShipReady from Claude or any MCP client.",
       "done_when": [
@@ -332,7 +332,7 @@
     },
     {
       "id": "F24",
-      "day": 34,
+      "day": 37,
       "release": "v1.0.0",
       "title": "Deploy the dashboard + docker compose",
       "what": "Public dashboard on Streamlit Community Cloud; `docker compose up` runs API + dashboard from a fresh clone.",
@@ -345,7 +345,7 @@
     },
     {
       "id": "F25",
-      "day": 35,
+      "day": 38,
       "release": "v1.0.0",
       "title": "First fixes requested by real users",
       "what": "Close the top issues opened by people who tried v0.2–v0.4, and write system-design notes on scaling ShipReady.",

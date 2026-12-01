@@ -143,7 +143,9 @@ function renderCurriculum(curriculum, resources) {
       return `<details class="day" id="day-${d.day}">
         <summary><span class="dnum">Day ${d.day}</span><span class="dgoal">${escapeHtml(d.goal)}</span><span class="dtype">${dateForDay(curriculum.start_date, d.day)}${DAY_TAGS[d.type] || ""}${d.times ? ` · ${d.times.total_label}` : ""}</span></summary>
         <div class="day-body">
-          <div><h4>${d.times ? timedHeading(d.times.learn_label) : "Learn (in this order)"}</h4>${learn}</div>
+          <div><h4>${d.times ? timedHeading(d.times.learn_label) : "Learn (in this order)"}</h4>
+            ${d.times && d.times.learn_exact_label ? `<p class="muted learn-sum">The resources below add up to ${escapeHtml(d.times.learn_exact_label)}${d.times.learn_exact_label !== d.times.learn_label.split(" - ")[1] ? `, rounded up to ${escapeHtml(d.times.learn_label.split(" - ")[1])} for the timetable` : ""}.</p>` : ""}
+            ${learn}</div>
           <div><h4>${d.times ? timedHeading(d.times.build_label) : "Build"}</h4>
             ${d.ship ? `<div class="ship"><span class="ship-k">Ship today</span><a href="${ISSUE_URL(d.ship.issue)}" target="_blank" rel="noopener">${d.ship.id} ${escapeHtml(d.ship.title)} (#${d.ship.issue})</a><span class="ship-r">→ ${d.ship.release}</span></div>` : ""}
             ${d.release ? `<div class="ship release"><span class="ship-k">Release day</span><a href="https://github.com/${REPO}/releases" target="_blank" rel="noopener">${d.release.version}: ${escapeHtml(d.release.title)}</a></div>` : ""}

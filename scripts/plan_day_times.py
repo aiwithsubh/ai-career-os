@@ -1,12 +1,13 @@
 """
 plan_day_times.py — work out how long each day's LEARN and BUILD parts take, and write a timetable for every day.
 
-LEARN time = the planned minutes of that day's resources (resources.json, field plan_minutes), rounded up to 15 min.
+LEARN time = the full length of every resource that day (resources.json, field plan_minutes, which always
+matches the length shown next to the resource), rounded up to 15 min.
 BUILD time depends on the kind of day:
   build  (feature day): LEARN + BUILD = 6 hours, but BUILD never gets less than 2.5 hours
-  depth  (depth day):   BUILD = a 2-hour live drill with no AI
+  depth  (depth day):   BUILD = a live drill with no AI: 2 hours, or 1 hour when the lessons run past 4.5 hours
   review (Sunday):      no new lessons; BUILD = 2 h buffer + 2 h release
-  light  (holiday):     30+ min reading + 1 h small task; at most 3 hours for the whole day
+  light  (holiday):     a short reading + a 1h 15m small task; at most 3 hours for the whole day
 
 Writes "times" and "schedule" into roadmap-site/data/curriculum.json.
 Run after verify_resources.py:  python3 scripts/plan_day_times.py
@@ -63,7 +64,7 @@ def plan_day(day, learn):
         build_label = f"BUILD - {label(build)}"
         start = 7 * 60
     elif kind == "depth":
-        build = 120
+        build = min(120, max(60, 390 - learn))  # long-lesson depth days get a shorter (1 h) drill
         blocks = [
             (30, "Plan + one 15-minute Exercism exercise with no AI"),
             (learn, "LEARN: today's resources, slowly; pause and type out every example"),
@@ -86,8 +87,7 @@ def plan_day(day, learn):
         build_label = f"BUILD - {label(build)} (buffer 2h + release 2h)"
         start = 9 * 60
     elif kind == "light":
-        learn = max(learn, 30)  # read slowly; holidays still get a real (small) lesson
-        build = 60
+        build = 75
         blocks = [
             (15, "Optional: one Exercism exercise with no AI"),
             (learn, "LEARN: today's short reading, no rush"),
@@ -122,8 +122,10 @@ def main():
         learn_by_day[resource["day"]] = learn_by_day.get(resource["day"], 0) + resource["plan_minutes"]
 
     for day in curriculum["days"]:
-        learn = round_up_15(learn_by_day.get(day["day"], 0))
+        exact = learn_by_day.get(day["day"], 0)
+        learn = round_up_15(exact)
         plan_day(day, learn)
+        day["times"]["learn_exact_label"] = label(exact) if exact else ""
         times = day["times"]
         print(f"Day {day['day']:2d} {day['type']:6s} {times['learn_label']:34s} | "
               f"{times['build_label']:42s} | whole day {times['total_label']}")

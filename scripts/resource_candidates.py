@@ -64,13 +64,13 @@ CANDIDATES = [
      "IBM Technology's 7-minute explainer of RAG: the clearest short definition.",
      "Explain RAG, and why it reduces hallucination, to a non-technical buyer."),
     (10, "https://www.youtube.com/watch?v=sVcwVQRHIc8",
-     "LangChain engineer's 'RAG from scratch' course: indexing, retrieval, generation, query translation. Watch the first ~45 min now; the rest is reference.",
+     "LangChain engineer's 'RAG from scratch' course: indexing, retrieval, generation, query translation. Watch all of it.",
      "Implement chunk → embed → retrieve → generate yourself, without a framework."),
     (13, "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
      "Anthropic's official guide to reducing hallucinations (quote-first, cite sources, allow 'I don't know').",
      "Write a grounded answer prompt that cites sources and refuses when context is missing."),
     (11, "https://www.youtube.com/watch?v=GZvSYJDk-us",
-     "freeCodeCamp 'APIs for beginners': what HTTP methods, status codes and REST really mean. Watch the first ~70 minutes today (the rest is reference).",
+     "freeCodeCamp 'APIs for beginners': what HTTP methods, status codes and REST really mean. Watch all of it.",
      "Read API docs and explain GET/POST, status codes and auth headers."),
     (13, "https://www.youtube.com/watch?v=tLKKmouUams",
      "freeCodeCamp FastAPI crash course (~1 hour): routes, path/query params, request bodies, the exact pieces of ShipReady's API.",
@@ -82,7 +82,7 @@ CANDIDATES = [
      "Official FastAPI error-handling page: production error responses.",
      "Return proper HTTP errors (400/429/500) with helpful messages."),
     (27, "https://www.youtube.com/watch?v=HXV3zeQKqGY",
-     "freeCodeCamp SQL course. Watch the first ~1.5 hours (SELECT, INSERT, WHERE, GROUP BY).",
+     "freeCodeCamp SQL course, split over two days at a chapter break: part 1 covers tables, keys, inserting, updating and basic queries; part 2 covers functions, joins, nested queries and ER diagrams. You can skip the MySQL Windows installation chapter if you're on a Mac.",
      "Write SQL to store and query request logs (count, average latency, cost per day)."),
     (27, "https://www.youtube.com/watch?v=pd-0G0MigUA",
      "Corey Schafer on SQLite in Python: the exact pattern for ShipReady's trace table.",
@@ -132,7 +132,7 @@ CANDIDATES = [
      "Fireship 'Docker in 100 seconds': the concept fast.",
      "Explain images vs containers."),
     (37, "https://www.youtube.com/watch?v=3c-iBn73dDE",
-     "TechWorld with Nana's Docker tutorial. You already wrote a Dockerfile on Day 16, so focus on the Docker Compose chapters (running several containers together).",
+     "TechWorld with Nana's Docker tutorial. Split over two days at a chapter break: part 1 covers containers and the main commands; part 2 covers developing with containers, Docker Compose, Dockerfiles and volumes.",
      "Write a docker-compose.yml that starts the API and the dashboard with one command."),
     (37, "https://www.youtube.com/watch?v=R8_veQiYBjI",
      "TechWorld with Nana's GitHub Actions tutorial: CI/CD from zero.",
@@ -163,7 +163,7 @@ CANDIDATES = [
      "CS50P Lecture 3 (Exceptions): try/except and raise, which you need for clear errors today and for retries on Day 7.",
      "Catch an error, raise your own with a helpful message, and keep a program from crashing."),
     (3, "https://www.youtube.com/watch?v=KD-Yoel6EVQ",
-     "CS50P Lecture 6 (File I/O): opening and reading files, the core of load_documents(). The CSV and images parts are optional.",
+     "CS50P Lecture 6 (File I/O): opening and reading files, the core of load_documents().",
      "Read every text file in a folder and write results to a new file."),
     (3, "https://github.com/theskumar/python-dotenv",
      "python-dotenv (official repo README): how ShipReady loads API keys from a .env file without ever committing them.",
@@ -207,7 +207,7 @@ CANDIDATES = [
      "Exercism's free Python track: small exercises with tests and mentor feedback. Do one every morning, with no AI, so you can code live in interviews.",
      "Solve a small problem from a blank file under time pressure."),
     (3, "https://docs.python.org/3/library/pathlib.html",
-     "pathlib's official docs: read the 'Basic use' section and Path.glob(), the way load_documents() lists every .md and .txt file in a folder.",
+     "pathlib's official docs, especially 'Basic use' and Path.glob(), the way load_documents() lists every .md and .txt file in a folder.",
      "List and filter files in a folder with Path.glob() and read them with Path.read_text()."),
     (8, "https://www.youtube.com/watch?v=tIrcxwLqzjQ",
      "CS50P Lecture 5 (Unit Tests): why and what to test, with pytest, on the day you reach 6+ tests. Interviewers ask how you tested your code.",
@@ -216,7 +216,7 @@ CANDIDATES = [
      "CS50P Lecture 8 (Object-Oriented Programming): classes and objects. Pydantic models (Day 7) and FastAPI request bodies are classes.",
      "Write a class with attributes and methods, and explain class vs object."),
     (6, "https://www.youtube.com/watch?v=6pgodt1mezg",
-     "CS50P Lecture 9 (Et Cetera): type hints, docstrings, list comprehensions and unpacking, which FastAPI, Pydantic and real codebases use everywhere. Skip the argparse part if short on time.",
+     "CS50P Lecture 9 (Et Cetera): type hints, docstrings, list comprehensions and unpacking, which FastAPI, Pydantic and real codebases use everywhere.",
      "Add type hints and docstrings, and write list and dict comprehensions."),
     (6, "https://docs.python.org/3/tutorial/modules.html",
      "The official tutorial on modules and packages: how Python finds the code you import, the root cause of most beginner import errors.",
@@ -270,7 +270,7 @@ CANDIDATES = [
      "Render's web-services page: read 'Port binding'. Your app must listen on the PORT Render gives it, a common first-deploy failure.",
      "Make uvicorn listen on $PORT so the deploy doesn't time out."),
     (17, "https://www.youtube.com/watch?v=IJDJ0kBx2LM",
-     "freeCodeCamp's recursion course. Watch the first hour: base case, call stack, and tree walking, which live-coding rounds love.",
+     "freeCodeCamp's recursion course. Base case, call stack, and tree walking, which live-coding rounds love.",
      "Write a recursive function with a clear base case and trace it by hand."),
     (17, "https://en.wikipedia.org/wiki/Cohen%27s_kappa",
      "Cohen's kappa, with a worked example: agreement that corrects for lucky guesses, for checking your LLM judge on Day 20.",
@@ -323,24 +323,20 @@ CANDIDATES = [
 
 ]
 
-# ---- Added 2026-12-01: how long to spend on each resource TODAY ----
-# By default a resource's planned time is its full length (video length or reading time).
-# These override it when you only need part of it, or when the page's word count makes the
-# reading time look far longer than the part you need. (minutes, what to cover)
-PLANNED_MINUTES = {
-    "https://www.youtube.com/watch?v=sVcwVQRHIc8": (45, "the first ~45 minutes"),
-    "https://www.youtube.com/watch?v=GZvSYJDk-us": (70, "the first ~70 minutes"),
-    "https://www.youtube.com/watch?v=HXV3zeQKqGY": (90, "the first ~1.5 hours"),
-    "https://www.youtube.com/watch?v=IJDJ0kBx2LM": (60, "the first hour"),
-    "https://www.youtube.com/watch?v=6pgodt1mezg": (90, "type hints, docstrings, comprehensions, unpacking; skip argparse"),
-    "https://www.youtube.com/watch?v=3c-iBn73dDE": (75, "the Docker Compose chapters"),
-    "https://ai.google.dev/gemini-api/docs/pricing": (15, "the free tier and the Flash model rows"),
-    "https://docs.python.org/3/library/pathlib.html": (20, "'Basic use' and Path.glob()"),
-    "https://docs.python.org/3/library/time.html": (10, "time.perf_counter() and time.sleep()"),
-    "https://docs.python.org/3/library/statistics.html": (10, "mean, median and quantiles"),
-    "https://simonwillison.net/series/prompt-injection/": (30, "the first 3–4 posts"),
-    # Anthropic's tutorial states no total time (9 chapters + exercises). UNVERIFIED estimate for chapters 1–4.
-    "https://github.com/anthropics/prompt-eng-interactive-tutorial": (90, "chapters 1–4 (UNVERIFIED estimate: the course states no time)"),
+# ---- Added 2026-12-01: lengths for resources whose page states none (shown and counted as given) ----
+# (minutes, label shown on the site). Everything else counts at its full video length or reading time.
+ESTIMATED_LENGTH = {
+    "https://github.com/anthropics/prompt-eng-interactive-tutorial":
+        (90, "chapters 1–4: ~1h 30m (UNVERIFIED estimate; the course states no length)"),
+    "https://simonwillison.net/series/prompt-injection/":
+        (30, "first 3–4 posts: ~30 min (UNVERIFIED estimate)"),
+}
+
+# Videos too long for one day, split at a chapter break. url -> [(day, start, end), ...]
+# Times are "h:mm:ss" from the video's own chapter list; "end" means the end of the video.
+VIDEO_PARTS = {
+    "https://www.youtube.com/watch?v=HXV3zeQKqGY": [(20, "0:00:00", "2:08:37"), (23, "2:08:37", "end")],
+    "https://www.youtube.com/watch?v=3c-iBn73dDE": [(34, "0:00:00", "1:06:39"), (37, "1:06:39", "end")],
 }
 
 # Total length stated on each course's own page (checked 2026-12-01).

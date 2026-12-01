@@ -20,7 +20,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from resource_candidates import CANDIDATES, COURSE_LENGTH, PLANNED_MINUTES  # noqa: E402
+from resource_candidates import CANDIDATES, COURSE_LENGTH, ESTIMATED_LENGTH, VIDEO_PARTS  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent / "roadmap-site" / "data" / "resources.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (resource link checker)"}
@@ -47,11 +47,31 @@ def to_minutes(duration):
 
 
 def add_plan(item):
-    """How many minutes to spend on this resource today (the whole thing unless PLANNED_MINUTES says less)."""
-    if item["url"] in PLANNED_MINUTES:
-        item["plan_minutes"], item["plan_note"] = PLANNED_MINUTES[item["url"]]
+    """Minutes this resource takes. It is always the length shown on the site, so a day's LEARN total adds up."""
+    if item["url"] in ESTIMATED_LENGTH:
+        item["plan_minutes"], item["duration"] = ESTIMATED_LENGTH[item["url"]]
     else:
         item["plan_minutes"] = to_minutes(item["duration"])
+
+
+def seconds(stamp):
+    hours, minutes, secs = (int(part) for part in stamp.split(":"))
+    return hours * 3600 + minutes * 60 + secs
+
+
+def split_into_parts(item, total_seconds):
+    """One long video -> one entry per day, each with its own part of the video and its length."""
+    parts = VIDEO_PARTS[item["url"]]
+    entries = []
+    for number, (day, start, end) in enumerate(parts, 1):
+        end_seconds = total_seconds if end == "end" else seconds(end)
+        length = end_seconds - seconds(start)
+        shown_end = "end" if end == "end" else end
+        entries.append(dict(item, day=day, title=f"{item['title']} (part {number} of {len(parts)})",
+                            duration=f"part {number} of {len(parts)}: {start} to {shown_end} = {minutes_label(length)}",
+                            plan_minutes=round(length / 60),
+                            ahead=day != item["day"]))  # watched before the day the build needs it
+    return entries
 
 
 def check(candidate):
@@ -66,6 +86,7 @@ def check(candidate):
             _, page = fetch(url)
             match = re.search(r'"lengthSeconds":"(\d+)"', page)
             item["duration"] = minutes_label(int(match.group(1))) if match else "UNVERIFIED"
+            item["length_seconds"] = int(match.group(1)) if match else None
         else:
             status, page = fetch(url)
             title = re.search(r"<title[^>]*>(.*?)</title>", page, re.S | re.I)
@@ -91,18 +112,28 @@ def check(candidate):
 def main():
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(check, CANDIDATES))
-    good = [r for r in results if r["ok"]]
+    good = []
+    for r in results:
+        if r["ok"] and r["url"] in VIDEO_PARTS:
+            good.extend(split_into_parts(r, r["length_seconds"]))
+        elif r["ok"]:
+            good.append(r)
+    for r in good:
+        r.pop("length_seconds", None)
     bad = [r for r in results if not r["ok"]]
-    good.sort(key=lambda item: item["day"])  # strict order by day; stable, so order within a day is kept
+    # strict order by day; within a day, today's own lessons first and parts watched ahead of time last
+    good.sort(key=lambda item: (item["day"], item.get("ahead", False)))
     for order, item in enumerate(good, 1):
         item["id"] = f"R{order:03d}"
         item["order"] = order
-        item.pop("ok")
+        item.pop("ok", None)
+        item.pop("ahead", None)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(good, indent=1, ensure_ascii=False))
     for item in good:
         print(f"{item['id']} D{item['day']:02d} {item['duration']:>18s} | {item['channel'][:22]:22s} | {item['title'][:70]}")
-    print(f"\nVerified {len(good)} / {len(results)}. Dropped {len(bad)}:")
+    print(f"\nVerified {len(results) - len(bad)} / {len(results)} links ({len(good)} entries: long videos are split into parts). "
+          f"Dropped {len(bad)}:")
     for item in bad:
         print("  DROPPED", item["day"], item["url"], item["error"])
 

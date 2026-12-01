@@ -161,7 +161,7 @@
  {
   "day": 3,
   "url": "https://www.youtube.com/watch?v=KD-Yoel6EVQ",
-  "why": "CS50P Lecture 6 (File I/O): opening and reading files, the core of load_documents(). The CSV and images parts are optional.",
+  "why": "CS50P Lecture 6 (File I/O): opening and reading files, the core of load_documents().",
   "after_this_you_can": "Read every text file in a folder and write results to a new file.",
   "type": "video",
   "title": "CS50P - Lecture 6 - File I/O",
@@ -205,15 +205,14 @@
  {
   "day": 3,
   "url": "https://docs.python.org/3/library/pathlib.html",
-  "why": "pathlib's official docs: read the 'Basic use' section and Path.glob(), the way load_documents() lists every .md and .txt file in a folder.",
+  "why": "pathlib's official docs, especially 'Basic use' and Path.glob(), the way load_documents() lists every .md and .txt file in a folder.",
   "after_this_you_can": "List and filter files in a folder with Path.glob() and read them with Path.read_text().",
   "type": "article",
   "title": "pathlib — Object-oriented filesystem paths — Python 3.15.2 documentation",
   "channel": "docs.python.org",
   "duration": "~50 min read",
   "http_status": 200,
-  "plan_minutes": 20,
-  "plan_note": "'Basic use' and Path.glob()",
+  "plan_minutes": 50,
   "verified_on": "2026-12-01",
   "id": "R015",
   "order": 15
@@ -293,14 +292,13 @@
  {
   "day": 6,
   "url": "https://www.youtube.com/watch?v=6pgodt1mezg",
-  "why": "CS50P Lecture 9 (Et Cetera): type hints, docstrings, list comprehensions and unpacking, which FastAPI, Pydantic and real codebases use everywhere. Skip the argparse part if short on time.",
+  "why": "CS50P Lecture 9 (Et Cetera): type hints, docstrings, list comprehensions and unpacking, which FastAPI, Pydantic and real codebases use everywhere.",
   "after_this_you_can": "Add type hints and docstrings, and write list and dict comprehensions.",
   "type": "video",
   "title": "CS50P - Lecture 9 - Et Cetera",
   "channel": "CS50",
   "duration": "2h 29m",
-  "plan_minutes": 90,
-  "plan_note": "type hints, docstrings, comprehensions, unpacking; skip argparse",
+  "plan_minutes": 149,
   "verified_on": "2026-12-01",
   "id": "R021",
   "order": 21
@@ -342,10 +340,9 @@
   "type": "course",
   "title": "GitHub - anthropics/prompt-eng-interactive-tutorial: Anthropic's Interactive Prompt Engineering Tutorial · GitHub",
   "channel": "github.com",
-  "duration": "self-paced course",
+  "duration": "chapters 1–4: ~1h 30m (UNVERIFIED estimate; the course states no length)",
   "http_status": 200,
   "plan_minutes": 90,
-  "plan_note": "chapters 1–4 (UNVERIFIED estimate: the course states no time)",
   "verified_on": "2026-12-01",
   "id": "R024",
   "order": 24
@@ -446,10 +443,9 @@
   "type": "article",
   "title": "Gemini Developer API pricing - Gemini API | Google AI Studio",
   "channel": "ai.google.dev",
-  "duration": "~88 min read",
+  "duration": "~87 min read",
   "http_status": 200,
-  "plan_minutes": 15,
-  "plan_note": "the free tier and the Flash model rows",
+  "plan_minutes": 87,
   "verified_on": "2026-12-01",
   "id": "R031",
   "order": 31
@@ -478,8 +474,7 @@
   "channel": "docs.python.org",
   "duration": "~26 min read",
   "http_status": 200,
-  "plan_minutes": 10,
-  "plan_note": "time.perf_counter() and time.sleep()",
+  "plan_minutes": 26,
   "verified_on": "2026-12-01",
   "id": "R033",
   "order": 33
@@ -545,14 +540,13 @@
  {
   "day": 10,
   "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
-  "why": "LangChain engineer's 'RAG from scratch' course: indexing, retrieval, generation, query translation. Watch the first ~45 min now; the rest is reference.",
+  "why": "LangChain engineer's 'RAG from scratch' course: indexing, retrieval, generation, query translation. Watch all of it.",
   "after_this_you_can": "Implement chunk → embed → retrieve → generate yourself, without a framework.",
   "type": "video",
   "title": "Learn RAG From Scratch – Python AI Tutorial from a LangChain Engineer",
   "channel": "freeCodeCamp.org",
   "duration": "2h 33m",
-  "plan_minutes": 45,
-  "plan_note": "the first ~45 minutes",
+  "plan_minutes": 153,
   "verified_on": "2026-12-01",
   "id": "R038",
   "order": 38
@@ -588,14 +582,13 @@
  {
   "day": 11,
   "url": "https://www.youtube.com/watch?v=GZvSYJDk-us",
-  "why": "freeCodeCamp 'APIs for beginners': what HTTP methods, status codes and REST really mean. Watch the first ~70 minutes today (the rest is reference).",
+  "why": "freeCodeCamp 'APIs for beginners': what HTTP methods, status codes and REST really mean. Watch all of it.",
   "after_this_you_can": "Read API docs and explain GET/POST, status codes and auth headers.",
   "type": "video",
   "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
   "channel": "freeCodeCamp.org",
   "duration": "2h 20m",
-  "plan_minutes": 70,
-  "plan_note": "the first ~70 minutes",
+  "plan_minutes": 140,
   "verified_on": "2026-12-01",
   "id": "R041",
   "order": 41
@@ -900,14 +893,13 @@
  {
   "day": 17,
   "url": "https://www.youtube.com/watch?v=IJDJ0kBx2LM",
-  "why": "freeCodeCamp's recursion course. Watch the first hour: base case, call stack, and tree walking, which live-coding rounds love.",
+  "why": "freeCodeCamp's recursion course. Base case, call stack, and tree walking, which live-coding rounds love.",
   "after_this_you_can": "Write a recursive function with a clear base case and trace it by hand.",
   "type": "video",
   "title": "Recursion in Programming - Full Course",
   "channel": "freeCodeCamp.org",
   "duration": "1h 52m",
-  "plan_minutes": 60,
-  "plan_note": "the first hour",
+  "plan_minutes": 112,
   "verified_on": "2026-12-01",
   "id": "R062",
   "order": 62
@@ -973,6 +965,20 @@
   "order": 66
  },
  {
+  "day": 20,
+  "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+  "why": "freeCodeCamp SQL course, split over two days at a chapter break: part 1 covers tables, keys, inserting, updating and basic queries; part 2 covers functions, joins, nested queries and ER diagrams. You can skip the MySQL Windows installation chapter if you're on a Mac.",
+  "after_this_you_can": "Write SQL to store and query request logs (count, average latency, cost per day).",
+  "type": "video",
+  "title": "SQL Tutorial - Full Database Course for Beginners (part 1 of 2)",
+  "channel": "freeCodeCamp.org",
+  "duration": "part 1 of 2: 0:00:00 to 2:08:37 = 2h 9m",
+  "plan_minutes": 129,
+  "verified_on": "2026-12-01",
+  "id": "R067",
+  "order": 67
+ },
+ {
   "day": 21,
   "url": "https://eugeneyan.com/writing/llm-patterns/",
   "why": "Eugene Yan's 'Patterns for building LLM-based systems': evals, RAG, guardrails, caching in one map.",
@@ -984,8 +990,8 @@
   "http_status": 200,
   "plan_minutes": 67,
   "verified_on": "2026-12-01",
-  "id": "R067",
-  "order": 67
+  "id": "R068",
+  "order": 68
  },
  {
   "day": 21,
@@ -999,8 +1005,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-01",
-  "id": "R068",
-  "order": 68
+  "id": "R069",
+  "order": 69
  },
  {
   "day": 23,
@@ -1014,8 +1020,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-01",
-  "id": "R069",
-  "order": 69
+  "id": "R070",
+  "order": 70
  },
  {
   "day": 23,
@@ -1028,8 +1034,8 @@
   "duration": "9 min",
   "plan_minutes": 9,
   "verified_on": "2026-12-01",
-  "id": "R070",
-  "order": 70
+  "id": "R071",
+  "order": 71
  },
  {
   "day": 23,
@@ -1043,8 +1049,8 @@
   "http_status": 200,
   "plan_minutes": 9,
   "verified_on": "2026-12-01",
-  "id": "R071",
-  "order": 71
+  "id": "R072",
+  "order": 72
  },
  {
   "day": 23,
@@ -1058,8 +1064,22 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-01",
-  "id": "R072",
-  "order": 72
+  "id": "R073",
+  "order": 73
+ },
+ {
+  "day": 23,
+  "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+  "why": "freeCodeCamp SQL course, split over two days at a chapter break: part 1 covers tables, keys, inserting, updating and basic queries; part 2 covers functions, joins, nested queries and ER diagrams. You can skip the MySQL Windows installation chapter if you're on a Mac.",
+  "after_this_you_can": "Write SQL to store and query request logs (count, average latency, cost per day).",
+  "type": "video",
+  "title": "SQL Tutorial - Full Database Course for Beginners (part 2 of 2)",
+  "channel": "freeCodeCamp.org",
+  "duration": "part 2 of 2: 2:08:37 to end = 2h 12m",
+  "plan_minutes": 132,
+  "verified_on": "2026-12-01",
+  "id": "R074",
+  "order": 74
  },
  {
   "day": 24,
@@ -1069,13 +1089,12 @@
   "type": "article",
   "title": "Simon Willison: Prompt injection",
   "channel": "simonwillison.net",
-  "duration": "~9 min read",
+  "duration": "first 3–4 posts: ~30 min (UNVERIFIED estimate)",
   "http_status": 200,
   "plan_minutes": 30,
-  "plan_note": "the first 3–4 posts",
   "verified_on": "2026-12-01",
-  "id": "R073",
-  "order": 73
+  "id": "R075",
+  "order": 75
  },
  {
   "day": 25,
@@ -1089,8 +1108,8 @@
   "http_status": 200,
   "plan_minutes": 4,
   "verified_on": "2026-12-01",
-  "id": "R074",
-  "order": 74
+  "id": "R076",
+  "order": 76
  },
  {
   "day": 25,
@@ -1103,23 +1122,8 @@
   "duration": "2h 5m",
   "plan_minutes": 125,
   "verified_on": "2026-12-01",
-  "id": "R075",
-  "order": 75
- },
- {
-  "day": 27,
-  "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
-  "why": "freeCodeCamp SQL course. Watch the first ~1.5 hours (SELECT, INSERT, WHERE, GROUP BY).",
-  "after_this_you_can": "Write SQL to store and query request logs (count, average latency, cost per day).",
-  "type": "video",
-  "title": "SQL Tutorial - Full Database Course for Beginners",
-  "channel": "freeCodeCamp.org",
-  "duration": "4h 21m",
-  "plan_minutes": 90,
-  "plan_note": "the first ~1.5 hours",
-  "verified_on": "2026-12-01",
-  "id": "R076",
-  "order": 76
+  "id": "R077",
+  "order": 77
  },
  {
   "day": 27,
@@ -1132,8 +1136,8 @@
   "duration": "30 min",
   "plan_minutes": 30,
   "verified_on": "2026-12-01",
-  "id": "R077",
-  "order": 77
+  "id": "R078",
+  "order": 78
  },
  {
   "day": 28,
@@ -1147,8 +1151,8 @@
   "http_status": 200,
   "plan_minutes": 21,
   "verified_on": "2026-12-01",
-  "id": "R078",
-  "order": 78
+  "id": "R079",
+  "order": 79
  },
  {
   "day": 28,
@@ -1160,11 +1164,10 @@
   "channel": "docs.python.org",
   "duration": "~35 min read",
   "http_status": 200,
-  "plan_minutes": 10,
-  "plan_note": "mean, median and quantiles",
+  "plan_minutes": 35,
   "verified_on": "2026-12-01",
-  "id": "R079",
-  "order": 79
+  "id": "R080",
+  "order": 80
  },
  {
   "day": 28,
@@ -1178,8 +1181,8 @@
   "http_status": 200,
   "plan_minutes": 28,
   "verified_on": "2026-12-01",
-  "id": "R080",
-  "order": 80
+  "id": "R081",
+  "order": 81
  },
  {
   "day": 28,
@@ -1193,8 +1196,8 @@
   "http_status": 200,
   "plan_minutes": 16,
   "verified_on": "2026-12-01",
-  "id": "R081",
-  "order": 81
+  "id": "R082",
+  "order": 82
  },
  {
   "day": 28,
@@ -1208,8 +1211,8 @@
   "http_status": 200,
   "plan_minutes": 9,
   "verified_on": "2026-12-01",
-  "id": "R082",
-  "order": 82
+  "id": "R083",
+  "order": 83
  },
  {
   "day": 28,
@@ -1222,8 +1225,8 @@
   "duration": "23 min",
   "plan_minutes": 23,
   "verified_on": "2026-12-01",
-  "id": "R083",
-  "order": 83
+  "id": "R084",
+  "order": 84
  },
  {
   "day": 28,
@@ -1237,8 +1240,8 @@
   "http_status": 200,
   "plan_minutes": 29,
   "verified_on": "2026-12-01",
-  "id": "R084",
-  "order": 84
+  "id": "R085",
+  "order": 85
  },
  {
   "day": 29,
@@ -1252,8 +1255,8 @@
   "http_status": 200,
   "plan_minutes": 22,
   "verified_on": "2026-12-01",
-  "id": "R085",
-  "order": 85
+  "id": "R086",
+  "order": 86
  },
  {
   "day": 29,
@@ -1267,8 +1270,8 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-01",
-  "id": "R086",
-  "order": 86
+  "id": "R087",
+  "order": 87
  },
  {
   "day": 30,
@@ -1282,8 +1285,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-01",
-  "id": "R087",
-  "order": 87
+  "id": "R088",
+  "order": 88
  },
  {
   "day": 31,
@@ -1297,8 +1300,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-01",
-  "id": "R088",
-  "order": 88
+  "id": "R089",
+  "order": 89
  },
  {
   "day": 34,
@@ -1312,8 +1315,22 @@
   "http_status": 200,
   "plan_minutes": 57,
   "verified_on": "2026-12-01",
-  "id": "R089",
-  "order": 89
+  "id": "R090",
+  "order": 90
+ },
+ {
+  "day": 34,
+  "url": "https://www.youtube.com/watch?v=3c-iBn73dDE",
+  "why": "TechWorld with Nana's Docker tutorial. Split over two days at a chapter break: part 1 covers containers and the main commands; part 2 covers developing with containers, Docker Compose, Dockerfiles and volumes.",
+  "after_this_you_can": "Write a docker-compose.yml that starts the API and the dashboard with one command.",
+  "type": "video",
+  "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours] (part 1 of 2)",
+  "channel": "TechWorld with Nana",
+  "duration": "part 1 of 2: 0:00:00 to 1:06:39 = 1h 7m",
+  "plan_minutes": 67,
+  "verified_on": "2026-12-01",
+  "id": "R091",
+  "order": 91
  },
  {
   "day": 35,
@@ -1327,8 +1344,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-01",
-  "id": "R090",
-  "order": 90
+  "id": "R092",
+  "order": 92
  },
  {
   "day": 36,
@@ -1342,23 +1359,22 @@
   "http_status": 200,
   "plan_minutes": 118,
   "verified_on": "2026-12-01",
-  "id": "R091",
-  "order": 91
+  "id": "R093",
+  "order": 93
  },
  {
   "day": 37,
   "url": "https://www.youtube.com/watch?v=3c-iBn73dDE",
-  "why": "TechWorld with Nana's Docker tutorial. You already wrote a Dockerfile on Day 16, so focus on the Docker Compose chapters (running several containers together).",
+  "why": "TechWorld with Nana's Docker tutorial. Split over two days at a chapter break: part 1 covers containers and the main commands; part 2 covers developing with containers, Docker Compose, Dockerfiles and volumes.",
   "after_this_you_can": "Write a docker-compose.yml that starts the API and the dashboard with one command.",
   "type": "video",
-  "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
+  "title": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours] (part 2 of 2)",
   "channel": "TechWorld with Nana",
-  "duration": "2h 46m",
-  "plan_minutes": 75,
-  "plan_note": "the Docker Compose chapters",
+  "duration": "part 2 of 2: 1:06:39 to end = 1h 40m",
+  "plan_minutes": 100,
   "verified_on": "2026-12-01",
-  "id": "R092",
-  "order": 92
+  "id": "R094",
+  "order": 94
  },
  {
   "day": 37,
@@ -1371,8 +1387,8 @@
   "duration": "32 min",
   "plan_minutes": 32,
   "verified_on": "2026-12-01",
-  "id": "R093",
-  "order": 93
+  "id": "R095",
+  "order": 95
  },
  {
   "day": 37,
@@ -1386,8 +1402,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-01",
-  "id": "R094",
-  "order": 94
+  "id": "R096",
+  "order": 96
  },
  {
   "day": 37,
@@ -1401,8 +1417,8 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-01",
-  "id": "R095",
-  "order": 95
+  "id": "R097",
+  "order": 97
  },
  {
   "day": 37,
@@ -1416,8 +1432,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-01",
-  "id": "R096",
-  "order": 96
+  "id": "R098",
+  "order": 98
  },
  {
   "day": 38,
@@ -1431,8 +1447,8 @@
   "http_status": 200,
   "plan_minutes": 41,
   "verified_on": "2026-12-01",
-  "id": "R097",
-  "order": 97
+  "id": "R099",
+  "order": 99
  },
  {
   "day": 38,
@@ -1446,8 +1462,8 @@
   "http_status": 200,
   "plan_minutes": 74,
   "verified_on": "2026-12-01",
-  "id": "R098",
-  "order": 98
+  "id": "R100",
+  "order": 100
  },
  {
   "day": 38,
@@ -1461,8 +1477,8 @@
   "http_status": 200,
   "plan_minutes": 13,
   "verified_on": "2026-12-01",
-  "id": "R099",
-  "order": 99
+  "id": "R101",
+  "order": 101
  },
  {
   "day": 39,
@@ -1475,8 +1491,8 @@
   "duration": "3h 31m",
   "plan_minutes": 211,
   "verified_on": "2026-12-01",
-  "id": "R100",
-  "order": 100
+  "id": "R102",
+  "order": 102
  },
  {
   "day": 39,
@@ -1490,8 +1506,8 @@
   "http_status": 200,
   "plan_minutes": 5,
   "verified_on": "2026-12-01",
-  "id": "R101",
-  "order": 101
+  "id": "R103",
+  "order": 103
  },
  {
   "day": 39,
@@ -1505,7 +1521,7 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-01",
-  "id": "R102",
-  "order": 102
+  "id": "R104",
+  "order": 104
  }
 ]

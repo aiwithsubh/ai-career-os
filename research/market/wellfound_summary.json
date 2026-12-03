@@ -1,0 +1,21 @@
+{
+ "source": "Wellfound (logged-in session of the user, built-in browser), role pages /role/r/<role> (remote) and /role/l/<role>/{india,bangalore}, page 1 of each, fetched 2026-12-03",
+ "posts": 675,
+ "note": "Only page 1 of each search loaded (~20 posts each). INR ranges are lakh per year as shown; USD ranges are thousands per year. Family assigned from title by regex.",
+ "by_family_and_geo": {
+  "AI/ML Eng | India": "n=90 exp0-1=13 exp2-3=34 exp4+=25 expNA=18 INR_L=[12-20 5-10 10-20 30-30 27-45 10-15 5-9 25-60 6-10 1.2-1.8 20-50 35-45 20-35 8-12 9-12 12-25 3.5-4.5 5-14 35-40 35-40 26-35 6-8 30-55 12-15 10-14]",
+  "AI/ML Eng | Remote/other": "n=42 exp0-1=4 exp2-3=3 exp4+=14 expNA=21 USD=[175-250k 65-115k 125-170k 149-338k 200-300k 150-225k 60-80k 200-275k 150-215k 230-300k 120-180k 180-250k]",
+  "Data Sci | India": "n=20 exp0-1=4 exp2-3=7 exp4+=5 expNA=4 INR_L=[10-20 6-8 7-14 15-30 15-30 15-35 6-20 20-45 22-30 25-30 14-17 35-38 9-13 14-20]",
+  "Data Sci | Remote/other": "n=23 exp0-1=1 exp2-3=6 exp4+=5 expNA=11",
+  "DevRel | India": "n=3",
+  "FDE | India": "n=10 exp0-1=0 exp2-3=3 exp4+=6 expNA=1 INR_L=[20-40 10-40 12-24 25-50 6-14]",
+  "FDE | Remote/other": "n=2 USD=[170-210k 120-170k]",
+  "Founding | India": "n=20 exp0-1=3 exp2-3=3 exp4+=9 expNA=5 INR_L=[0-2 20-50 4-7 20-45 0-5 40-75 25-35 12-20 50-70 50-70]",
+  "Founding | Remote/other": "n=6 USD=[140-173k 180-260k 140-180k]",
+  "SWE | India": "n=189 exp0-1=26 exp2-3=55 exp4+=48 expNA=60",
+  "SWE | Remote/other": "n=109 exp0-1=3 exp2-3=11 exp4+=34 expNA=61",
+  "Solutions/Sales Eng | India": "n=36 exp0-1=4 exp2-3=5 exp4+=13 expNA=14 INR_L=[3-3.6 6.5-13 25-30 3-3.6 6-7 6.5-8 25-35 10-15 18-24 16-18 5-12 15-70]",
+  "Solutions/Sales Eng | Remote/other": "n=77 exp0-1=0 exp2-3=11 exp4+=16 expNA=50",
+  "Other | India": "n=31", "Other | Remote/other": "n=17"
+ }
+}

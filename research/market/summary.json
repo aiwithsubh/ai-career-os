@@ -1,0 +1,1162 @@
+{
+ "raw_posts_by_source": {
+  "greenhouse": 15667,
+  "ashby": 11994,
+  "arbeitnow": 4053,
+  "smartrecruiters": 3804,
+  "instahyre": 2687,
+  "indeed": 2257,
+  "lever": 1834,
+  "naukri": 1504,
+  "hn_whoishiring": 1341,
+  "weworkremotely": 1202,
+  "glassdoor": 767,
+  "yc_waas": 547,
+  "jobicy": 277,
+  "himalayas": 239,
+  "remoteok": 206,
+  "workingnomads": 38,
+  "remotive": 16,
+  "recruitee": 14,
+  "workable": 2
+ },
+ "raw_total": 48449,
+ "unique_posts": 44449,
+ "ai_relevant_posts": 10137,
+ "ai_relevant_by_source": {
+  "ashby": 2750,
+  "greenhouse": 2474,
+  "instahyre": 1553,
+  "indeed": 859,
+  "arbeitnow": 457,
+  "smartrecruiters": 443,
+  "naukri": 410,
+  "glassdoor": 237,
+  "hn_whoishiring": 237,
+  "himalayas": 202,
+  "weworkremotely": 173,
+  "lever": 158,
+  "yc_waas": 71,
+  "jobicy": 69,
+  "remoteok": 32,
+  "workingnomads": 8,
+  "remotive": 4
+ },
+ "ai_relevant_by_source_type": {
+  "ats": 5825,
+  "tech_hiring_platform": 1553,
+  "job_board": 1506,
+  "remote_board": 945,
+  "community": 237,
+  "startup_directory": 71
+ },
+ "companies": 2557,
+ "with_description_or_tags": 9838,
+ "families": {
+  "AI / Applied AI / LLM Engineer": 3068,
+  "Software Engineer (AI product)": 2035,
+  "AI Solutions / Deployment Engineer": 1590,
+  "ML Engineer": 976,
+  "Forward Deployed Engineer": 930,
+  "Research Engineer / Scientist": 499,
+  "Data Scientist": 498,
+  "Member of Technical Staff": 254,
+  "Founding Engineer": 202,
+  "DevRel / Developer Advocate": 85
+ },
+ "seniority": {
+  "Senior (5+ yrs / senior title)": 5933,
+  "Unstated": 2973,
+  "Early (2-3 yrs)": 514,
+  "Entry (0-1 yrs)": 423,
+  "Mid (4 yrs)": 153,
+  "Intern": 141
+ },
+ "geo": {
+  "US on-site": 2171,
+  "Other on-site": 1925,
+  "Remote (US only)": 1875,
+  "Bengaluru": 1591,
+  "India (other city)": 1410,
+  "Remote (other country)": 959,
+  "Remote (global / APAC / unspecified)": 206
+ },
+ "family_x_seniority": {
+  "Software Engineer (AI product)": {
+   "Unstated": 431,
+   "Senior (5+ yrs / senior title)": 1372,
+   "Early (2-3 yrs)": 114,
+   "Intern": 31,
+   "Mid (4 yrs)": 32,
+   "Entry (0-1 yrs)": 55
+  },
+  "Research Engineer / Scientist": {
+   "Unstated": 251,
+   "Senior (5+ yrs / senior title)": 190,
+   "Intern": 20,
+   "Entry (0-1 yrs)": 15,
+   "Mid (4 yrs)": 6,
+   "Early (2-3 yrs)": 17
+  },
+  "AI / Applied AI / LLM Engineer": {
+   "Unstated": 976,
+   "Senior (5+ yrs / senior title)": 1647,
+   "Intern": 38,
+   "Entry (0-1 yrs)": 193,
+   "Early (2-3 yrs)": 161,
+   "Mid (4 yrs)": 53
+  },
+  "ML Engineer": {
+   "Senior (5+ yrs / senior title)": 504,
+   "Unstated": 338,
+   "Mid (4 yrs)": 11,
+   "Early (2-3 yrs)": 64,
+   "Intern": 17,
+   "Entry (0-1 yrs)": 42
+  },
+  "AI Solutions / Deployment Engineer": {
+   "Senior (5+ yrs / senior title)": 1156,
+   "Unstated": 313,
+   "Mid (4 yrs)": 19,
+   "Intern": 5,
+   "Entry (0-1 yrs)": 42,
+   "Early (2-3 yrs)": 55
+  },
+  "Data Scientist": {
+   "Mid (4 yrs)": 5,
+   "Intern": 8,
+   "Unstated": 168,
+   "Senior (5+ yrs / senior title)": 280,
+   "Entry (0-1 yrs)": 24,
+   "Early (2-3 yrs)": 13
+  },
+  "Founding Engineer": {
+   "Unstated": 135,
+   "Senior (5+ yrs / senior title)": 49,
+   "Early (2-3 yrs)": 9,
+   "Entry (0-1 yrs)": 6,
+   "Mid (4 yrs)": 3
+  },
+  "Forward Deployed Engineer": {
+   "Unstated": 335,
+   "Senior (5+ yrs / senior title)": 436,
+   "Mid (4 yrs)": 22,
+   "Early (2-3 yrs)": 77,
+   "Entry (0-1 yrs)": 40,
+   "Intern": 20
+  },
+  "Member of Technical Staff": {
+   "Senior (5+ yrs / senior title)": 247,
+   "Intern": 2,
+   "Entry (0-1 yrs)": 4,
+   "Unstated": 1
+  },
+  "DevRel / Developer Advocate": {
+   "Unstated": 25,
+   "Senior (5+ yrs / senior title)": 52,
+   "Entry (0-1 yrs)": 2,
+   "Early (2-3 yrs)": 4,
+   "Mid (4 yrs)": 2
+  }
+ },
+ "family_x_geo": {
+  "Software Engineer (AI product)": {
+   "Other on-site": 384,
+   "Remote (other country)": 169,
+   "US on-site": 604,
+   "Remote (US only)": 511,
+   "Bengaluru": 182,
+   "India (other city)": 127,
+   "Remote (global / APAC / unspecified)": 58
+  },
+  "Research Engineer / Scientist": {
+   "Other on-site": 80,
+   "Remote (other country)": 42,
+   "US on-site": 192,
+   "Remote (US only)": 84,
+   "Remote (global / APAC / unspecified)": 11,
+   "India (other city)": 25,
+   "Bengaluru": 65
+  },
+  "AI / Applied AI / LLM Engineer": {
+   "Remote (other country)": 273,
+   "Other on-site": 495,
+   "US on-site": 473,
+   "Remote (US only)": 445,
+   "India (other city)": 644,
+   "Bengaluru": 694,
+   "Remote (global / APAC / unspecified)": 44
+  },
+  "ML Engineer": {
+   "Other on-site": 92,
+   "Remote (other country)": 79,
+   "US on-site": 152,
+   "Remote (US only)": 126,
+   "Bengaluru": 278,
+   "India (other city)": 235,
+   "Remote (global / APAC / unspecified)": 14
+  },
+  "AI Solutions / Deployment Engineer": {
+   "Other on-site": 540,
+   "Remote (other country)": 209,
+   "US on-site": 236,
+   "Remote (US only)": 320,
+   "India (other city)": 124,
+   "Bengaluru": 118,
+   "Remote (global / APAC / unspecified)": 43
+  },
+  "Data Scientist": {
+   "Other on-site": 66,
+   "Remote (other country)": 39,
+   "US on-site": 39,
+   "Remote (US only)": 57,
+   "Bengaluru": 164,
+   "India (other city)": 121,
+   "Remote (global / APAC / unspecified)": 12
+  },
+  "Founding Engineer": {
+   "Other on-site": 22,
+   "Remote (other country)": 19,
+   "US on-site": 93,
+   "Remote (global / APAC / unspecified)": 4,
+   "Remote (US only)": 36,
+   "Bengaluru": 10,
+   "India (other city)": 18
+  },
+  "Forward Deployed Engineer": {
+   "Other on-site": 206,
+   "Remote (other country)": 97,
+   "Remote (US only)": 179,
+   "US on-site": 257,
+   "India (other city)": 102,
+   "Remote (global / APAC / unspecified)": 13,
+   "Bengaluru": 76
+  },
+  "Member of Technical Staff": {
+   "Other on-site": 26,
+   "Remote (other country)": 25,
+   "US on-site": 96,
+   "Bengaluru": 3,
+   "Remote (US only)": 86,
+   "India (other city)": 14,
+   "Remote (global / APAC / unspecified)": 4
+  },
+  "DevRel / Developer Advocate": {
+   "Other on-site": 14,
+   "Remote (other country)": 7,
+   "Remote (US only)": 31,
+   "US on-site": 29,
+   "Remote (global / APAC / unspecified)": 3,
+   "Bengaluru": 1
+  }
+ },
+ "skills_all": {
+  "Python": 54,
+  "TypeScript / JavaScript": 23,
+  "Java / Kotlin / Scala": 12,
+  "Go / Rust / C++": 11,
+  "SQL": 21,
+  "DSA / algorithms / CS fundamentals": 11,
+  "System design / distributed systems": 36,
+  "APIs / backend (REST, FastAPI...)": 54,
+  "Cloud (AWS / GCP / Azure)": 29,
+  "Docker / Kubernetes": 19,
+  "CI/CD / DevOps": 19,
+  "Databases / data pipelines": 34,
+  "LLM APIs / foundation models": 56,
+  "Prompt / context engineering": 11,
+  "RAG / retrieval / search": 22,
+  "Vector DBs / embeddings": 12,
+  "Agents / tool use / MCP": 51,
+  "Agent / LLM frameworks (LangChain etc.)": 9,
+  "Evals / testing AI systems": 35,
+  "LLMOps / observability / monitoring": 28,
+  "Guardrails / AI safety / LLM security": 16,
+  "Security / compliance (general)": 42,
+  "Fine-tuning / training (LoRA, RLHF)": 10,
+  "Model serving / inference (vLLM...)": 6,
+  "ML fundamentals / PyTorch": 14,
+  "Deep learning / transformers / NLP": 12,
+  "Computer vision / multimodal / speech": 12,
+  "Data analysis (pandas, notebooks)": 19,
+  "Coding agents (Cursor, Claude Code...)": 16,
+  "Customer-facing work": 27,
+  "Communication skills (stated)": 26,
+  "Pre-sales / demos / POCs": 26,
+  "Enterprise integrations (CRM, SSO, data)": 24,
+  "Product sense / ownership": 22,
+  "Startup / fast-paced": 32,
+  "Travel / on-site at customer": 16,
+  "_n_with_text": 9838
+ },
+ "skills_by_family": {
+  "Software Engineer (AI product)": {
+   "Python": 52,
+   "TypeScript / JavaScript": 36,
+   "Java / Kotlin / Scala": 19,
+   "Go / Rust / C++": 18,
+   "SQL": 29,
+   "DSA / algorithms / CS fundamentals": 13,
+   "System design / distributed systems": 53,
+   "APIs / backend (REST, FastAPI...)": 73,
+   "Cloud (AWS / GCP / Azure)": 40,
+   "Docker / Kubernetes": 33,
+   "CI/CD / DevOps": 33,
+   "Databases / data pipelines": 42,
+   "LLM APIs / foundation models": 73,
+   "Prompt / context engineering": 8,
+   "RAG / retrieval / search": 18,
+   "Vector DBs / embeddings": 12,
+   "Agents / tool use / MCP": 66,
+   "Agent / LLM frameworks (LangChain etc.)": 5,
+   "Evals / testing AI systems": 28,
+   "LLMOps / observability / monitoring": 45,
+   "Guardrails / AI safety / LLM security": 25,
+   "Security / compliance (general)": 58,
+   "Fine-tuning / training (LoRA, RLHF)": 5,
+   "Model serving / inference (vLLM...)": 5,
+   "ML fundamentals / PyTorch": 6,
+   "Deep learning / transformers / NLP": 5,
+   "Computer vision / multimodal / speech": 14,
+   "Data analysis (pandas, notebooks)": 18,
+   "Coding agents (Cursor, Claude Code...)": 26,
+   "Customer-facing work": 20,
+   "Communication skills (stated)": 32,
+   "Pre-sales / demos / POCs": 15,
+   "Enterprise integrations (CRM, SSO, data)": 31,
+   "Product sense / ownership": 29,
+   "Startup / fast-paced": 41,
+   "Travel / on-site at customer": 9,
+   "_n_with_text": 2035
+  },
+  "Research Engineer / Scientist": {
+   "Python": 56,
+   "TypeScript / JavaScript": 6,
+   "Java / Kotlin / Scala": 3,
+   "Go / Rust / C++": 9,
+   "SQL": 9,
+   "DSA / algorithms / CS fundamentals": 21,
+   "System design / distributed systems": 28,
+   "APIs / backend (REST, FastAPI...)": 48,
+   "Cloud (AWS / GCP / Azure)": 8,
+   "Docker / Kubernetes": 11,
+   "CI/CD / DevOps": 3,
+   "Databases / data pipelines": 28,
+   "LLM APIs / foundation models": 64,
+   "Prompt / context engineering": 6,
+   "RAG / retrieval / search": 12,
+   "Vector DBs / embeddings": 7,
+   "Agents / tool use / MCP": 45,
+   "Agent / LLM frameworks (LangChain etc.)": 2,
+   "Evals / testing AI systems": 64,
+   "LLMOps / observability / monitoring": 15,
+   "Guardrails / AI safety / LLM security": 20,
+   "Security / compliance (general)": 25,
+   "Fine-tuning / training (LoRA, RLHF)": 42,
+   "Model serving / inference (vLLM...)": 9,
+   "ML fundamentals / PyTorch": 45,
+   "Deep learning / transformers / NLP": 40,
+   "Computer vision / multimodal / speech": 36,
+   "Data analysis (pandas, notebooks)": 12,
+   "Coding agents (Cursor, Claude Code...)": 13,
+   "Customer-facing work": 7,
+   "Communication skills (stated)": 33,
+   "Pre-sales / demos / POCs": 6,
+   "Enterprise integrations (CRM, SSO, data)": 8,
+   "Product sense / ownership": 19,
+   "Startup / fast-paced": 27,
+   "Travel / on-site at customer": 7,
+   "_n_with_text": 488
+  },
+  "AI / Applied AI / LLM Engineer": {
+   "Python": 53,
+   "TypeScript / JavaScript": 23,
+   "Java / Kotlin / Scala": 9,
+   "Go / Rust / C++": 9,
+   "SQL": 14,
+   "DSA / algorithms / CS fundamentals": 9,
+   "System design / distributed systems": 33,
+   "APIs / backend (REST, FastAPI...)": 53,
+   "Cloud (AWS / GCP / Azure)": 26,
+   "Docker / Kubernetes": 17,
+   "CI/CD / DevOps": 16,
+   "Databases / data pipelines": 26,
+   "LLM APIs / foundation models": 64,
+   "Prompt / context engineering": 18,
+   "RAG / retrieval / search": 34,
+   "Vector DBs / embeddings": 15,
+   "Agents / tool use / MCP": 58,
+   "Agent / LLM frameworks (LangChain etc.)": 16,
+   "Evals / testing AI systems": 37,
+   "LLMOps / observability / monitoring": 28,
+   "Guardrails / AI safety / LLM security": 19,
+   "Security / compliance (general)": 32,
+   "Fine-tuning / training (LoRA, RLHF)": 9,
+   "Model serving / inference (vLLM...)": 5,
+   "ML fundamentals / PyTorch": 9,
+   "Deep learning / transformers / NLP": 10,
+   "Computer vision / multimodal / speech": 10,
+   "Data analysis (pandas, notebooks)": 13,
+   "Coding agents (Cursor, Claude Code...)": 18,
+   "Customer-facing work": 18,
+   "Communication skills (stated)": 21,
+   "Pre-sales / demos / POCs": 20,
+   "Enterprise integrations (CRM, SSO, data)": 24,
+   "Product sense / ownership": 17,
+   "Startup / fast-paced": 26,
+   "Travel / on-site at customer": 8,
+   "_n_with_text": 2916
+  },
+  "ML Engineer": {
+   "Python": 70,
+   "TypeScript / JavaScript": 6,
+   "Java / Kotlin / Scala": 12,
+   "Go / Rust / C++": 13,
+   "SQL": 14,
+   "DSA / algorithms / CS fundamentals": 15,
+   "System design / distributed systems": 32,
+   "APIs / backend (REST, FastAPI...)": 34,
+   "Cloud (AWS / GCP / Azure)": 27,
+   "Docker / Kubernetes": 22,
+   "CI/CD / DevOps": 18,
+   "Databases / data pipelines": 33,
+   "LLM APIs / foundation models": 52,
+   "Prompt / context engineering": 10,
+   "RAG / retrieval / search": 24,
+   "Vector DBs / embeddings": 12,
+   "Agents / tool use / MCP": 30,
+   "Agent / LLM frameworks (LangChain etc.)": 10,
+   "Evals / testing AI systems": 34,
+   "LLMOps / observability / monitoring": 27,
+   "Guardrails / AI safety / LLM security": 12,
+   "Security / compliance (general)": 23,
+   "Fine-tuning / training (LoRA, RLHF)": 17,
+   "Model serving / inference (vLLM...)": 14,
+   "ML fundamentals / PyTorch": 41,
+   "Deep learning / transformers / NLP": 33,
+   "Computer vision / multimodal / speech": 19,
+   "Data analysis (pandas, notebooks)": 16,
+   "Coding agents (Cursor, Claude Code...)": 6,
+   "Customer-facing work": 5,
+   "Communication skills (stated)": 15,
+   "Pre-sales / demos / POCs": 5,
+   "Enterprise integrations (CRM, SSO, data)": 10,
+   "Product sense / ownership": 12,
+   "Startup / fast-paced": 16,
+   "Travel / on-site at customer": 8,
+   "_n_with_text": 912
+  },
+  "AI Solutions / Deployment Engineer": {
+   "Python": 43,
+   "TypeScript / JavaScript": 14,
+   "Java / Kotlin / Scala": 12,
+   "Go / Rust / C++": 7,
+   "SQL": 26,
+   "DSA / algorithms / CS fundamentals": 6,
+   "System design / distributed systems": 34,
+   "APIs / backend (REST, FastAPI...)": 47,
+   "Cloud (AWS / GCP / Azure)": 32,
+   "Docker / Kubernetes": 13,
+   "CI/CD / DevOps": 15,
+   "Databases / data pipelines": 37,
+   "LLM APIs / foundation models": 34,
+   "Prompt / context engineering": 7,
+   "RAG / retrieval / search": 15,
+   "Vector DBs / embeddings": 8,
+   "Agents / tool use / MCP": 44,
+   "Agent / LLM frameworks (LangChain etc.)": 4,
+   "Evals / testing AI systems": 31,
+   "LLMOps / observability / monitoring": 18,
+   "Guardrails / AI safety / LLM security": 7,
+   "Security / compliance (general)": 60,
+   "Fine-tuning / training (LoRA, RLHF)": 4,
+   "Model serving / inference (vLLM...)": 4,
+   "ML fundamentals / PyTorch": 5,
+   "Deep learning / transformers / NLP": 3,
+   "Computer vision / multimodal / speech": 7,
+   "Data analysis (pandas, notebooks)": 31,
+   "Coding agents (Cursor, Claude Code...)": 8,
+   "Customer-facing work": 60,
+   "Communication skills (stated)": 35,
+   "Pre-sales / demos / POCs": 75,
+   "Enterprise integrations (CRM, SSO, data)": 36,
+   "Product sense / ownership": 24,
+   "Startup / fast-paced": 36,
+   "Travel / on-site at customer": 36,
+   "_n_with_text": 1576
+  },
+  "Data Scientist": {
+   "Python": 83,
+   "TypeScript / JavaScript": 1,
+   "Java / Kotlin / Scala": 2,
+   "Go / Rust / C++": 2,
+   "SQL": 49,
+   "DSA / algorithms / CS fundamentals": 13,
+   "System design / distributed systems": 14,
+   "APIs / backend (REST, FastAPI...)": 19,
+   "Cloud (AWS / GCP / Azure)": 14,
+   "Docker / Kubernetes": 7,
+   "CI/CD / DevOps": 4,
+   "Databases / data pipelines": 35,
+   "LLM APIs / foundation models": 38,
+   "Prompt / context engineering": 4,
+   "RAG / retrieval / search": 10,
+   "Vector DBs / embeddings": 5,
+   "Agents / tool use / MCP": 20,
+   "Agent / LLM frameworks (LangChain etc.)": 5,
+   "Evals / testing AI systems": 20,
+   "LLMOps / observability / monitoring": 15,
+   "Guardrails / AI safety / LLM security": 9,
+   "Security / compliance (general)": 16,
+   "Fine-tuning / training (LoRA, RLHF)": 6,
+   "Model serving / inference (vLLM...)": 1,
+   "ML fundamentals / PyTorch": 46,
+   "Deep learning / transformers / NLP": 32,
+   "Computer vision / multimodal / speech": 6,
+   "Data analysis (pandas, notebooks)": 38,
+   "Coding agents (Cursor, Claude Code...)": 6,
+   "Customer-facing work": 5,
+   "Communication skills (stated)": 17,
+   "Pre-sales / demos / POCs": 7,
+   "Enterprise integrations (CRM, SSO, data)": 5,
+   "Product sense / ownership": 12,
+   "Startup / fast-paced": 14,
+   "Travel / on-site at customer": 6,
+   "_n_with_text": 495
+  },
+  "Founding Engineer": {
+   "Python": 28,
+   "TypeScript / JavaScript": 30,
+   "Java / Kotlin / Scala": 2,
+   "Go / Rust / C++": 8,
+   "SQL": 26,
+   "DSA / algorithms / CS fundamentals": 4,
+   "System design / distributed systems": 18,
+   "APIs / backend (REST, FastAPI...)": 48,
+   "Cloud (AWS / GCP / Azure)": 18,
+   "Docker / Kubernetes": 12,
+   "CI/CD / DevOps": 12,
+   "Databases / data pipelines": 19,
+   "LLM APIs / foundation models": 50,
+   "Prompt / context engineering": 4,
+   "RAG / retrieval / search": 11,
+   "Vector DBs / embeddings": 7,
+   "Agents / tool use / MCP": 54,
+   "Agent / LLM frameworks (LangChain etc.)": 4,
+   "Evals / testing AI systems": 26,
+   "LLMOps / observability / monitoring": 20,
+   "Guardrails / AI safety / LLM security": 9,
+   "Security / compliance (general)": 22,
+   "Fine-tuning / training (LoRA, RLHF)": 6,
+   "Model serving / inference (vLLM...)": 4,
+   "ML fundamentals / PyTorch": 7,
+   "Deep learning / transformers / NLP": 4,
+   "Computer vision / multimodal / speech": 8,
+   "Data analysis (pandas, notebooks)": 10,
+   "Coding agents (Cursor, Claude Code...)": 22,
+   "Customer-facing work": 14,
+   "Communication skills (stated)": 10,
+   "Pre-sales / demos / POCs": 20,
+   "Enterprise integrations (CRM, SSO, data)": 24,
+   "Product sense / ownership": 26,
+   "Startup / fast-paced": 46,
+   "Travel / on-site at customer": 8,
+   "_n_with_text": 200
+  },
+  "Forward Deployed Engineer": {
+   "Python": 60,
+   "TypeScript / JavaScript": 46,
+   "Java / Kotlin / Scala": 24,
+   "Go / Rust / C++": 13,
+   "SQL": 21,
+   "DSA / algorithms / CS fundamentals": 13,
+   "System design / distributed systems": 38,
+   "APIs / backend (REST, FastAPI...)": 67,
+   "Cloud (AWS / GCP / Azure)": 36,
+   "Docker / Kubernetes": 16,
+   "CI/CD / DevOps": 24,
+   "Databases / data pipelines": 39,
+   "LLM APIs / foundation models": 45,
+   "Prompt / context engineering": 13,
+   "RAG / retrieval / search": 17,
+   "Vector DBs / embeddings": 12,
+   "Agents / tool use / MCP": 44,
+   "Agent / LLM frameworks (LangChain etc.)": 8,
+   "Evals / testing AI systems": 43,
+   "LLMOps / observability / monitoring": 27,
+   "Guardrails / AI safety / LLM security": 13,
+   "Security / compliance (general)": 53,
+   "Fine-tuning / training (LoRA, RLHF)": 7,
+   "Model serving / inference (vLLM...)": 3,
+   "ML fundamentals / PyTorch": 4,
+   "Deep learning / transformers / NLP": 2,
+   "Computer vision / multimodal / speech": 7,
+   "Data analysis (pandas, notebooks)": 20,
+   "Coding agents (Cursor, Claude Code...)": 13,
+   "Customer-facing work": 70,
+   "Communication skills (stated)": 29,
+   "Pre-sales / demos / POCs": 32,
+   "Enterprise integrations (CRM, SSO, data)": 27,
+   "Product sense / ownership": 25,
+   "Startup / fast-paced": 47,
+   "Travel / on-site at customer": 46,
+   "_n_with_text": 879
+  },
+  "Member of Technical Staff": {
+   "Python": 49,
+   "TypeScript / JavaScript": 29,
+   "Java / Kotlin / Scala": 2,
+   "Go / Rust / C++": 20,
+   "SQL": 14,
+   "DSA / algorithms / CS fundamentals": 7,
+   "System design / distributed systems": 43,
+   "APIs / backend (REST, FastAPI...)": 54,
+   "Cloud (AWS / GCP / Azure)": 21,
+   "Docker / Kubernetes": 27,
+   "CI/CD / DevOps": 17,
+   "Databases / data pipelines": 32,
+   "LLM APIs / foundation models": 55,
+   "Prompt / context engineering": 4,
+   "RAG / retrieval / search": 11,
+   "Vector DBs / embeddings": 13,
+   "Agents / tool use / MCP": 59,
+   "Agent / LLM frameworks (LangChain etc.)": 3,
+   "Evals / testing AI systems": 54,
+   "LLMOps / observability / monitoring": 29,
+   "Guardrails / AI safety / LLM security": 9,
+   "Security / compliance (general)": 30,
+   "Fine-tuning / training (LoRA, RLHF)": 32,
+   "Model serving / inference (vLLM...)": 19,
+   "ML fundamentals / PyTorch": 26,
+   "Deep learning / transformers / NLP": 11,
+   "Computer vision / multimodal / speech": 22,
+   "Data analysis (pandas, notebooks)": 8,
+   "Coding agents (Cursor, Claude Code...)": 15,
+   "Customer-facing work": 16,
+   "Communication skills (stated)": 11,
+   "Pre-sales / demos / POCs": 6,
+   "Enterprise integrations (CRM, SSO, data)": 9,
+   "Product sense / ownership": 36,
+   "Startup / fast-paced": 35,
+   "Travel / on-site at customer": 8,
+   "_n_with_text": 253
+  },
+  "DevRel / Developer Advocate": {
+   "Python": 29,
+   "TypeScript / JavaScript": 33,
+   "Java / Kotlin / Scala": 6,
+   "Go / Rust / C++": 7,
+   "SQL": 7,
+   "DSA / algorithms / CS fundamentals": 5,
+   "System design / distributed systems": 25,
+   "APIs / backend (REST, FastAPI...)": 61,
+   "Cloud (AWS / GCP / Azure)": 13,
+   "Docker / Kubernetes": 23,
+   "CI/CD / DevOps": 24,
+   "Databases / data pipelines": 38,
+   "LLM APIs / foundation models": 55,
+   "Prompt / context engineering": 1,
+   "RAG / retrieval / search": 6,
+   "Vector DBs / embeddings": 20,
+   "Agents / tool use / MCP": 65,
+   "Agent / LLM frameworks (LangChain etc.)": 4,
+   "Evals / testing AI systems": 27,
+   "LLMOps / observability / monitoring": 39,
+   "Guardrails / AI safety / LLM security": 11,
+   "Security / compliance (general)": 56,
+   "Fine-tuning / training (LoRA, RLHF)": 2,
+   "Model serving / inference (vLLM...)": 4,
+   "ML fundamentals / PyTorch": 2,
+   "Deep learning / transformers / NLP": 0,
+   "Computer vision / multimodal / speech": 17,
+   "Data analysis (pandas, notebooks)": 10,
+   "Coding agents (Cursor, Claude Code...)": 26,
+   "Customer-facing work": 5,
+   "Communication skills (stated)": 40,
+   "Pre-sales / demos / POCs": 61,
+   "Enterprise integrations (CRM, SSO, data)": 18,
+   "Product sense / ownership": 43,
+   "Startup / fast-paced": 30,
+   "Travel / on-site at customer": 20,
+   "_n_with_text": 84
+  }
+ },
+ "skills_entry_early": {
+  "Python": 60,
+  "TypeScript / JavaScript": 30,
+  "Java / Kotlin / Scala": 13,
+  "Go / Rust / C++": 11,
+  "SQL": 26,
+  "DSA / algorithms / CS fundamentals": 22,
+  "System design / distributed systems": 32,
+  "APIs / backend (REST, FastAPI...)": 57,
+  "Cloud (AWS / GCP / Azure)": 33,
+  "Docker / Kubernetes": 21,
+  "CI/CD / DevOps": 20,
+  "Databases / data pipelines": 38,
+  "LLM APIs / foundation models": 57,
+  "Prompt / context engineering": 16,
+  "RAG / retrieval / search": 25,
+  "Vector DBs / embeddings": 17,
+  "Agents / tool use / MCP": 53,
+  "Agent / LLM frameworks (LangChain etc.)": 13,
+  "Evals / testing AI systems": 37,
+  "LLMOps / observability / monitoring": 28,
+  "Guardrails / AI safety / LLM security": 16,
+  "Security / compliance (general)": 34,
+  "Fine-tuning / training (LoRA, RLHF)": 13,
+  "Model serving / inference (vLLM...)": 5,
+  "ML fundamentals / PyTorch": 17,
+  "Deep learning / transformers / NLP": 17,
+  "Computer vision / multimodal / speech": 13,
+  "Data analysis (pandas, notebooks)": 19,
+  "Coding agents (Cursor, Claude Code...)": 16,
+  "Customer-facing work": 27,
+  "Communication skills (stated)": 26,
+  "Pre-sales / demos / POCs": 22,
+  "Enterprise integrations (CRM, SSO, data)": 25,
+  "Product sense / ownership": 23,
+  "Startup / fast-paced": 38,
+  "Travel / on-site at customer": 14,
+  "_n_with_text": 1055
+ },
+ "skills_india_open": {
+  "Python": 62,
+  "TypeScript / JavaScript": 14,
+  "Java / Kotlin / Scala": 12,
+  "Go / Rust / C++": 7,
+  "SQL": 18,
+  "DSA / algorithms / CS fundamentals": 8,
+  "System design / distributed systems": 23,
+  "APIs / backend (REST, FastAPI...)": 34,
+  "Cloud (AWS / GCP / Azure)": 33,
+  "Docker / Kubernetes": 18,
+  "CI/CD / DevOps": 16,
+  "Databases / data pipelines": 27,
+  "LLM APIs / foundation models": 52,
+  "Prompt / context engineering": 11,
+  "RAG / retrieval / search": 29,
+  "Vector DBs / embeddings": 14,
+  "Agents / tool use / MCP": 42,
+  "Agent / LLM frameworks (LangChain etc.)": 16,
+  "Evals / testing AI systems": 19,
+  "LLMOps / observability / monitoring": 18,
+  "Guardrails / AI safety / LLM security": 11,
+  "Security / compliance (general)": 21,
+  "Fine-tuning / training (LoRA, RLHF)": 6,
+  "Model serving / inference (vLLM...)": 3,
+  "ML fundamentals / PyTorch": 19,
+  "Deep learning / transformers / NLP": 19,
+  "Computer vision / multimodal / speech": 8,
+  "Data analysis (pandas, notebooks)": 13,
+  "Coding agents (Cursor, Claude Code...)": 9,
+  "Customer-facing work": 10,
+  "Communication skills (stated)": 12,
+  "Pre-sales / demos / POCs": 13,
+  "Enterprise integrations (CRM, SSO, data)": 14,
+  "Product sense / ownership": 9,
+  "Startup / fast-paced": 12,
+  "Travel / on-site at customer": 5,
+  "_n_with_text": 2965
+ },
+ "skills_target_pool": {
+  "Python": 66,
+  "TypeScript / JavaScript": 15,
+  "Java / Kotlin / Scala": 9,
+  "Go / Rust / C++": 6,
+  "SQL": 18,
+  "DSA / algorithms / CS fundamentals": 9,
+  "System design / distributed systems": 19,
+  "APIs / backend (REST, FastAPI...)": 34,
+  "Cloud (AWS / GCP / Azure)": 29,
+  "Docker / Kubernetes": 17,
+  "CI/CD / DevOps": 15,
+  "Databases / data pipelines": 24,
+  "LLM APIs / foundation models": 55,
+  "Prompt / context engineering": 12,
+  "RAG / retrieval / search": 32,
+  "Vector DBs / embeddings": 16,
+  "Agents / tool use / MCP": 40,
+  "Agent / LLM frameworks (LangChain etc.)": 17,
+  "Evals / testing AI systems": 19,
+  "LLMOps / observability / monitoring": 18,
+  "Guardrails / AI safety / LLM security": 11,
+  "Security / compliance (general)": 17,
+  "Fine-tuning / training (LoRA, RLHF)": 7,
+  "Model serving / inference (vLLM...)": 4,
+  "ML fundamentals / PyTorch": 23,
+  "Deep learning / transformers / NLP": 23,
+  "Computer vision / multimodal / speech": 10,
+  "Data analysis (pandas, notebooks)": 12,
+  "Coding agents (Cursor, Claude Code...)": 7,
+  "Customer-facing work": 8,
+  "Communication skills (stated)": 11,
+  "Pre-sales / demos / POCs": 11,
+  "Enterprise integrations (CRM, SSO, data)": 13,
+  "Product sense / ownership": 8,
+  "Startup / fast-paced": 11,
+  "Travel / on-site at customer": 4,
+  "_n_with_text": 1234
+ },
+ "target_pool_size": 1396,
+ "target_pool_by_family": {
+  "AI / Applied AI / LLM Engineer": 621,
+  "ML Engineer": 288,
+  "Data Scientist": 134,
+  "Software Engineer (AI product)": 105,
+  "Forward Deployed Engineer": 96,
+  "AI Solutions / Deployment Engineer": 71,
+  "Research Engineer / Scientist": 55,
+  "Founding Engineer": 23,
+  "DevRel / Developer Advocate": 3
+ },
+ "pay_usd_median_by_family": {
+  "Software Engineer (AI product)": [
+   230000,
+   747
+  ],
+  "Research Engineer / Scientist": [
+   272250,
+   172
+  ],
+  "AI / Applied AI / LLM Engineer": [
+   229878,
+   575
+  ],
+  "ML Engineer": [
+   225000,
+   195
+  ],
+  "AI Solutions / Deployment Engineer": [
+   200500,
+   367
+  ],
+  "Data Scientist": [
+   208750,
+   60
+  ],
+  "Founding Engineer": [
+   192500,
+   84
+  ],
+  "Forward Deployed Engineer": [
+   200000,
+   313
+  ],
+  "Member of Technical Staff": [
+   260000,
+   159
+  ],
+  "DevRel / Developer Advocate": [
+   226000,
+   28
+  ]
+ },
+ "pay_usd_median_entry_early": [
+  180000,
+  295
+ ],
+ "pay_inr_lpa_median_by_family": {
+  "Software Engineer (AI product)": [
+   41.0,
+   6
+  ],
+  "Research Engineer / Scientist": [
+   7.4,
+   10
+  ],
+  "AI / Applied AI / LLM Engineer": [
+   8.0,
+   177
+  ],
+  "ML Engineer": [
+   8.8,
+   75
+  ],
+  "AI Solutions / Deployment Engineer": [
+   10.4,
+   27
+  ],
+  "Data Scientist": [
+   17.7,
+   11
+  ],
+  "Founding Engineer": [
+   42.5,
+   5
+  ],
+  "Forward Deployed Engineer": [
+   7.8,
+   41
+  ],
+  "Member of Technical Staff": [
+   null,
+   0
+  ],
+  "DevRel / Developer Advocate": [
+   null,
+   0
+  ]
+ },
+ "pay_inr_lpa_all_india": [
+  8.8,
+  351
+ ],
+ "inr_ge_25_lpa_share_india": 30,
+ "years_min_distribution": {
+  "unstated": 6434,
+  "5": 933,
+  "6": 309,
+  "3": 528,
+  "4": 301,
+  "7": 222,
+  "2": 412,
+  "10": 390,
+  "8": 394,
+  "1": 171,
+  "0": 16,
+  "9": 27
+ },
+ "top_companies_india_open": [
+  [
+   "Accenture",
+   144
+  ],
+  [
+   "HCLTech",
+   47
+  ],
+  [
+   "ServiceNow",
+   39
+  ],
+  [
+   "Infosys",
+   34
+  ],
+  [
+   "Persistent Systems",
+   34
+  ],
+  [
+   "Apple",
+   32
+  ],
+  [
+   "Deloitte",
+   32
+  ],
+  [
+   "Wipro",
+   32
+  ],
+  [
+   "databricks",
+   29
+  ],
+  [
+   "Capgemini",
+   28
+  ],
+  [
+   "Amazon",
+   28
+  ],
+  [
+   "mongodb",
+   23
+  ],
+  [
+   "zscaler",
+   21
+  ],
+  [
+   "PricewaterhouseCoopers (PwC)",
+   20
+  ],
+  [
+   "Epam Systems",
+   19
+  ],
+  [
+   "EY",
+   17
+  ],
+  [
+   "Hindco Recruitment Consultants",
+   17
+  ],
+  [
+   "sarvam",
+   15
+  ],
+  [
+   "NielsenIQ",
+   15
+  ],
+  [
+   "Google",
+   14
+  ],
+  [
+   "okta",
+   14
+  ],
+  [
+   "Databricks",
+   13
+  ],
+  [
+   "Arintra",
+   13
+  ],
+  [
+   "Intel",
+   12
+  ],
+  [
+   "CGI",
+   12
+  ],
+  [
+   "OneShot AI",
+   12
+  ],
+  [
+   "Bosch India",
+   12
+  ],
+  [
+   "hud",
+   11
+  ],
+  [
+   "ConveGenius",
+   11
+  ],
+  [
+   "Zensar",
+   11
+  ],
+  [
+   "supabase",
+   10
+  ],
+  [
+   "Cisco",
+   10
+  ],
+  [
+   "Micron Technology",
+   10
+  ],
+  [
+   "VARTIS Platforms",
+   10
+  ],
+  [
+   "PwC Acceleration Center India",
+   10
+  ],
+  [
+   "ema",
+   9
+  ],
+  [
+   "UST",
+   9
+  ],
+  [
+   "celonis",
+   9
+  ],
+  [
+   "gleanwork",
+   9
+  ],
+  [
+   "rubrik",
+   9
+  ],
+  [
+   "Visa",
+   9
+  ],
+  [
+   "GSK",
+   9
+  ],
+  [
+   "Citi",
+   9
+  ],
+  [
+   "Glean",
+   9
+  ],
+  [
+   "JPMorganChase",
+   8
+  ],
+  [
+   "Anthropic",
+   8
+  ],
+  [
+   "Optum",
+   8
+  ],
+  [
+   "inmobi",
+   8
+  ],
+  [
+   "sigmoid",
+   8
+  ],
+  [
+   "togetherai",
+   8
+  ],
+  [
+   "ClanX",
+   8
+  ],
+  [
+   "Hitachi Energy",
+   8
+  ],
+  [
+   "JPMorgan Chase",
+   8
+  ],
+  [
+   "IDFC FIRST Bank",
+   8
+  ],
+  [
+   "Arise Solutions",
+   8
+  ],
+  [
+   "Airbnb",
+   8
+  ],
+  [
+   "Grafana Labs",
+   8
+  ],
+  [
+   "openai",
+   7
+  ],
+  [
+   "Raah Techservices",
+   7
+  ],
+  [
+   "glance",
+   7
+  ]
+ ]
+}

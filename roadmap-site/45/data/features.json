@@ -1,0 +1,474 @@
+{
+  "repo": "aiwithsubh/shipready",
+  "note": "Source of truth for the feature plan. scripts/create_shipready_issues.py turns each feature into a GitHub issue and writes its issue number back here. After that, GitHub Issues are the live status: closed = shipped.",
+  "releases": [
+    {
+      "version": "v0.1.0",
+      "title": "Project skeleton and chunking",
+      "due": "2026-12-06",
+      "summary": "A uv package with tests and CI that splits documents into overlapping chunks."
+    },
+    {
+      "version": "v0.2.0",
+      "title": "Talks to a real LLM, reliably",
+      "due": "2026-12-13",
+      "summary": "Loads a folder of Markdown documents, makes a first Gemini call with a fake provider for tests, validates JSON with Pydantic, retries with a Groq fallback, logs cost, and embeds the chunks into an index."
+    },
+    {
+      "version": "v0.3.0",
+      "title": "Cited answers, live on the internet",
+      "due": "2026-12-20",
+      "summary": "Top-k retrieval in plain Python and a FastAPI service that answers with citations or says 'I don't know', ingests from Notion, has rate and cost limits, and runs on a public URL. Start applying with this link."
+    },
+    {
+      "version": "v0.4.0",
+      "title": "Evals and the ship-readiness report",
+      "due": "2026-12-27",
+      "summary": "A golden set with hit@k, an LLM judge checked against human labels, an engineer report and a one-page go-live brief, and a customer pilot demo."
+    },
+    {
+      "version": "v0.5.0",
+      "title": "Injection tests, an agent and MCP",
+      "due": "2027-01-03",
+      "summary": "A prompt-injection test pack, an agent that triages failed eval cases, and an MCP server so any AI client can run ShipReady."
+    },
+    {
+      "version": "v1.0.0",
+      "title": "Launch",
+      "due": "2027-01-10",
+      "summary": "Postgres + pgvector on Neon, the agent rebuilt in LangGraph with human approval, a TypeScript customer demo UI, nightly evals on AWS, and one-command docker compose with CI."
+    },
+    {
+      "version": "v1.1.0",
+      "title": "Production hardening",
+      "due": "2027-01-17",
+      "summary": "First fixes requested by real users, every request traced with an ops panel, PII redaction, hybrid search with a reranker proven by evals, and a Slack app."
+    }
+  ],
+  "features": [
+    {
+      "id": "F01",
+      "day": 1,
+      "release": "v0.1.0",
+      "title": "Project setup: a uv package with tests and a clean lint",
+      "what": "Create the project yourself with uv: a `shipready` package with a version number and a small text helper (word and character counts) with tests. Every later feature plugs into this structure, and CI checks it on every pull request.",
+      "done_when": [
+        "`uv init --package` project with `src/shipready/__init__.py` holding __version__",
+        "text_stats(text) returns word and character counts; 2 tests pass with `uv run pytest`",
+        "`uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop)"
+      ],
+      "issue": 1
+    },
+    {
+      "id": "F02",
+      "day": 2,
+      "release": "v0.1.0",
+      "title": "Split documents into overlapping chunks",
+      "what": "chunk_text(text, size, overlap) splits long text into chunks that overlap, so no answer is cut in half.",
+      "done_when": [
+        "chunk_text() in src/shipready/chunking.py",
+        "3 tests: short text, long text, overlap is correct"
+      ],
+      "issue": 2
+    },
+    {
+      "id": "F03",
+      "day": 4,
+      "release": "v0.2.0",
+      "title": "Load a folder of Markdown documents",
+      "what": "load_documents(folder) reads .md/.txt files into {path, text} records; settings come from .env with a clear error when a key is missing.",
+      "done_when": [
+        "load_documents() returns one record per file and skips other file types",
+        "Missing GEMINI_API_KEY gives a readable error, not a stack trace",
+        "Tests use a temporary folder"
+      ],
+      "issue": 3
+    },
+    {
+      "id": "F04",
+      "day": 5,
+      "release": "v0.2.0",
+      "title": "First real LLM call with Gemini",
+      "what": "generate(prompt) calls the Gemini free tier and returns a dictionary with the reply text and token counts. A provider setting (from .env) switches to a built-in fake reply, so tests and CI never need an API key.",
+      "done_when": [
+        "`uv run python scripts/ask.py` asks for a question with input() and prints Gemini's reply",
+        "Token counts are printed",
+        "generate(prompt, provider=\"fake\") returns a fixed reply without calling the internet (tested)"
+      ],
+      "issue": 4
+    },
+    {
+      "id": "F05",
+      "day": 7,
+      "release": "v0.2.0",
+      "title": "JSON output, retries and Groq fallback",
+      "what": "generate_json() returns JSON validated by a Pydantic model; a failed call is retried with a short wait (try/except + time.sleep), then falls back to Groq.",
+      "done_when": [
+        "generate_json() validates the reply against a Pydantic model (as in Gemini's structured-output guide)",
+        "Retries up to 3 times with a growing wait, then calls Groq",
+        "A test uses a fake provider that always raises an error and checks that the fallback is used"
+      ],
+      "issue": 5
+    },
+    {
+      "id": "F06",
+      "day": 8,
+      "release": "v0.2.0",
+      "title": "Cost estimate and structured logs per LLM call",
+      "what": "Every LLM call logs provider, model, tokens, latency and an estimated cost in USD, using Gemini's published prices.",
+      "done_when": [
+        "The result dictionary includes cost_usd and latency_ms",
+        "estimate_cost(input_tokens, output_tokens) is tested against hand-calculated values",
+        "≥6 tests for the LLM code pass with the fake provider; CI green"
+      ],
+      "issue": 6
+    },
+    {
+      "id": "F07",
+      "day": 9,
+      "release": "v0.2.0",
+      "title": "Ingest: embed chunks and save an index",
+      "what": "`uv run python scripts/ingest.py <folder>` chunks and embeds documents with Gemini embeddings and saves the index to a JSON file.",
+      "done_when": [
+        "Demo corpus license checked (GitLab Handbook; fallback FastAPI docs, MIT)",
+        "Folder path read from the command line with sys.argv",
+        "Index of ≥200 chunks saved as JSON and loaded back correctly (tested)"
+      ],
+      "issue": 7
+    },
+    {
+      "id": "F08",
+      "day": 11,
+      "release": "v0.3.0",
+      "title": "Retrieve the top-k relevant chunks",
+      "what": "search(query, k) ranks chunks by cosine similarity, written in plain Python so you understand exactly what a vector search does. (On Day 32, Postgres + pgvector takes over the same job at scale, and you'll check both give the same answers.)",
+      "done_when": [
+        "cosine_similarity(a, b) tested on vectors you can work out by hand",
+        "search() returns the top k chunks with scores",
+        "3 tests: a known question returns its known source"
+      ],
+      "issue": 8
+    },
+    {
+      "id": "F09",
+      "day": 13,
+      "release": "v0.3.0",
+      "title": "Your API: /health, /version and grounded answers on /ask",
+      "what": "Create the FastAPI app. POST /ask answers only from retrieved chunks, cites them, and says 'I don't know' when nothing relevant is found.",
+      "done_when": [
+        "`uv run uvicorn shipready.api:app` serves /health, /version and /ask, all visible in /docs",
+        "/ask returns answer + cited chunk ids and refuses when the best score is below a threshold",
+        "Tests use FastAPI's TestClient; 30-second screen recording of 5 questions"
+      ],
+      "issue": 9
+    },
+    {
+      "id": "F10",
+      "day": 14,
+      "release": "v0.3.0",
+      "title": "Ingest straight from Notion",
+      "what": "Pull a customer's pages from a Notion workspace (with a read-only integration token) instead of asking them to export files. Real teams keep their knowledge in tools like Notion, not in Markdown folders.",
+      "done_when": [
+        "`uv run python scripts/ingest.py --notion <page-id>` imports a page and its sub-pages as documents",
+        "Token read from NOTION_TOKEN in .env, never committed",
+        "A test turns a saved Notion API response (a JSON file in tests/) into documents, with no network"
+      ],
+      "issue": 10
+    },
+    {
+      "id": "F11",
+      "day": 15,
+      "release": "v0.3.0",
+      "title": "Rate limit and daily cost cap",
+      "what": "Per-IP rate limit (HTTP 429) and a DAILY_COST_LIMIT_USD guard, so a public demo can't run up a bill.",
+      "done_when": [
+        "Over-limit requests get 429 (tested)",
+        "Calls are refused once today's estimated spend reaches the cap (tested)"
+      ],
+      "issue": 11
+    },
+    {
+      "id": "F12",
+      "day": 16,
+      "release": "v0.3.0",
+      "title": "Deploy the API to Render (public URL)",
+      "what": "The Docker image (with the demo index baked in) runs on Render's free tier.",
+      "done_when": [
+        "Public https://….onrender.com/docs works",
+        "API keys set as Render environment variables, never in git",
+        "Free UptimeRobot monitor pings /health every 5 minutes, so the free instance doesn't sleep during the day",
+        "README links the live URL"
+      ],
+      "issue": 12
+    },
+    {
+      "id": "F13",
+      "day": 19,
+      "release": "v0.4.0",
+      "title": "Golden set and retrieval eval (hit@k)",
+      "what": "`shipready eval` measures how often the right source is in the top 3 / top 5.",
+      "done_when": [
+        "evals/golden.jsonl with 20 questions + expected sources",
+        "Prints hit@3 and hit@5 for your own bot"
+      ],
+      "issue": 13
+    },
+    {
+      "id": "F14",
+      "day": 20,
+      "release": "v0.4.0",
+      "title": "LLM-as-judge for faithfulness and relevance",
+      "what": "A judge model scores each answer 1–5 with a reason; agreement with your own labels is measured.",
+      "done_when": [
+        "judge.py returns JSON {score, reason}",
+        "10 answers hand-labelled; agreement % and Cohen's kappa printed"
+      ],
+      "issue": 14
+    },
+    {
+      "id": "F15",
+      "day": 21,
+      "release": "v0.4.0",
+      "title": "SHIP / FIX-FIRST report + one-page go-live brief",
+      "what": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 34.",
+      "done_when": [
+        "generate_questions(docs, n) works",
+        "One command writes report.md and go-live-brief.md",
+        "The brief fits on one page and uses no jargon (have a non-engineer read it)"
+      ],
+      "issue": 15
+    },
+    {
+      "id": "F16",
+      "day": 23,
+      "release": "v0.4.0",
+      "title": "Customer pilot demo scenario",
+      "what": "Frame one public document set as a customer's pilot: their problem, 3 success criteria agreed up front, and a scripted 3-minute demo that ends with the go-live brief.",
+      "done_when": [
+        "docs/pilot-scenario.md: customer problem, success criteria, demo script",
+        "The demo runs end to end on the live API",
+        "3-minute recording linked from the README"
+      ],
+      "issue": 16
+    },
+    {
+      "id": "F17",
+      "day": 25,
+      "release": "v0.5.0",
+      "title": "Prompt-injection test pack",
+      "what": "≥15 scored injection attacks; the system prompt is hardened and the block rate is in the report.",
+      "done_when": [
+        "evals/injection.jsonl with ≥15 attacks",
+        "% blocked shown in report.md"
+      ],
+      "issue": 17
+    },
+    {
+      "id": "F22",
+      "day": 26,
+      "release": "v0.5.0",
+      "title": "Triage agent for failed eval cases",
+      "what": "An agent with tools (search docs, inspect chunk) proposes a fix for each failed eval case.",
+      "done_when": [
+        "Uses Gemini function calling",
+        "Produces a fix suggestion for ≥3 failed cases"
+      ],
+      "issue": 22
+    },
+    {
+      "id": "F23",
+      "day": 27,
+      "release": "v0.5.0",
+      "title": "MCP server: ask and run_eval tools",
+      "what": "Use ShipReady from Claude or any MCP client.",
+      "done_when": [
+        "mcp_server.py exposes ask and run_eval",
+        "Screenshot of an eval run through an MCP client"
+      ],
+      "issue": 23
+    },
+    {
+      "id": "F20",
+      "day": 32,
+      "release": "v1.0.0",
+      "title": "Postgres + pgvector on Neon",
+      "what": "Chunks and eval results move to Neon's free Postgres, with pgvector for search (the JSON index stays as the local fallback).",
+      "done_when": [
+        "App runs against Neon via DATABASE_URL",
+        "Same retrieval results as the plain-Python version on the golden set"
+      ],
+      "issue": 20
+    },
+    {
+      "id": "F28",
+      "issue": null,
+      "day": 34,
+      "release": "v1.0.0",
+      "title": "LangGraph triage agent with human approval",
+      "what": "Rebuild the Day 26 triage agent (F22) as a LangGraph graph: a state holding the failed eval case, nodes for diagnose -> suggest a fix -> human approval, and a checkpointer so a paused run can resume. Compare it with your hand-written version (lines of code, clarity, control).",
+      "done_when": [
+        "the graph runs on 5 failed eval cases",
+        "the approval step pauses the run",
+        "docs/agents.md has the comparison"
+      ]
+    },
+    {
+      "id": "F26",
+      "issue": null,
+      "day": 35,
+      "release": "v1.0.0",
+      "title": "Customer demo UI in TypeScript (Next.js)",
+      "what": "A small Next.js (TypeScript) page where a customer types a question and sees ShipReady's answer, its citations and the latest eval score, calling your public API. Add CORS for localhost:3000 to the API; keep every key on the server.",
+      "done_when": [
+        "the page runs with npm run dev",
+        "it shows an answer + citations from the live API",
+        "one typed API-client function",
+        "a screenshot in the README"
+      ]
+    },
+    {
+      "id": "F29",
+      "issue": null,
+      "day": 36,
+      "release": "v1.0.0",
+      "title": "Nightly evals on AWS Lambda + EventBridge",
+      "what": "First create a $1 AWS budget alarm. Then package the eval runner as a Lambda container image, push it to ECR and trigger it nightly with EventBridge Scheduler; results go to your Neon database. Give the Lambda an IAM role with only the permissions it needs.",
+      "done_when": [
+        "a scheduled run writes a new eval row",
+        "the budget alarm is active",
+        "the README has a 'Running on AWS' section"
+      ]
+    },
+    {
+      "id": "F24",
+      "day": 37,
+      "release": "v1.0.0",
+      "title": "docker compose (API + database + UI) and CI",
+      "what": "`docker compose up` runs the API, Postgres with pgvector and the demo UI from a fresh clone; CI builds the image and runs the tests on every pull request.",
+      "done_when": [
+        "docker compose up starts API + database + UI from a fresh clone",
+        "CI builds the image on every PR",
+        "the README quick start is 3 commands"
+      ],
+      "issue": 24
+    },
+    {
+      "id": "F25",
+      "day": 39,
+      "release": "v1.1.0",
+      "title": "First fixes requested by real users",
+      "what": "Close the top issues opened by people who tried v0.2–v0.4, and write system-design notes on scaling ShipReady.",
+      "done_when": [
+        "≥2 user-feedback issues closed",
+        "docs/system-design.md written"
+      ],
+      "issue": 25
+    },
+    {
+      "id": "F19",
+      "day": 41,
+      "release": "v1.1.0",
+      "title": "Trace every request + ops panel (/stats)",
+      "what": "Each /ask writes a trace (request id, question, retrieved ids, latency, tokens, cost, error) to Postgres, with SQLite as the local fallback. A /stats endpoint returns today's requests, p95 latency, cost and errors, and the demo UI shows them in a small ops panel (this replaces a separate dashboard).",
+      "done_when": [
+        "traces table in Postgres",
+        "/stats returns requests, p95 latency and cost",
+        "the UI shows the ops panel",
+        "a test covers /stats"
+      ],
+      "issue": 19
+    },
+    {
+      "id": "F18",
+      "day": 42,
+      "release": "v1.1.0",
+      "title": "PII redaction before LLM calls and logs",
+      "what": "Emails, phone numbers and ID numbers are masked before they reach the model or the logs.",
+      "done_when": [
+        "pii.py redacts emails, phones and ID patterns",
+        "A test proves no PII reaches logs or the LLM prompt"
+      ],
+      "issue": 18
+    },
+    {
+      "id": "F27",
+      "issue": null,
+      "day": 43,
+      "release": "v1.1.0",
+      "title": "Hybrid search + reranker, measured with hit@k",
+      "what": "Add Postgres full-text search next to pgvector, merge the two result lists with reciprocal rank fusion, then rerank the top 20 with a small free cross-encoder (sentence-transformers). Run your hit@k eval before and after. Keep the reranker behind a setting (it may be too heavy for Render Free).",
+      "done_when": [
+        "hybrid + rerank switchable by a setting",
+        "a before/after hit@k table in the README",
+        "the added p95 latency measured"
+      ]
+    },
+    {
+      "id": "F30",
+      "issue": null,
+      "day": 44,
+      "release": "v1.1.0",
+      "title": "Slack app: ask ShipReady from Slack",
+      "what": "A Slack app (in a free workspace) where a customer's team asks ShipReady a question with a slash command and gets the answer with citations in a thread. Acknowledge within 3 seconds, then post the answer.",
+      "done_when": [
+        "the slash command returns an answer with citations",
+        "Slack's signing secret is verified",
+        "tokens live only in .env",
+        "a 30-second screen recording is in the README"
+      ]
+    }
+  ],
+  "later": [
+    {
+      "title": "Model-swap comparison (same eval set on two models, score diff)",
+      "why": "Upgrade models without silent regressions. Moved out of December to make room for the customer pilot demo.",
+      "issue": 26
+    },
+    {
+      "title": "Hybrid search (keyword BM25 + vectors) and a reranker",
+      "why": "Better retrieval on exact terms like product codes.",
+      "issue": 27
+    },
+    {
+      "title": "GitHub Action: run ShipReady on every pull request",
+      "why": "Block merges that drop eval scores, the way CI blocks failing tests.",
+      "issue": 28
+    },
+    {
+      "title": "More model providers (Claude, OpenAI, local Ollama)",
+      "why": "Let teams test the model they actually use.",
+      "issue": 29
+    },
+    {
+      "title": "Versioned eval datasets",
+      "why": "Compare scores across weeks without the test set silently changing.",
+      "issue": 30
+    },
+    {
+      "title": "Multi-tenant API keys and per-key usage limits",
+      "why": "Let several teams share one deployment safely.",
+      "issue": 31
+    },
+    {
+      "title": "Slack bot front end",
+      "why": "Most internal assistants live in Slack.",
+      "issue": 32
+    },
+    {
+      "title": "PDF and HTML document ingestion",
+      "why": "Real company docs are rarely only Markdown.",
+      "issue": 33
+    },
+    {
+      "title": "Scheduled nightly eval runs with alerts",
+      "why": "Catch quality drift without anyone remembering to run evals.",
+      "issue": 34
+    },
+    {
+      "title": "Incremental ingestion (skip files that haven't changed)",
+      "why": "Faster re-indexing for large document sets.",
+      "issue": 35
+    }
+  ],
+  "pitch": "A pilot-to-production kit: is this AI assistant ready to go live for this customer?"
+}

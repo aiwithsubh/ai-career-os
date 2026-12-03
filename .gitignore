@@ -14,3 +14,12 @@ CLAUDE.md
 strategy/role-strategy.md
 interviews/
 .claude/
+strategy/content-calendar.md
+strategy/content-calendar.pdf
+strategy/job-search-plan.md
+strategy/target-40.csv
+
+# raw job-post downloads (large); the cleaned CSV and summaries are kept
+research/market/raw/
+strategy/market-analysis-and-45-day-roadmap.md
+strategy/india-early-ai-roles.csv

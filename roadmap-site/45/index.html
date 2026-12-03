@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>45-Day AI Engineer Roadmap (data-driven)</title>
+<meta name="description" content="A public, data-driven 45-day plan from beginner to Forward Deployed / AI Engineer, built from 10,137 AI job posts: curriculum, resources, flagship project and progress.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#top" class="brand">AI&nbsp;Career&nbsp;OS</a>
+    <nav class="toplinks" aria-label="Sections">
+      <a href="#roles">Roles</a><a href="#skills">Skills</a><a href="#curriculum">Curriculum</a><a href="#projects">Roadmap</a><a href="#proof">Proof</a><a href="#progress">Progress</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">◐</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 1. HERO -->
+  <section class="hero wrap">
+    <p class="eyebrow">Public build log · Bengaluru · Dec 3, 2026 – Jan 17, 2027 · <a href="../">the original 40-day plan</a></p>
+    <h1>45 days from beginner to <span class="accent">Forward Deployed / AI Engineer</span></h1>
+    <p class="lede">Learn the skills that 10,137 real AI job posts (2,557 companies, 17 sources) ask for most, by building one production-grade open-source project: <strong>ShipReady</strong>, a pilot-to-production kit that answers the question every AI pilot stalls on: <em>is this assistant ready to go live for this customer?</em></p>
+    <div class="hero-meta">
+      <div><span class="k">Target roles</span><span class="v">Forward Deployed Engineer · AI / Applied AI Engineer · AI Solutions Engineer · Founding Engineer</span></div>
+      <div><span class="k">Cadence</span><span class="v">Day 0 setup · 1 feature a day · 1 release a week (7 releases) · 5 depth days with live drills · 4 light holidays · daily Exercism · 1 h job hunt · agents before the January push · an FDE customer simulation on Day 45</span></div>
+      <div><span class="k">Budget</span><span class="v">Free tiers, ₹0 planned</span></div>
+    </div>
+  </section>
+
+  <!-- 2. TARGET ROLES -->
+  <section id="roles" class="band">
+    <div class="wrap">
+      <p class="eyebrow">Evidence first</p>
+      <h2>Which roles, and why</h2>
+      <div class="stats">
+        <div class="stat"><span class="n">10,137</span><span class="l">AI-relevant job posts (2,557 companies) from Greenhouse, Ashby, Lever, SmartRecruiters, Naukri, Indeed, Glassdoor, Instahyre, YC, HN and 7 remote boards</span></div>
+        <div class="stat"><span class="n">70%</span><span class="l">of FDE posts ask for customer-facing work: my sales background counts</span></div>
+        <div class="stat"><span class="n">11%</span><span class="l">explicitly accept 0–3 years (FDE: 14%, the highest): a hard market for beginners</span></div>
+        <div class="stat"><span class="n">2%</span><span class="l">are remote roles open worldwide or to APAC: most "remote" means one country</span></div>
+      </div>
+      <div class="role-grid">
+        <article class="role-card"><span class="tag now">Now · best fit</span><h3>Forward Deployed Engineer</h3><p>930 posts; 14% accept 0–3 years, the most of any family. Customer-facing 70%, APIs 67%, Python 60%, TypeScript 46%. Indian AI startups post FDE roles for 1–3 years.</p></article>
+        <article class="role-card"><span class="tag now">Now · biggest pool</span><h3>AI / Applied AI Engineer</h3><p>3,068 posts, 1,338 in India. LLM APIs 64%, agents 58%, Python 53%, evals 37%. 12% accept 0–3 years.</p></article>
+        <article class="role-card"><span class="tag stretch">Selective</span><h3>AI Solutions / Founding Engineer</h3><p>Solutions: 1,590 posts, pre-sales 75%, but only 6% accept 0–3 years (target associate programmes). Founding: 202 posts, 7%; best reached through founders.</p></article>
+        <article class="role-card"><span class="tag later">Later</span><h3>Member of Technical Staff</h3><p>254 posts; 2% accept 0–3 years. Evals 54%, system design 43%, fine-tuning 32%. Not a realistic first role yet.</p></article>
+      </div>
+      <p class="source">Data and method: <a href="https://github.com/aiwithsubh/ai-career-os/tree/main/research/market" target="_blank" rel="noopener">research/market</a> (collected 2026-12-03; percentages are shares of posts with a description or skill tags)</p>
+    </div>
+  </section>
+
+  <!-- 3. SKILLS + STACK -->
+  <section id="skills" class="wrap section">
+    <p class="eyebrow">What the job posts ask for</p>
+    <h2>Core skillset, in priority order (with how often posts ask for it)</h2>
+    <ol class="skill-list" id="skillList"></ol>
+    <h3 class="sub">Tech stack and what it costs</h3>
+    <div class="table-scroll">
+      <table class="stack">
+        <thead><tr><th>Need</th><th>Tool</th><th>Cost / free-tier note (checked 2026-11-29)</th></tr></thead>
+        <tbody>
+          <tr><td>Language</td><td>Python 3.12 + uv</td><td>Free, open source</td></tr>
+          <tr><td>LLM + embeddings</td><td>Gemini 2.5/3.8 Flash, Gemini Embedding</td><td>Free tier; free-tier data may be used to improve Google's products, so public demo data only</td></tr>
+          <tr><td>Fallback LLM</td><td>Groq gpt-oss-20b</td><td>Free plan: 30 req/min, 1K req/day</td></tr>
+          <tr><td>API</td><td>FastAPI on Render Free</td><td>Free; sleeps after 15 min idle (~1 min cold start)</td></tr>
+          <tr><td>Database + vectors</td><td>Postgres + pgvector on Neon Free</td><td>Free plan</td></tr>
+          <tr><td>Agents + integrations</td><td>LangGraph, MCP, Slack (Bolt for Python)</td><td>Free, open source; free Slack workspace</td></tr>
+          <tr><td>CI + this site</td><td>GitHub Actions + GitHub Pages</td><td>Free for public repos</td></tr>
+          <tr><td>Customer demo UI</td><td>TypeScript + Next.js (Day 41)</td><td>Free, open source; runs locally</td></tr>
+          <tr><td>Cloud job</td><td>AWS Lambda + EventBridge Scheduler (Day 44)</td><td>Free tier (see aws.amazon.com/free); needs a card, so a $1 budget alarm comes first; GitHub Actions cron as the no-card fallback</td></tr>
+          <tr><td>Reserve</td><td>Paid Gemini credit (only if needed)</td><td>≤ ₹1,000, unused by default</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 4. CURRICULUM -->
+  <section id="curriculum" class="curriculum">
+    <div class="wrap">
+      <p class="eyebrow">Day by day</p>
+      <h2>The 45-day curriculum</h2>
+      <p class="muted">Every resource was link-checked on <span id="verifiedOn">2026-11-29</span>. Resources are numbered in strict order (R001 → R0NN), and every link opens in a new tab. Five <strong>depth days</strong> add no feature: they go deeper on what the builds use, then test it with a timed live drill (no AI, no notes). Every day ends with "Explain it" questions answered out loud, so each part can be explained or rebuilt live in an interview. Each day shows how long its LEARN and BUILD parts take (from the length of its videos, readings and courses) and its own timetable. Christmas, New Year's Eve, New Year's Day and 5 January are <strong>light days</strong>: about 2 hours, then the day is yours. <strong>Day 0</strong> (Thu 3 Dec) is a setup day: tools, accounts, keys and the Exercism CLI, so Day 1 (Fri 4 Dec) starts smoothly. From Day 26 the order follows the job data: <strong>agents and MCP</strong> (Days 26–27, 29–30 Dec), <strong>LangGraph</strong> (Day 34), a <strong>TypeScript customer UI</strong> (Day 35) and <strong>AWS</strong> (Day 36) all land before the January hiring push; <strong>Week 7</strong> (Days 39–45, 11–17 Jan) hardens it with traces, PII redaction, hybrid search and a Slack app, then a recorded Forward Deployed Engineer customer simulation on Sunday 17 Jan. Every day except Sundays has one <strong>Exercism</strong> Python exercise (15–20 min, no AI), picked so it only uses what you've learned so far.</p>
+    </div>
+    <nav class="week-tabs" id="weekTabs" aria-label="Weeks"></nav>
+    <div class="wrap" id="weeks"></div>
+    <div class="wrap schedule-wrap">
+      <details class="schedule">
+        <summary>Daily schedule templates (setup day, feature day, depth day, Sunday, holiday). Each day's exact times are inside that day</summary>
+        <div class="sched-grid" id="schedules"></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 5. PROJECTS -->
+  <section id="projects" class="wrap section">
+    <p class="eyebrow">Learning by building</p>
+    <h2>ShipReady roadmap: shipped, shipping now, next</h2>
+    <p class="muted">One project, built like a product: <strong>one feature a day, one release a week</strong>. Every feature is a GitHub issue; merging its pull request closes it and moves it to Shipped. <span id="roadmapStatus">Loading live status…</span></p>
+    <p class="source"><a href="https://github.com/aiwithsubh/shipready/blob/main/ROADMAP.md" target="_blank" rel="noopener">ROADMAP.md</a> · <a href="https://github.com/aiwithsubh/shipready/blob/main/CHANGELOG.md" target="_blank" rel="noopener">CHANGELOG.md</a> · <a href="https://github.com/aiwithsubh/shipready/releases" target="_blank" rel="noopener">Releases</a> · <a href="https://github.com/aiwithsubh/shipready/milestones" target="_blank" rel="noopener">Milestones</a></p>
+    <div class="roadmap" id="roadmap"></div>
+    <h3 class="sub">Market gap: why ShipReady exists</h3>
+    <div class="table-scroll">
+      <table class="gap">
+        <thead><tr><th>Where tools or the market fall short</th><th>What ShipReady does</th><th>How (technically)</th><th>Why it matters</th><th>Measurable impact</th><th>Day-one value to an employer</th></tr></thead>
+        <tbody>
+          <tr><td>Quality is the #1 blocker to production agents (32%), yet only 52% of teams run evals (vs 89% with observability).¹ Of organizations evaluating enterprise AI tools, 5% reach production.³</td><td>Turns a customer's docs + 10 questions into an evaluated RAG bot and a SHIP / FIX-FIRST verdict</td><td>Synthetic question generation, retrieval hit@k, LLM-as-judge faithfulness and relevance with measured judge agreement</td><td>Buyers need proof before launch, not demos</td><td>Eval suite runs in minutes; every score traceable to cases</td><td>Can stand up evals for a customer's RAG rollout in week one</td></tr>
+          <tr><td>Eval libraries (promptfoo, deepeval, ragas) are built for engineers; platforms (Langfuse, Phoenix) need setup</td><td>Two outputs from one run: an engineer report and a one-page go-live brief the buyer can sign off on, shown in a scripted customer pilot</td><td>FastAPI service + report.html + go-live-brief.md</td><td>Pilots are won or lost in front of business owners</td><td>One command → two reports; 3-minute pilot demo</td><td>Bridges engineering output and the buyer's sign-off</td></tr>
+          <tr><td>PII leakage and prompt injection are top OWASP LLM risks²</td><td>Built-in PII-leak and injection test packs</td><td>Regex/Presidio redaction before LLM calls and logging; ≥15 attack cases scored</td><td>Regulated enterprises block launches without this</td><td>% attacks blocked; zero PII in traces (tested)</td><td>Speaks security reviewers' language</td></tr>
+          <tr><td>Company knowledge lives in tools like Notion, not tidy file folders</td><td>Ingests straight from a Notion workspace</td><td>Notion API with a read-only integration token</td><td>Pilots stall on integration work</td><td>Docs indexed without manual export</td><td>Connects to a customer's real systems</td></tr>
+          <tr><td>Hard to see what an AI system did and what it cost</td><td>Live operations view inside the customer UI</td><td>Every request traced to Postgres; a /stats endpoint (requests, p95 latency, cost, errors) shown in an ops panel of the TypeScript demo UI</td><td>Ops and finance owners need visibility</td><td>Cost per request, p95 latency, error rate over time</td><td>Brings production habits from day one</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="source">¹ LangChain, State of Agent Engineering (June 2026), <a href="https://www.langchain.com/state-of-agent-engineering" target="_blank" rel="noopener">langchain.com/state-of-agent-engineering</a> · ² OWASP GenAI, <a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener">genai.owasp.org/llm-top-10</a> · ³ MIT NANDA, The GenAI Divide (July 2025), <a href="https://valtao.com/wp-content/uploads/2025/11/Rapport-MIT.pdf" target="_blank" rel="noopener">report PDF</a></p>
+  </section>
+
+  <!-- 6. PROOF OF WORK -->
+  <section id="proof" class="proof">
+    <div class="wrap">
+      <p class="eyebrow light">Proof of work</p>
+      <h2>Final demo and links</h2>
+      <div class="proof-grid">
+        <a class="proof-card" href="https://github.com/aiwithsubh/shipready" target="_blank" rel="noopener"><span class="pk">GitHub</span><span class="pv">aiwithsubh/shipready</span></a>
+        <div class="proof-card pending"><span class="pk">Live API demo</span><span class="pv">Ships in v0.3.0 (Day 16)</span></div>
+        <div class="proof-card pending"><span class="pk">Customer demo UI</span><span class="pv">Ships in v1.0.0 (Day 35)</span></div>
+        <a class="proof-card" href="https://github.com/aiwithsubh/ai-career-os" target="_blank" rel="noopener"><span class="pk">Research + plan</span><span class="pv">aiwithsubh/ai-career-os</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. PROGRESS TRACKER -->
+  <section id="progress" class="wrap section">
+    <p class="eyebrow">Accountability</p>
+    <h2>Progress tracker</h2>
+    <div class="progress-bar" aria-hidden="true"><div id="progressFill"></div></div>
+    <p class="muted"><span id="progressText">0 / 46 days complete</span>. Saved in this browser only.</p>
+    <div class="tracker" id="tracker"></div>
+  </section>
+</main>
+
+<footer class="footer"><div class="wrap">AI Career OS · built in public · content © the author · resources link to their original creators</div></footer>
+<script src="app.js?v=8"></script>
+</body>
+</html>

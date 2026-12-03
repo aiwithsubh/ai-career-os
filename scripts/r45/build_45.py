@@ -292,6 +292,15 @@ days[31]["build"] = days[31]["build"].replace("(triage agent, MCP server, Postgr
                                               "(prompt-injection tests, triage agent, MCP server)")
 days[45]["build"] = days[45]["build"].replace("(traces + ops panel, PII redaction, hybrid search, Slack app)",
                                               "(user fixes, traces + ops panel, PII redaction, hybrid search, Slack app)")
+# Claude Code (included in Claude Pro): set up on Day 0, an AI review before every merge, the MCP client on Day 27.
+days[0]["build"] = days[0]["build"].rstrip() + (" 6) CLAUDE CODE: install it, sign in with your Claude Pro account, and add "
+    "{\"attribution\": {\"commit\": \"\"}} to ~/.claude/settings.json so it never adds co-author lines (you write and commit "
+    "the code yourself). Ask it to explain one file of the Exercism CLI repo to see how it works. Rules for the whole plan: it "
+    "reviews, explains and plans; you type the code; no AI on depth-day drills, Exercism or mock interviews.")
+days[0]["topics"] = days[0]["topics"] + ["Claude Code: setup and working rules"]
+days[27]["build"] = days[27]["build"].replace("Screenshot of an eval run through an MCP client",
+                                              "Screenshot of an eval run through Claude Code as the MCP client")
+days[27]["topics"] = days[27]["topics"] + ["Claude Code as an MCP client"]
 curriculum["start_date"] = START_DATE
 
 ORDER = ["day", "week", "type", "goal", "topics", "build", "deliverable", "job_hunt", "ship", "release", "exercism", "explain"]

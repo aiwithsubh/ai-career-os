@@ -12,6 +12,7 @@ const CORE_SKILLS = [
   ["Agent frameworks (LangChain / LangGraph)", "17%"], ["Docker + CI/CD", "17% / 15%"],
   ["TypeScript", "15% · 46% of FDE posts"], ["Customer-facing work", "70% of FDE posts · already have"],
   ["Security, guardrails, PII", "17% / 11%"],
+  ["Using coding agents (Claude Code)", "18% of AI Engineer posts"],
 ];
 
 const REPO = "aiwithsubh/shipready";

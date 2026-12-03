@@ -159,9 +159,10 @@
     "Mac dev tools: git, uv, Python 3.12, VS Code",
     "Exercism CLI + Python track",
     "Free accounts and API keys",
-    "Keeping secrets out of git"
+    "Keeping secrets out of git",
+    "Claude Code: setup and working rules"
    ],
-   "build": "No feature today: get everything ready once, so no later day stalls on an install. 1) TOOLS: run `git --version`, `uv --version`, `uv python install 3.12`, `gh auth status`; install VS Code with the Python and Ruff extensions. Check `git config --global user.email` shows your 5103 address. 2) EXERCISM: `brew install exercism`; copy your token from exercism.org/settings/api_cli and run `exercism configure --token=YOUR_TOKEN` yourself (never paste it into a chat or an AI); join the Python track with learning mode on; `exercism download --track=python --exercise=hello-world`; make the test pass with `uvx pytest`; `exercism submit hello_world.py`. 3) FREE ACCOUNTS (sign in with GitHub where offered): Google AI Studio (create a Gemini API key), Groq (API key), Notion, Render, Neon, UptimeRobot, DeepLearning.AI (for the 4 short courses) and a free Slack workspace (Day 44); AWS needs a card, so create it only when you reach Day 36. Save every key in a password manager only; on Day 5 they go into a git-ignored .env file. 4) DOCKER: install Docker Desktop (a large download, so do it today) and run `docker run hello-world`. 5) WORKSPACE: clone aiwithsubh/shipready, open it in VS Code, bookmark the roadmap, create the application tracker (a Google Sheet: company, role, link, date, status, next step) and block the daily timetable in your calendar.",
+   "build": "No feature today: get everything ready once, so no later day stalls on an install. 1) TOOLS: run `git --version`, `uv --version`, `uv python install 3.12`, `gh auth status`; install VS Code with the Python and Ruff extensions. Check `git config --global user.email` shows your 5103 address. 2) EXERCISM: `brew install exercism`; copy your token from exercism.org/settings/api_cli and run `exercism configure --token=YOUR_TOKEN` yourself (never paste it into a chat or an AI); join the Python track with learning mode on; `exercism download --track=python --exercise=hello-world`; make the test pass with `uvx pytest`; `exercism submit hello_world.py`. 3) FREE ACCOUNTS (sign in with GitHub where offered): Google AI Studio (create a Gemini API key), Groq (API key), Notion, Render, Neon, UptimeRobot, DeepLearning.AI (for the 4 short courses) and a free Slack workspace (Day 44); AWS needs a card, so create it only when you reach Day 36. Save every key in a password manager only; on Day 5 they go into a git-ignored .env file. 4) DOCKER: install Docker Desktop (a large download, so do it today) and run `docker run hello-world`. 5) WORKSPACE: clone aiwithsubh/shipready, open it in VS Code, bookmark the roadmap, create the application tracker (a Google Sheet: company, role, link, date, status, next step) and block the daily timetable in your calendar. 6) CLAUDE CODE: install it, sign in with your Claude Pro account, and add {\"attribution\": {\"commit\": \"\"}} to ~/.claude/settings.json so it never adds co-author lines (you write and commit the code yourself). Ask it to explain one file of the Exercism CLI repo to see how it works. Rules for the whole plan: it reviews, explains and plans; you type the code; no AI on depth-day drills, Exercism or mock interviews.",
    "deliverable": "learning-log/day-00.md with the output of each check command (versions, `docker run hello-world`, hello-world submitted on Exercism) and a list of accounts created, with no keys written in it",
    "job_hunt": "Create the application tracker and add your first 10 target companies",
    "exercism": {
@@ -174,32 +175,32 @@
     "Why must API keys live in .env (git-ignored) and never in code, a commit or a chat?"
    ],
    "times": {
-    "learn_minutes": 60,
+    "learn_minutes": 90,
     "build_minutes": 240,
-    "learn_label": "LEARN (IN THIS ORDER) - 1h",
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
     "build_label": "BUILD (setup) - 4h",
-    "total_label": "6h 15m",
-    "learn_exact_label": "52 min"
+    "total_label": "6h 45m",
+    "learn_exact_label": "1h 19m"
    },
    "schedule": [
     [
-     "09:00-10:00",
+     "09:00-10:30",
      "LEARN: the setup guides for today, in order"
     ],
     [
-     "10:00-14:00",
-     "SETUP: tools, Exercism (hello-world), free accounts and keys, Docker, workspace"
+     "10:30-14:30",
+     "SETUP: tools, Exercism (hello-world), free accounts and keys, Docker, Claude Code, workspace"
     ],
     [
-     "14:00-15:00",
+     "14:30-15:30",
      "Lunch / walk"
     ],
     [
-     "15:00-15:45",
+     "15:30-16:15",
      "JOB HUNT: create the application tracker and add 10 target companies"
     ],
     [
-     "15:45-16:15",
+     "16:15-16:45",
      "Write learning-log/day-00.md; answer the 'Explain it' questions"
     ]
    ]
@@ -264,7 +265,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -329,7 +330,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -443,7 +444,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -507,7 +508,7 @@
     ],
     [
      "16:15-17:15",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -630,7 +631,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -695,7 +696,7 @@
     ],
     [
      "16:30-17:30",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -730,12 +731,12 @@
     "How did you choose chunk size and overlap?"
    ],
    "times": {
-    "learn_minutes": 45,
-    "build_minutes": 315,
-    "learn_label": "LEARN (IN THIS ORDER) - 45 min",
-    "build_label": "BUILD - 5h 15m",
+    "learn_minutes": 90,
+    "build_minutes": 270,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
+    "build_label": "BUILD - 4h 30m",
     "total_label": "8h 45m",
-    "learn_exact_label": "42 min"
+    "learn_exact_label": "1h 17m"
    },
    "schedule": [
     [
@@ -743,11 +744,11 @@
      "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "07:30-08:15",
+     "07:30-09:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:15-13:30",
+     "09:00-13:30",
      "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -760,7 +761,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -873,7 +874,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -998,7 +999,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1063,7 +1064,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1128,7 +1129,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1193,7 +1194,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1365,7 +1366,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1431,7 +1432,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1495,7 +1496,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1601,7 +1602,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1717,7 +1718,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1780,7 +1781,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -1791,9 +1792,10 @@
    "goal": "MCP server: use ShipReady from any AI client",
    "topics": [
     "What MCP is: servers, clients, tools",
-    "Building an MCP server"
+    "Building an MCP server",
+    "Claude Code as an MCP client"
    ],
-   "build": "Use ShipReady from Claude or any MCP client. Done when: mcp_server.py exposes ask and run_eval; Screenshot of an eval run through an MCP client.",
+   "build": "Use ShipReady from Claude or any MCP client. Done when: mcp_server.py exposes ask and run_eval; Screenshot of an eval run through Claude Code as the MCP client.",
    "deliverable": "PR merged that closes #23 (F23); CHANGELOG line added; learning-log/day-27.md",
    "job_hunt": "3 applications + 4 outreach",
    "ship": {
@@ -1813,12 +1815,12 @@
     "Walk through what happens when a client calls run_eval."
    ],
    "times": {
-    "learn_minutes": 135,
-    "build_minutes": 225,
-    "learn_label": "LEARN (IN THIS ORDER) - 2h 15m",
-    "build_label": "BUILD - 3h 45m",
+    "learn_minutes": 180,
+    "build_minutes": 180,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h",
+    "build_label": "BUILD - 3h",
     "total_label": "8h 45m",
-    "learn_exact_label": "2h 9m"
+    "learn_exact_label": "2h 55m"
    },
    "schedule": [
     [
@@ -1826,11 +1828,11 @@
      "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "07:30-09:45",
+     "07:30-10:30",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "09:45-13:30",
+     "10:30-13:30",
      "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -1843,7 +1845,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2110,7 +2112,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2221,7 +2223,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2285,7 +2287,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2349,7 +2351,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2413,7 +2415,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2526,7 +2528,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2648,7 +2650,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2712,7 +2714,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2776,7 +2778,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },
@@ -2840,7 +2842,7 @@
     ],
     [
      "15:45-16:45",
-     "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
     ]
    ]
   },

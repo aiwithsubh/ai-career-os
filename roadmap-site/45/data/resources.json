@@ -105,6 +105,21 @@
   "order": 7
  },
  {
+  "day": 0,
+  "url": "https://code.claude.com/docs/en/quickstart",
+  "why": "Claude Code's official quickstart: install, sign in with your Claude Pro account, first session. Included in Pro, so no API key or extra cost.",
+  "after_this_you_can": "Start Claude Code in your project and ask it about your code.",
+  "type": "article",
+  "title": "Quickstart - Claude Code Docs",
+  "channel": "code.claude.com",
+  "duration": "~27 min read",
+  "http_status": 200,
+  "plan_minutes": 27,
+  "verified_on": "2026-12-03",
+  "id": "R008",
+  "order": 8
+ },
+ {
   "day": 1,
   "url": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
   "why": "Fastest well-regarded Python refresher (Programming with Mosh); you once knew this, so 1 hour reactivates it.",
@@ -115,8 +130,8 @@
   "duration": "1h 0m",
   "plan_minutes": 60,
   "verified_on": "2026-12-03",
-  "id": "R008",
-  "order": 8
+  "id": "R009",
+  "order": 9
  },
  {
   "day": 1,
@@ -129,8 +144,8 @@
   "duration": "1h 8m",
   "plan_minutes": 68,
   "verified_on": "2026-12-03",
-  "id": "R009",
-  "order": 9
+  "id": "R010",
+  "order": 10
  },
  {
   "day": 1,
@@ -144,8 +159,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R010",
-  "order": 10
+  "id": "R011",
+  "order": 11
  },
  {
   "day": 1,
@@ -158,8 +173,8 @@
   "duration": "5 min",
   "plan_minutes": 5,
   "verified_on": "2026-12-03",
-  "id": "R011",
-  "order": 11
+  "id": "R012",
+  "order": 12
  },
  {
   "day": 1,
@@ -173,8 +188,8 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-03",
-  "id": "R012",
-  "order": 12
+  "id": "R013",
+  "order": 13
  },
  {
   "day": 1,
@@ -188,8 +203,8 @@
   "http_status": 200,
   "plan_minutes": 5,
   "verified_on": "2026-12-03",
-  "id": "R013",
-  "order": 13
+  "id": "R014",
+  "order": 14
  },
  {
   "day": 2,
@@ -202,8 +217,8 @@
   "duration": "1h 46m",
   "plan_minutes": 106,
   "verified_on": "2026-12-03",
-  "id": "R014",
-  "order": 14
+  "id": "R015",
+  "order": 15
  },
  {
   "day": 2,
@@ -216,8 +231,8 @@
   "duration": "1h 21m",
   "plan_minutes": 81,
   "verified_on": "2026-12-03",
-  "id": "R015",
-  "order": 15
+  "id": "R016",
+  "order": 16
  },
  {
   "day": 2,
@@ -231,8 +246,8 @@
   "http_status": 200,
   "plan_minutes": 18,
   "verified_on": "2026-12-03",
-  "id": "R016",
-  "order": 16
+  "id": "R017",
+  "order": 17
  },
  {
   "day": 4,
@@ -245,8 +260,8 @@
   "duration": "45 min",
   "plan_minutes": 45,
   "verified_on": "2026-12-03",
-  "id": "R017",
-  "order": 17
+  "id": "R018",
+  "order": 18
  },
  {
   "day": 4,
@@ -259,8 +274,8 @@
   "duration": "1h 32m",
   "plan_minutes": 92,
   "verified_on": "2026-12-03",
-  "id": "R018",
-  "order": 18
+  "id": "R019",
+  "order": 19
  },
  {
   "day": 4,
@@ -274,8 +289,8 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-03",
-  "id": "R019",
-  "order": 19
+  "id": "R020",
+  "order": 20
  },
  {
   "day": 4,
@@ -289,8 +304,8 @@
   "http_status": 200,
   "plan_minutes": 5,
   "verified_on": "2026-12-03",
-  "id": "R020",
-  "order": 20
+  "id": "R021",
+  "order": 21
  },
  {
   "day": 4,
@@ -304,8 +319,8 @@
   "http_status": 200,
   "plan_minutes": 50,
   "verified_on": "2026-12-03",
-  "id": "R021",
-  "order": 21
+  "id": "R022",
+  "order": 22
  },
  {
   "day": 5,
@@ -318,8 +333,8 @@
   "duration": "1h 0m",
   "plan_minutes": 60,
   "verified_on": "2026-12-03",
-  "id": "R022",
-  "order": 22
+  "id": "R023",
+  "order": 23
  },
  {
   "day": 5,
@@ -332,8 +347,8 @@
   "duration": "27 min",
   "plan_minutes": 27,
   "verified_on": "2026-12-03",
-  "id": "R023",
-  "order": 23
+  "id": "R024",
+  "order": 24
  },
  {
   "day": 5,
@@ -347,8 +362,8 @@
   "http_status": 200,
   "plan_minutes": 42,
   "verified_on": "2026-12-03",
-  "id": "R024",
-  "order": 24
+  "id": "R025",
+  "order": 25
  },
  {
   "day": 5,
@@ -362,8 +377,8 @@
   "http_status": 200,
   "plan_minutes": 100,
   "verified_on": "2026-12-03",
-  "id": "R025",
-  "order": 25
+  "id": "R026",
+  "order": 26
  },
  {
   "day": 6,
@@ -376,8 +391,8 @@
   "duration": "2h 48m",
   "plan_minutes": 168,
   "verified_on": "2026-12-03",
-  "id": "R026",
-  "order": 26
+  "id": "R027",
+  "order": 27
  },
  {
   "day": 6,
@@ -390,8 +405,8 @@
   "duration": "2h 29m",
   "plan_minutes": 149,
   "verified_on": "2026-12-03",
-  "id": "R027",
-  "order": 27
+  "id": "R028",
+  "order": 28
  },
  {
   "day": 6,
@@ -405,8 +420,8 @@
   "http_status": 200,
   "plan_minutes": 20,
   "verified_on": "2026-12-03",
-  "id": "R028",
-  "order": 28
+  "id": "R029",
+  "order": 29
  },
  {
   "day": 7,
@@ -419,8 +434,8 @@
   "duration": "21 min",
   "plan_minutes": 21,
   "verified_on": "2026-12-03",
-  "id": "R029",
-  "order": 29
+  "id": "R030",
+  "order": 30
  },
  {
   "day": 7,
@@ -434,8 +449,8 @@
   "http_status": 200,
   "plan_minutes": 90,
   "verified_on": "2026-12-03",
-  "id": "R030",
-  "order": 30
+  "id": "R031",
+  "order": 31
  },
  {
   "day": 7,
@@ -449,8 +464,8 @@
   "http_status": 200,
   "plan_minutes": 28,
   "verified_on": "2026-12-03",
-  "id": "R031",
-  "order": 31
+  "id": "R032",
+  "order": 32
  },
  {
   "day": 7,
@@ -464,8 +479,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R032",
-  "order": 32
+  "id": "R033",
+  "order": 33
  },
  {
   "day": 7,
@@ -479,8 +494,8 @@
   "http_status": 200,
   "plan_minutes": 38,
   "verified_on": "2026-12-03",
-  "id": "R033",
-  "order": 33
+  "id": "R034",
+  "order": 34
  },
  {
   "day": 7,
@@ -494,8 +509,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-03",
-  "id": "R034",
-  "order": 34
+  "id": "R035",
+  "order": 35
  },
  {
   "day": 8,
@@ -508,8 +523,8 @@
   "duration": "14 min",
   "plan_minutes": 14,
   "verified_on": "2026-12-03",
-  "id": "R035",
-  "order": 35
+  "id": "R036",
+  "order": 36
  },
  {
   "day": 8,
@@ -522,8 +537,8 @@
   "duration": "1h 17m",
   "plan_minutes": 77,
   "verified_on": "2026-12-03",
-  "id": "R036",
-  "order": 36
+  "id": "R037",
+  "order": 37
  },
  {
   "day": 8,
@@ -537,8 +552,8 @@
   "http_status": 200,
   "plan_minutes": 83,
   "verified_on": "2026-12-03",
-  "id": "R037",
-  "order": 37
+  "id": "R038",
+  "order": 38
  },
  {
   "day": 8,
@@ -551,8 +566,8 @@
   "duration": "51 min",
   "plan_minutes": 51,
   "verified_on": "2026-12-03",
-  "id": "R038",
-  "order": 38
+  "id": "R039",
+  "order": 39
  },
  {
   "day": 8,
@@ -566,8 +581,8 @@
   "http_status": 200,
   "plan_minutes": 26,
   "verified_on": "2026-12-03",
-  "id": "R039",
-  "order": 39
+  "id": "R040",
+  "order": 40
  },
  {
   "day": 9,
@@ -580,8 +595,8 @@
   "duration": "3 min",
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R040",
-  "order": 40
+  "id": "R041",
+  "order": 41
  },
  {
   "day": 9,
@@ -595,8 +610,8 @@
   "http_status": 200,
   "plan_minutes": 29,
   "verified_on": "2026-12-03",
-  "id": "R041",
-  "order": 41
+  "id": "R042",
+  "order": 42
  },
  {
   "day": 9,
@@ -610,8 +625,23 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-03",
-  "id": "R042",
-  "order": 42
+  "id": "R043",
+  "order": 43
+ },
+ {
+  "day": 9,
+  "url": "https://code.claude.com/docs/en/common-workflows",
+  "why": "Claude Code's common workflows: understand a codebase, review changes, fix bugs, plan before building. After a week of AI reviews, this makes them sharper. 'Using coding agents' is one of the four skills in Andrew Ng's AI Engineering Skills Map and appears in 18% of AI Engineer posts.",
+  "after_this_you_can": "Run a structured review of your own diff and ask for a plan before you build.",
+  "type": "article",
+  "title": "Common workflows - Claude Code Docs",
+  "channel": "code.claude.com",
+  "duration": "~35 min read",
+  "http_status": 200,
+  "plan_minutes": 35,
+  "verified_on": "2026-12-03",
+  "id": "R044",
+  "order": 44
  },
  {
   "day": 11,
@@ -624,8 +654,8 @@
   "duration": "7 min",
   "plan_minutes": 7,
   "verified_on": "2026-12-03",
-  "id": "R043",
-  "order": 43
+  "id": "R045",
+  "order": 45
  },
  {
   "day": 11,
@@ -638,8 +668,8 @@
   "duration": "2h 33m",
   "plan_minutes": 153,
   "verified_on": "2026-12-03",
-  "id": "R044",
-  "order": 44
+  "id": "R046",
+  "order": 46
  },
  {
   "day": 11,
@@ -652,8 +682,8 @@
   "duration": "10 min",
   "plan_minutes": 10,
   "verified_on": "2026-12-03",
-  "id": "R045",
-  "order": 45
+  "id": "R047",
+  "order": 47
  },
  {
   "day": 11,
@@ -666,8 +696,8 @@
   "duration": "14 min",
   "plan_minutes": 14,
   "verified_on": "2026-12-03",
-  "id": "R046",
-  "order": 46
+  "id": "R048",
+  "order": 48
  },
  {
   "day": 12,
@@ -680,8 +710,8 @@
   "duration": "2h 20m",
   "plan_minutes": 140,
   "verified_on": "2026-12-03",
-  "id": "R047",
-  "order": 47
+  "id": "R049",
+  "order": 49
  },
  {
   "day": 12,
@@ -695,8 +725,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-03",
-  "id": "R048",
-  "order": 48
+  "id": "R050",
+  "order": 50
  },
  {
   "day": 12,
@@ -710,8 +740,8 @@
   "http_status": 200,
   "plan_minutes": 22,
   "verified_on": "2026-12-03",
-  "id": "R049",
-  "order": 49
+  "id": "R051",
+  "order": 51
  },
  {
   "day": 12,
@@ -725,8 +755,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-03",
-  "id": "R050",
-  "order": 50
+  "id": "R052",
+  "order": 52
  },
  {
   "day": 12,
@@ -740,8 +770,8 @@
   "http_status": 200,
   "plan_minutes": 12,
   "verified_on": "2026-12-03",
-  "id": "R051",
-  "order": 51
+  "id": "R053",
+  "order": 53
  },
  {
   "day": 13,
@@ -755,8 +785,8 @@
   "http_status": 200,
   "plan_minutes": 4,
   "verified_on": "2026-12-03",
-  "id": "R052",
-  "order": 52
+  "id": "R054",
+  "order": 54
  },
  {
   "day": 13,
@@ -769,8 +799,8 @@
   "duration": "1h 5m",
   "plan_minutes": 65,
   "verified_on": "2026-12-03",
-  "id": "R053",
-  "order": 53
+  "id": "R055",
+  "order": 55
  },
  {
   "day": 13,
@@ -784,8 +814,8 @@
   "http_status": 200,
   "plan_minutes": 13,
   "verified_on": "2026-12-03",
-  "id": "R054",
-  "order": 54
+  "id": "R056",
+  "order": 56
  },
  {
   "day": 14,
@@ -798,8 +828,8 @@
   "duration": "25 min",
   "plan_minutes": 25,
   "verified_on": "2026-12-03",
-  "id": "R055",
-  "order": 55
+  "id": "R057",
+  "order": 57
  },
  {
   "day": 14,
@@ -813,8 +843,8 @@
   "http_status": 200,
   "plan_minutes": 16,
   "verified_on": "2026-12-03",
-  "id": "R056",
-  "order": 56
+  "id": "R058",
+  "order": 58
  },
  {
   "day": 14,
@@ -828,8 +858,8 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-03",
-  "id": "R057",
-  "order": 57
+  "id": "R059",
+  "order": 59
  },
  {
   "day": 14,
@@ -843,8 +873,8 @@
   "http_status": 200,
   "plan_minutes": 35,
   "verified_on": "2026-12-03",
-  "id": "R058",
-  "order": 58
+  "id": "R060",
+  "order": 60
  },
  {
   "day": 15,
@@ -858,8 +888,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-03",
-  "id": "R059",
-  "order": 59
+  "id": "R061",
+  "order": 61
  },
  {
   "day": 15,
@@ -873,8 +903,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-03",
-  "id": "R060",
-  "order": 60
+  "id": "R062",
+  "order": 62
  },
  {
   "day": 15,
@@ -888,8 +918,8 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-03",
-  "id": "R061",
-  "order": 61
+  "id": "R063",
+  "order": 63
  },
  {
   "day": 15,
@@ -903,8 +933,8 @@
   "http_status": 200,
   "plan_minutes": 5,
   "verified_on": "2026-12-03",
-  "id": "R062",
-  "order": 62
+  "id": "R064",
+  "order": 64
  },
  {
   "day": 16,
@@ -917,8 +947,8 @@
   "duration": "2 min",
   "plan_minutes": 2,
   "verified_on": "2026-12-03",
-  "id": "R063",
-  "order": 63
+  "id": "R065",
+  "order": 65
  },
  {
   "day": 16,
@@ -932,8 +962,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R064",
-  "order": 64
+  "id": "R066",
+  "order": 66
  },
  {
   "day": 16,
@@ -947,8 +977,8 @@
   "http_status": 200,
   "plan_minutes": 25,
   "verified_on": "2026-12-03",
-  "id": "R065",
-  "order": 65
+  "id": "R067",
+  "order": 67
  },
  {
   "day": 16,
@@ -962,8 +992,8 @@
   "http_status": 200,
   "plan_minutes": 7,
   "verified_on": "2026-12-03",
-  "id": "R066",
-  "order": 66
+  "id": "R068",
+  "order": 68
  },
  {
   "day": 16,
@@ -977,8 +1007,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-03",
-  "id": "R067",
-  "order": 67
+  "id": "R069",
+  "order": 69
  },
  {
   "day": 18,
@@ -991,8 +1021,8 @@
   "duration": "1h 52m",
   "plan_minutes": 112,
   "verified_on": "2026-12-03",
-  "id": "R068",
-  "order": 68
+  "id": "R070",
+  "order": 70
  },
  {
   "day": 18,
@@ -1006,8 +1036,8 @@
   "http_status": 200,
   "plan_minutes": 26,
   "verified_on": "2026-12-03",
-  "id": "R069",
-  "order": 69
+  "id": "R071",
+  "order": 71
  },
  {
   "day": 19,
@@ -1021,8 +1051,8 @@
   "http_status": 200,
   "plan_minutes": 21,
   "verified_on": "2026-12-03",
-  "id": "R070",
-  "order": 70
+  "id": "R072",
+  "order": 72
  },
  {
   "day": 19,
@@ -1036,8 +1066,8 @@
   "http_status": 200,
   "plan_minutes": 125,
   "verified_on": "2026-12-03",
-  "id": "R071",
-  "order": 71
+  "id": "R073",
+  "order": 73
  },
  {
   "day": 20,
@@ -1051,8 +1081,8 @@
   "http_status": 200,
   "plan_minutes": 41,
   "verified_on": "2026-12-03",
-  "id": "R072",
-  "order": 72
+  "id": "R074",
+  "order": 74
  },
  {
   "day": 20,
@@ -1065,8 +1095,8 @@
   "duration": "part 1 of 2: 0:00:00 to 2:08:37 = 2h 9m",
   "plan_minutes": 129,
   "verified_on": "2026-12-03",
-  "id": "R073",
-  "order": 73
+  "id": "R075",
+  "order": 75
  },
  {
   "day": 21,
@@ -1080,8 +1110,8 @@
   "http_status": 200,
   "plan_minutes": 67,
   "verified_on": "2026-12-03",
-  "id": "R074",
-  "order": 74
+  "id": "R076",
+  "order": 76
  },
  {
   "day": 21,
@@ -1095,8 +1125,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R075",
-  "order": 75
+  "id": "R077",
+  "order": 77
  },
  {
   "day": 22,
@@ -1110,8 +1140,8 @@
   "http_status": 200,
   "plan_minutes": 30,
   "verified_on": "2026-12-03",
-  "id": "R076",
-  "order": 76
+  "id": "R078",
+  "order": 78
  },
  {
   "day": 25,
@@ -1125,8 +1155,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R077",
-  "order": 77
+  "id": "R079",
+  "order": 79
  },
  {
   "day": 25,
@@ -1139,8 +1169,8 @@
   "duration": "9 min",
   "plan_minutes": 9,
   "verified_on": "2026-12-03",
-  "id": "R078",
-  "order": 78
+  "id": "R080",
+  "order": 80
  },
  {
   "day": 25,
@@ -1154,8 +1184,8 @@
   "http_status": 200,
   "plan_minutes": 9,
   "verified_on": "2026-12-03",
-  "id": "R079",
-  "order": 79
+  "id": "R081",
+  "order": 81
  },
  {
   "day": 25,
@@ -1169,8 +1199,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-03",
-  "id": "R080",
-  "order": 80
+  "id": "R082",
+  "order": 82
  },
  {
   "day": 25,
@@ -1183,8 +1213,8 @@
   "duration": "part 2 of 2: 2:08:37 to end = 2h 12m",
   "plan_minutes": 132,
   "verified_on": "2026-12-03",
-  "id": "R081",
-  "order": 81
+  "id": "R083",
+  "order": 83
  },
  {
   "day": 26,
@@ -1198,8 +1228,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-03",
-  "id": "R082",
-  "order": 82
+  "id": "R084",
+  "order": 84
  },
  {
   "day": 26,
@@ -1213,8 +1243,8 @@
   "http_status": 200,
   "plan_minutes": 57,
   "verified_on": "2026-12-03",
-  "id": "R083",
-  "order": 83
+  "id": "R085",
+  "order": 85
  },
  {
   "day": 27,
@@ -1228,8 +1258,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-03",
-  "id": "R084",
-  "order": 84
+  "id": "R086",
+  "order": 86
  },
  {
   "day": 27,
@@ -1243,8 +1273,23 @@
   "http_status": 200,
   "plan_minutes": 118,
   "verified_on": "2026-12-03",
-  "id": "R085",
-  "order": 85
+  "id": "R087",
+  "order": 87
+ },
+ {
+  "day": 27,
+  "url": "https://code.claude.com/docs/en/mcp-quickstart",
+  "why": "Claude Code's MCP quickstart: add a local MCP server and call its tools. Today you connect it to your own ShipReady server and run an eval from it.",
+  "after_this_you_can": "Add your MCP server to Claude Code and call its tools.",
+  "type": "article",
+  "title": "Connect to MCP servers - Claude Code Docs",
+  "channel": "code.claude.com",
+  "duration": "~46 min read",
+  "http_status": 200,
+  "plan_minutes": 46,
+  "verified_on": "2026-12-03",
+  "id": "R088",
+  "order": 88
  },
  {
   "day": 28,
@@ -1258,8 +1303,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R086",
-  "order": 86
+  "id": "R089",
+  "order": 89
  },
  {
   "day": 29,
@@ -1273,8 +1318,8 @@
   "http_status": 200,
   "plan_minutes": 4,
   "verified_on": "2026-12-03",
-  "id": "R087",
-  "order": 87
+  "id": "R090",
+  "order": 90
  },
  {
   "day": 29,
@@ -1288,8 +1333,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R088",
-  "order": 88
+  "id": "R091",
+  "order": 91
  },
  {
   "day": 29,
@@ -1303,8 +1348,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R089",
-  "order": 89
+  "id": "R092",
+  "order": 92
  },
  {
   "day": 30,
@@ -1318,8 +1363,8 @@
   "http_status": 200,
   "plan_minutes": 21,
   "verified_on": "2026-12-03",
-  "id": "R090",
-  "order": 90
+  "id": "R093",
+  "order": 93
  },
  {
   "day": 30,
@@ -1333,8 +1378,8 @@
   "http_status": 200,
   "plan_minutes": 35,
   "verified_on": "2026-12-03",
-  "id": "R091",
-  "order": 91
+  "id": "R094",
+  "order": 94
  },
  {
   "day": 30,
@@ -1348,8 +1393,8 @@
   "http_status": 200,
   "plan_minutes": 28,
   "verified_on": "2026-12-03",
-  "id": "R092",
-  "order": 92
+  "id": "R095",
+  "order": 95
  },
  {
   "day": 30,
@@ -1363,8 +1408,8 @@
   "http_status": 200,
   "plan_minutes": 16,
   "verified_on": "2026-12-03",
-  "id": "R093",
-  "order": 93
+  "id": "R096",
+  "order": 96
  },
  {
   "day": 30,
@@ -1378,8 +1423,8 @@
   "http_status": 200,
   "plan_minutes": 9,
   "verified_on": "2026-12-03",
-  "id": "R094",
-  "order": 94
+  "id": "R097",
+  "order": 97
  },
  {
   "day": 30,
@@ -1392,8 +1437,8 @@
   "duration": "23 min",
   "plan_minutes": 23,
   "verified_on": "2026-12-03",
-  "id": "R095",
-  "order": 95
+  "id": "R098",
+  "order": 98
  },
  {
   "day": 30,
@@ -1407,8 +1452,8 @@
   "http_status": 200,
   "plan_minutes": 29,
   "verified_on": "2026-12-03",
-  "id": "R096",
-  "order": 96
+  "id": "R099",
+  "order": 99
  },
  {
   "day": 32,
@@ -1422,8 +1467,8 @@
   "http_status": 200,
   "plan_minutes": 22,
   "verified_on": "2026-12-03",
-  "id": "R097",
-  "order": 97
+  "id": "R100",
+  "order": 100
  },
  {
   "day": 32,
@@ -1437,8 +1482,8 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-03",
-  "id": "R098",
-  "order": 98
+  "id": "R101",
+  "order": 101
  },
  {
   "day": 33,
@@ -1452,8 +1497,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-03",
-  "id": "R099",
-  "order": 99
+  "id": "R102",
+  "order": 102
  },
  {
   "day": 34,
@@ -1467,8 +1512,8 @@
   "http_status": 200,
   "plan_minutes": 107,
   "verified_on": "2026-12-03",
-  "id": "R100",
-  "order": 100
+  "id": "R103",
+  "order": 103
  },
  {
   "day": 34,
@@ -1482,8 +1527,8 @@
   "http_status": 200,
   "plan_minutes": 18,
   "verified_on": "2026-12-03",
-  "id": "R101",
-  "order": 101
+  "id": "R104",
+  "order": 104
  },
  {
   "day": 35,
@@ -1497,8 +1542,8 @@
   "http_status": 200,
   "plan_minutes": 27,
   "verified_on": "2026-12-03",
-  "id": "R102",
-  "order": 102
+  "id": "R105",
+  "order": 105
  },
  {
   "day": 35,
@@ -1512,8 +1557,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-03",
-  "id": "R103",
-  "order": 103
+  "id": "R106",
+  "order": 106
  },
  {
   "day": 35,
@@ -1527,8 +1572,8 @@
   "http_status": 200,
   "plan_minutes": 15,
   "verified_on": "2026-12-03",
-  "id": "R104",
-  "order": 104
+  "id": "R107",
+  "order": 107
  },
  {
   "day": 36,
@@ -1542,8 +1587,8 @@
   "http_status": 200,
   "plan_minutes": 19,
   "verified_on": "2026-12-03",
-  "id": "R105",
-  "order": 105
+  "id": "R108",
+  "order": 108
  },
  {
   "day": 36,
@@ -1556,8 +1601,8 @@
   "duration": "part 1 of 2: 0:00:00 to 1:06:39 = 1h 7m",
   "plan_minutes": 67,
   "verified_on": "2026-12-03",
-  "id": "R106",
-  "order": 106
+  "id": "R109",
+  "order": 109
  },
  {
   "day": 37,
@@ -1570,8 +1615,8 @@
   "duration": "part 2 of 2: 1:06:39 to end = 1h 40m",
   "plan_minutes": 100,
   "verified_on": "2026-12-03",
-  "id": "R107",
-  "order": 107
+  "id": "R110",
+  "order": 110
  },
  {
   "day": 37,
@@ -1584,8 +1629,8 @@
   "duration": "32 min",
   "plan_minutes": 32,
   "verified_on": "2026-12-03",
-  "id": "R108",
-  "order": 108
+  "id": "R111",
+  "order": 111
  },
  {
   "day": 37,
@@ -1599,8 +1644,8 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-03",
-  "id": "R109",
-  "order": 109
+  "id": "R112",
+  "order": 112
  },
  {
   "day": 37,
@@ -1614,8 +1659,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-03",
-  "id": "R110",
-  "order": 110
+  "id": "R113",
+  "order": 113
  },
  {
   "day": 39,
@@ -1629,8 +1674,8 @@
   "http_status": 200,
   "plan_minutes": 41,
   "verified_on": "2026-12-03",
-  "id": "R111",
-  "order": 111
+  "id": "R114",
+  "order": 114
  },
  {
   "day": 39,
@@ -1644,8 +1689,8 @@
   "http_status": 200,
   "plan_minutes": 74,
   "verified_on": "2026-12-03",
-  "id": "R112",
-  "order": 112
+  "id": "R115",
+  "order": 115
  },
  {
   "day": 39,
@@ -1659,8 +1704,8 @@
   "http_status": 200,
   "plan_minutes": 13,
   "verified_on": "2026-12-03",
-  "id": "R113",
-  "order": 113
+  "id": "R116",
+  "order": 116
  },
  {
   "day": 40,
@@ -1673,8 +1718,8 @@
   "duration": "3h 31m",
   "plan_minutes": 211,
   "verified_on": "2026-12-03",
-  "id": "R114",
-  "order": 114
+  "id": "R117",
+  "order": 117
  },
  {
   "day": 40,
@@ -1688,8 +1733,8 @@
   "http_status": 200,
   "plan_minutes": 5,
   "verified_on": "2026-12-03",
-  "id": "R115",
-  "order": 115
+  "id": "R118",
+  "order": 118
  },
  {
   "day": 40,
@@ -1703,8 +1748,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-03",
-  "id": "R116",
-  "order": 116
+  "id": "R119",
+  "order": 119
  },
  {
   "day": 41,
@@ -1717,8 +1762,8 @@
   "duration": "30 min",
   "plan_minutes": 30,
   "verified_on": "2026-12-03",
-  "id": "R117",
-  "order": 117
+  "id": "R120",
+  "order": 120
  },
  {
   "day": 42,
@@ -1732,8 +1777,8 @@
   "http_status": 200,
   "plan_minutes": 4,
   "verified_on": "2026-12-03",
-  "id": "R118",
-  "order": 118
+  "id": "R121",
+  "order": 121
  },
  {
   "day": 42,
@@ -1746,8 +1791,8 @@
   "duration": "2h 5m",
   "plan_minutes": 125,
   "verified_on": "2026-12-03",
-  "id": "R119",
-  "order": 119
+  "id": "R122",
+  "order": 122
  },
  {
   "day": 43,
@@ -1761,8 +1806,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-03",
-  "id": "R120",
-  "order": 120
+  "id": "R123",
+  "order": 123
  },
  {
   "day": 43,
@@ -1776,8 +1821,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-03",
-  "id": "R121",
-  "order": 121
+  "id": "R124",
+  "order": 124
  },
  {
   "day": 44,
@@ -1791,8 +1836,8 @@
   "http_status": 200,
   "plan_minutes": 18,
   "verified_on": "2026-12-03",
-  "id": "R122",
-  "order": 122
+  "id": "R125",
+  "order": 125
  },
  {
   "day": 44,
@@ -1806,7 +1851,7 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-03",
-  "id": "R123",
-  "order": 123
+  "id": "R126",
+  "order": 126
  }
 ]

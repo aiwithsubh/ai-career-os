@@ -60,7 +60,7 @@ def plan_day(day, learn):
             (build, "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"),
             (60, "Lunch / walk"),
             (75, "JOB HUNT: applications + referral outreach"),
-            (60, "SHIP: lint + tests, CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"),
+            (60, "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"),
         ]
         build_label = f"BUILD - {label(build)}"
         start = 7 * 60
@@ -103,7 +103,7 @@ def plan_day(day, learn):
         build = 240
         blocks = [
             (learn, "LEARN: the setup guides for today, in order"),
-            (build, "SETUP: tools, Exercism (hello-world), free accounts and keys, Docker, workspace"),
+            (build, "SETUP: tools, Exercism (hello-world), free accounts and keys, Docker, Claude Code, workspace"),
             (60, "Lunch / walk"),
             (45, "JOB HUNT: create the application tracker and add 10 target companies"),
             (30, "Write learning-log/day-00.md; answer the 'Explain it' questions"),

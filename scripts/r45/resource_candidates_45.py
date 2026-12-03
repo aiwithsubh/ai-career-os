@@ -383,6 +383,17 @@ CANDIDATES = [
      "How to prove a request really came from Slack (signing secret + timestamp). Security reviewers will ask.",
      "Verify Slack request signatures and reject replays."),
 
+    # ---- Claude Code (Claude Pro, already paid): a coding agent for reviews, explanations and as an MCP client ----
+    (0, "https://code.claude.com/docs/en/quickstart",
+     "Claude Code's official quickstart: install, sign in with your Claude Pro account, first session. Included in Pro, so no API key or extra cost.",
+     "Start Claude Code in your project and ask it about your code."),
+    (9, "https://code.claude.com/docs/en/common-workflows",
+     "Claude Code's common workflows: understand a codebase, review changes, fix bugs, plan before building. After a week of AI reviews, this makes them sharper. 'Using coding agents' is one of the four skills in Andrew Ng's AI Engineering Skills Map and appears in 18% of AI Engineer posts.",
+     "Run a structured review of your own diff and ask for a plan before you build."),
+    (27, "https://code.claude.com/docs/en/mcp-quickstart",
+     "Claude Code's MCP quickstart: add a local MCP server and call its tools. Today you connect it to your own ShipReady server and run an eval from it.",
+     "Add your MCP server to Claude Code and call its tools."),
+
 ]
 
 # ---- Added 2026-12-01: lengths for resources whose page states none (shown and counted as given) ----

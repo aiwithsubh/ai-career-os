@@ -20,7 +20,7 @@
    ],
    [
     "16:00-17:30",
-    "Gym + meals"
+    "Gym + meals on Mon, Tue, Thu, Fri; EXTRA LEARNING on the other days"
    ],
    [
     "17:30-18:00",
@@ -70,7 +70,7 @@
    ],
    [
     "16:00-17:30",
-    "Gym + meals"
+    "EXTRA LEARNING (no gym on depth days: that week's gym moves to Wednesday)"
    ],
    [
     "17:30-18:00",
@@ -82,7 +82,7 @@
    ],
    [
     "19:00-21:00",
-    "LIVE DRILL: timer on, no AI, no notes (1-2 h); compare with your real code"
+    "LIVE DRILL (2 h in one go): timer on, no AI, no notes; compare with your real code"
    ],
    [
     "21:00-21:45",
@@ -120,7 +120,7 @@
    ],
    [
     "16:00-17:30",
-    "Gym + meals"
+    "Optional extra learning or rest (no gym on Sundays)"
    ],
    [
     "17:30-18:00",
@@ -472,7 +472,7 @@
     "build_minutes": 180,
     "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
     "build_label": "BUILD - 3h",
-    "total_label": "9h 30m",
+    "total_label": "11h",
     "learn_exact_label": "3h 25m"
    },
    "schedule": [
@@ -497,16 +497,16 @@
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:00-16:00",
+     "15:00-16:30",
+     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
+    ],
+    [
+     "16:30-17:30",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "16:00-17:30",
-     "Gym + meals"
-    ],
-    [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
@@ -587,7 +587,7 @@
     ],
     [
      "16:00-17:30",
-     "Gym + meals"
+     "Optional: extra learning on the week's shaky topics, or rest (no gym on Sundays)"
     ],
     [
      "17:30-18:00",
@@ -830,10 +830,10 @@
    ],
    "times": {
     "learn_minutes": 345,
-    "build_minutes": 45,
+    "build_minutes": 120,
     "learn_label": "LEARN (IN THIS ORDER) - 5h 45m",
-    "build_label": "BUILD (live drill, no AI) - 45 min",
-    "total_label": "9h 30m",
+    "build_label": "BUILD (live drill, no AI) - 2h",
+    "total_label": "11h",
     "learn_exact_label": "5h 37m"
    },
    "schedule": [
@@ -847,35 +847,31 @@
     ],
     [
      "10:30-13:00",
-     "LEARN (part 1 of 3): today's resources, slowly; pause and type out every example"
+     "LEARN (part 1 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-16:00",
-     "LEARN (part 2 of 3): today's resources, slowly; pause and type out every example"
+     "14:00-17:15",
+     "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "16:00-17:30",
-     "Gym + meals"
+     "17:15-17:30",
+     "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the examples, and rehearse the drill task in your head"
     ],
     [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
      "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
     ],
     [
-     "19:00-20:15",
-     "LEARN (part 3 of 3): today's resources, slowly; pause and type out every example"
-    ],
-    [
-     "20:15-21:00",
-     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+     "19:00-21:00",
+     "LIVE DRILL (2 h in one go): timer on, no AI, no notes; then compare with your real code and list the gaps"
     ],
     [
      "21:00-21:45",
@@ -1123,7 +1119,7 @@
     "build_minutes": 300,
     "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
     "build_label": "BUILD - 5h",
-    "total_label": "9h 30m",
+    "total_label": "11h",
     "learn_exact_label": "1h 17m"
    },
    "schedule": [
@@ -1141,23 +1137,23 @@
     ],
     [
      "12:00-13:00",
-     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 1 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-16:00",
-     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "14:00-14:30",
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 2 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
-     "16:00-17:30",
-     "Gym + meals"
+     "14:30-17:30",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
@@ -1165,7 +1161,7 @@
     ],
     [
      "19:00-21:00",
-     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "21:00-21:45",
@@ -1238,7 +1234,7 @@
     ],
     [
      "16:00-17:30",
-     "Gym + meals"
+     "Optional: extra learning on the week's shaky topics, or rest (no gym on Sundays)"
     ],
     [
      "17:30-18:00",
@@ -1388,7 +1384,7 @@
     "build_minutes": 120,
     "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
     "build_label": "BUILD (live drill, no AI) - 2h",
-    "total_label": "8h 30m",
+    "total_label": "11h",
     "learn_exact_label": "3h 22m"
    },
    "schedule": [
@@ -1413,28 +1409,20 @@
      "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "15:00-16:00",
-     "LIVE DRILL (part 1 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
-    ],
-    [
-     "16:00-17:30",
-     "Gym + meals"
+     "15:00-17:30",
+     "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the examples, and rehearse the drill task in your head"
     ],
     [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
      "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
     ],
     [
-     "19:00-20:00",
-     "LIVE DRILL (part 2 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
-    ],
-    [
-     "20:00-21:00",
-     "BUFFER: catch up on anything unfinished, or stop early"
+     "19:00-21:00",
+     "LIVE DRILL (2 h in one go): timer on, no AI, no notes; then compare with your real code and list the gaps"
     ],
     [
      "21:00-21:45",
@@ -1780,7 +1768,7 @@
     "build_minutes": 330,
     "learn_label": "LEARN (IN THIS ORDER) - 1h",
     "build_label": "BUILD - 5h 30m",
-    "total_label": "9h 30m",
+    "total_label": "11h",
     "learn_exact_label": "47 min"
    },
    "schedule": [
@@ -1798,23 +1786,19 @@
     ],
     [
      "11:30-13:00",
-     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-16:00",
-     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
-    ],
-    [
-     "16:00-17:30",
-     "Gym + meals"
+     "14:00-17:30",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
@@ -1822,7 +1806,7 @@
     ],
     [
      "19:00-21:00",
-     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "21:00-21:45",
@@ -1896,7 +1880,7 @@
     ],
     [
      "16:00-17:30",
-     "Gym + meals"
+     "Optional: extra learning on the week's shaky topics, or rest (no gym on Sundays)"
     ],
     [
      "17:30-18:00",
@@ -1948,7 +1932,7 @@
     "build_minutes": 120,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
     "build_label": "BUILD (live drill, no AI) - 2h",
-    "total_label": "7h 30m",
+    "total_label": "11h",
     "learn_exact_label": "2h 18m"
    },
    "schedule": [
@@ -1969,20 +1953,20 @@
      "Lunch + break"
     ],
     [
-     "14:00-16:00",
-     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
-    ],
-    [
-     "16:00-17:30",
-     "Gym + meals"
+     "14:00-17:30",
+     "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the examples, and rehearse the drill task in your head"
     ],
     [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
      "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "LIVE DRILL (2 h in one go): timer on, no AI, no notes; then compare with your real code and list the gaps"
     ],
     [
      "21:00-21:45",
@@ -2337,7 +2321,15 @@
      "Explain today's one question out loud; 5 lines in the learning log"
     ],
     [
-     "12:15-23:30",
+     "12:15-16:00",
+     "The rest of the day is yours"
+    ],
+    [
+     "16:00-17:30",
+     "Gym (a holiday, so optional)"
+    ],
+    [
+     "17:30-23:30",
      "The rest of the day is yours"
     ]
    ]
@@ -2376,7 +2368,7 @@
     "build_minutes": 390,
     "learn_label": "LEARN - no new lessons today",
     "build_label": "BUILD - 6h 30m",
-    "total_label": "9h 30m",
+    "total_label": "11h",
     "learn_exact_label": ""
    },
    "schedule": [
@@ -2389,7 +2381,11 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-13:00",
+     "10:30-12:00",
+     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
+    ],
+    [
+     "12:00-13:00",
      "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -2397,16 +2393,12 @@
      "Lunch + break"
     ],
     [
-     "14:00-16:00",
+     "14:00-17:30",
      "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "16:00-17:30",
-     "Gym + meals"
-    ],
-    [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
@@ -2489,7 +2481,7 @@
     ],
     [
      "16:00-17:30",
-     "Gym + meals"
+     "Optional: extra learning on the week's shaky topics, or rest (no gym on Sundays)"
     ],
     [
      "17:30-18:00",
@@ -2739,7 +2731,7 @@
     "build_minutes": 210,
     "learn_label": "LEARN (IN THIS ORDER) - 3h",
     "build_label": "BUILD - 3h 30m",
-    "total_label": "9h 30m",
+    "total_label": "11h",
     "learn_exact_label": "2h 55m"
    },
    "schedule": [
@@ -2765,15 +2757,15 @@
     ],
     [
      "14:30-16:00",
-     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
      "16:00-17:30",
-     "Gym + meals"
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
@@ -2851,7 +2843,15 @@
      "Explain today's one question out loud; 5 lines in the learning log"
     ],
     [
-     "12:00-23:30",
+     "12:00-16:00",
+     "The rest of the day is yours"
+    ],
+    [
+     "16:00-17:30",
+     "Gym (a holiday, so optional)"
+    ],
+    [
+     "17:30-23:30",
      "The rest of the day is yours"
     ]
    ]
@@ -2906,7 +2906,15 @@
      "Explain today's one question out loud; 5 lines in the learning log"
     ],
     [
-     "12:00-23:30",
+     "12:00-16:00",
+     "The rest of the day is yours"
+    ],
+    [
+     "16:00-17:30",
+     "Gym (a holiday, so optional)"
+    ],
+    [
+     "17:30-23:30",
      "The rest of the day is yours"
     ]
    ]
@@ -2941,7 +2949,7 @@
     "build_minutes": 120,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 45m",
     "build_label": "BUILD (live drill, no AI) - 2h",
-    "total_label": "7h 45m",
+    "total_label": "11h",
     "learn_exact_label": "2h 41m"
    },
    "schedule": [
@@ -2966,28 +2974,20 @@
      "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "14:15-16:00",
-     "LIVE DRILL (part 1 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
-    ],
-    [
-     "16:00-17:30",
-     "Gym + meals"
+     "14:15-17:30",
+     "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the examples, and rehearse the drill task in your head"
     ],
     [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
      "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
     ],
     [
-     "19:00-19:15",
-     "LIVE DRILL (part 2 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
-    ],
-    [
-     "19:15-21:00",
-     "BUFFER: catch up on anything unfinished, or stop early"
+     "19:00-21:00",
+     "LIVE DRILL (2 h in one go): timer on, no AI, no notes; then compare with your real code and list the gaps"
     ],
     [
      "21:00-21:45",
@@ -3061,7 +3061,7 @@
     ],
     [
      "16:00-17:30",
-     "Gym + meals"
+     "Optional: extra learning on the week's shaky topics, or rest (no gym on Sundays)"
     ],
     [
      "17:30-18:00",
@@ -3230,7 +3230,15 @@
      "Explain today's one question out loud; 5 lines in the learning log"
     ],
     [
-     "12:00-23:30",
+     "12:00-16:00",
+     "The rest of the day is yours"
+    ],
+    [
+     "16:00-17:30",
+     "Gym (a holiday, so optional)"
+    ],
+    [
+     "17:30-23:30",
      "The rest of the day is yours"
     ]
    ]
@@ -3269,7 +3277,7 @@
     "build_minutes": 255,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 15m",
     "build_label": "BUILD - 4h 15m",
-    "total_label": "9h 30m",
+    "total_label": "11h",
     "learn_exact_label": "2h 5m"
    },
    "schedule": [
@@ -3287,23 +3295,23 @@
     ],
     [
      "12:45-13:00",
-     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 1 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-16:00",
-     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "14:00-15:15",
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 2 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
-     "16:00-17:30",
-     "Gym + meals"
+     "15:15-17:30",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
@@ -3311,7 +3319,7 @@
     ],
     [
      "19:00-21:00",
-     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "21:00-21:45",
@@ -3557,7 +3565,7 @@
     "build_minutes": 225,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 45m",
     "build_label": "BUILD - 3h 45m",
-    "total_label": "9h 30m",
+    "total_label": "11h",
     "learn_exact_label": "2h 39m"
    },
    "schedule": [
@@ -3582,16 +3590,16 @@
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "14:15-16:00",
+     "14:15-15:45",
+     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
+    ],
+    [
+     "15:45-17:30",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "16:00-17:30",
-     "Gym + meals"
-    ],
-    [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
@@ -3673,7 +3681,7 @@
     ],
     [
      "16:00-17:30",
-     "Gym + meals"
+     "Optional: extra learning on the week's shaky topics, or rest (no gym on Sundays)"
     ],
     [
      "17:30-18:00",
@@ -3820,7 +3828,7 @@
     "build_minutes": 120,
     "learn_label": "LEARN (IN THIS ORDER) - 3h 45m",
     "build_label": "BUILD (live drill, no AI) - 2h",
-    "total_label": "8h 45m",
+    "total_label": "11h",
     "learn_exact_label": "3h 39m"
    },
    "schedule": [
@@ -3845,28 +3853,20 @@
      "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "15:15-16:00",
-     "LIVE DRILL (part 1 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
-    ],
-    [
-     "16:00-17:30",
-     "Gym + meals"
+     "15:15-17:30",
+     "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the examples, and rehearse the drill task in your head"
     ],
     [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
      "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
     ],
     [
-     "19:00-20:15",
-     "LIVE DRILL (part 2 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
-    ],
-    [
-     "20:15-21:00",
-     "BUFFER: catch up on anything unfinished, or stop early"
+     "19:00-21:00",
+     "LIVE DRILL (2 h in one go): timer on, no AI, no notes; then compare with your real code and list the gaps"
     ],
     [
      "21:00-21:45",
@@ -4208,7 +4208,7 @@
     "build_minutes": 360,
     "learn_label": "LEARN (IN THIS ORDER) - 30 min",
     "build_label": "BUILD - 6h",
-    "total_label": "9h 30m",
+    "total_label": "11h",
     "learn_exact_label": "26 min"
    },
    "schedule": [
@@ -4225,7 +4225,11 @@
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "11:00-13:00",
+     "11:00-12:30",
+     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
+    ],
+    [
+     "12:30-13:00",
      "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -4233,16 +4237,12 @@
      "Lunch + break"
     ],
     [
-     "14:00-16:00",
+     "14:00-17:30",
      "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "16:00-17:30",
-     "Gym + meals"
-    ],
-    [
      "17:30-18:00",
-     "Rest"
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
@@ -4325,7 +4325,7 @@
     ],
     [
      "16:00-17:30",
-     "Gym + meals"
+     "Break: rest before the evening mock-loop round (no gym on Sundays)"
     ],
     [
      "17:30-18:00",

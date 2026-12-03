@@ -3,7 +3,7 @@ plan_day_times_45.py — (45-day roadmap) LEARN and BUILD times per day, and a t
 user's own daily schedule (from 4 Dec 2026):
 
   02:00-09:00 sleep · 09:00-10:00 breakfast · 10:00-13:00 learn + build · 13:00-14:00 lunch
-  14:00-16:00 learn + build · 16:00-17:30 gym + meals · 17:30-18:00 rest · 18:00-19:00 LinkedIn/X + job connects
+  14:00-16:00 learn + build · 16:00-17:30 gym (Mon, Tue, Thu, Fri; on a depth day it moves to that week's Wednesday) or extra learning · 17:30-18:00 rest · 18:00-19:00 LinkedIn/X + job connects
   19:00-21:00 learn + build · 21:00-21:45 dinner · 21:45-23:15 ship + job applications · 23:15-23:30 break
   23:30-02:00 own work (outside this plan)
 
@@ -33,6 +33,31 @@ WORK_MINUTES = sum(end - start for start, end in WORK_BLOCKS)
 OWN_TIME = "Your own work (outside this plan)"
 
 
+GYM_WEEKDAYS = {0, 1, 3, 4}  # Mon, Tue, Thu, Fri
+EXTRA_LEARNING = ("EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, "
+                  "answer one extra 'Explain it' question, or read ahead for tomorrow")
+
+
+def gym_dates(curriculum):
+    """Gym 4 times a week on Mon, Tue, Thu and Fri. A depth day keeps its 16:00 slot for study, so that week's
+    gym moves to Wednesday (or Saturday if Wednesday is taken)."""
+    from datetime import date, timedelta
+    start = date.fromisoformat(curriculum["start_date"])  # the date of Day 1
+    by_date = {start + timedelta(days=d["day"] - 1): d for d in curriculum["days"]}
+    gym = set()
+    for when, d in by_date.items():
+        if when.weekday() in GYM_WEEKDAYS and d["type"] != "depth":
+            gym.add(when)
+    for when, d in by_date.items():
+        if when.weekday() in GYM_WEEKDAYS and d["type"] == "depth":
+            monday = when - timedelta(days=when.weekday())
+            for swap in (monday + timedelta(days=2), monday + timedelta(days=5)):  # Wednesday, then Saturday
+                if swap in by_date and swap not in gym and by_date[swap]["type"] in ("build", "light"):
+                    gym.add(swap)
+                    break
+    return {by_date[when]["day"] for when in gym}
+
+
 def round_up_15(minutes):
     return math.ceil(minutes / 15) * 15
 
@@ -54,23 +79,27 @@ def span(start, end):
     return f"{clock(start)}-{clock(end)}"
 
 
-def fill_work_blocks(tasks):
-    """Lay tasks [(minutes, text)] into the three learn + build blocks, splitting a task across blocks if needed.
+NO_GYM_BLOCKS = [(10 * 60, 13 * 60), (14 * 60, 17 * 60 + 30), (19 * 60, 21 * 60)]  # 16:00-17:30 becomes study
+
+
+def fill_work_blocks(tasks, blocks=WORK_BLOCKS):
+    """Lay tasks [(minutes, text)] into the learn + build blocks, splitting a task across blocks if needed.
     Returns {block_start: [(start, end, text), ...]}."""
-    assert sum(m for m, _ in tasks) <= WORK_MINUTES, f"{sum(m for m, _ in tasks)} min do not fit in {WORK_MINUTES}"
-    placed = {start: [] for start, _ in WORK_BLOCKS}
+    capacity = sum(end - start for start, end in blocks)
+    assert sum(m for m, _ in tasks) <= capacity, f"{sum(m for m, _ in tasks)} min do not fit in {capacity}"
+    placed = {start: [] for start, _ in blocks}
     pieces = []  # (task index, start, end, block)
-    block, now = 0, WORK_BLOCKS[0][0]
+    block, now = 0, blocks[0][0]
     for index, (minutes, text) in enumerate(tasks):
         left = minutes
         while left > 0:
-            start, end = WORK_BLOCKS[block]
+            start, end = blocks[block]
             if now >= end:
                 block += 1
-                now = WORK_BLOCKS[block][0]
+                now = blocks[block][0]
                 continue
             take = min(left, end - now)
-            pieces.append((index, now, now + take, WORK_BLOCKS[block][0]))
+            pieces.append((index, now, now + take, blocks[block][0]))
             now += take
             left -= take
     counts = {}
@@ -85,20 +114,27 @@ def fill_work_blocks(tasks):
             text = f"{name} (part {seen[index]} of {counts[index]}):{rest}"
         placed[block_start].append((start, end, text))
     # whatever is left of the 7 hours is buffer time
-    last_block_start, last_block_end = WORK_BLOCKS[block]
+    last_block_start, last_block_end = blocks[block]
     if now < last_block_end:
         placed[last_block_start].append((now, last_block_end, "BUFFER: catch up on anything unfinished, or stop early"))
     return placed
 
 
-def weekday_timetable(tasks, content_text, evening_text):
-    work = fill_work_blocks(tasks)
+def weekday_timetable(tasks, content_text, evening_text, gym, extra_text=EXTRA_LEARNING, slot_text="Gym + meals"):
+    """On gym days 16:00-17:30 is gym + meals. On other days 14:00-17:30 is one study block and the extra
+    90 minutes go right after today's LEARN (go deeper first, then build or drill without a break)."""
+    if not gym:
+        at = next((i + 1 for i, (_, text) in enumerate(tasks) if text.startswith("LEARN")), 1)
+        tasks = tasks[:at] + [(90, extra_text)] + tasks[at:]
+    blocks = WORK_BLOCKS if gym else NO_GYM_BLOCKS
+    work = fill_work_blocks(tasks, blocks)
     rows = [(9 * 60, 10 * 60, "Breakfast + fresh-up")]
     rows += work[10 * 60]
     rows.append((13 * 60, 14 * 60, "Lunch + break"))
     rows += work[14 * 60]
-    rows += [(16 * 60, 17 * 60 + 30, "Gym + meals"), (17 * 60 + 30, 18 * 60, "Rest"),
-             (18 * 60, 19 * 60, content_text)]
+    if gym:
+        rows.append((16 * 60, 17 * 60 + 30, slot_text))
+    rows += [(17 * 60 + 30, 18 * 60, "Rest" if gym else "Rest + a snack"), (18 * 60, 19 * 60, content_text)]
     rows += work[19 * 60]
     rows += [(21 * 60, 21 * 60 + 45, "Dinner + break"), (21 * 60 + 45, 23 * 60 + 15, evening_text),
              (23 * 60 + 15, 23 * 60 + 30, "Break"), (23 * 60 + 30, 26 * 60, OWN_TIME)]
@@ -108,7 +144,7 @@ def weekday_timetable(tasks, content_text, evening_text):
 CONTENT = "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
 
 
-def plan_day(day, learn):
+def plan_day(day, learn, gym):
     kind = day["type"]
     work_minutes = 0
     if kind == "build":
@@ -120,27 +156,43 @@ def plan_day(day, learn):
         evening = ("SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); "
                    "CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. "
                    "Then JOB APPLICATIONS (30 min)")
-        schedule = weekday_timetable([t for t in tasks if t[0] > 0], CONTENT, evening)
+        schedule = weekday_timetable([t for t in tasks if t[0] > 0], CONTENT, evening, gym)
         build_label = f"BUILD - {label(build)}"
-        work_minutes = WORK_MINUTES + 60 + 90
+        work_minutes = WORK_MINUTES + 60 + 90 + (0 if gym else 90)
     elif kind == "depth":
-        build = min(120, WORK_MINUTES - 30 - learn)  # long-lesson depth days get a shorter drill
-        assert build >= 45, f"Day {day['day']}: drill would be {build} min"
+        # The timed drill gets 19:00-21:00 to itself; lessons fill the morning and afternoon, and any afternoon
+        # time left over is extra learning. Depth days never have gym (that week's gym moves to Wednesday).
+        day_blocks = (WORK_BLOCKS if gym else NO_GYM_BLOCKS)[:2]
+        before_evening = sum(end - start for start, end in day_blocks)
+        assert 30 + learn <= before_evening, f"Day {day['day']}: lessons run into the drill block"
+        build = 120
+        extra = before_evening - 30 - learn
         tasks = [(30, "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"),
-                 (learn, "LEARN: today's resources, slowly; pause and type out every example"),
-                 (build, "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps")]
-        evening = ("EXPLAIN (60 min): answer today's questions out loud (record yourself), write the learning log, "
-                   "mark shaky answers. Then JOB APPLICATIONS (30 min)")
-        schedule = weekday_timetable([t for t in tasks if t[0] > 0], CONTENT, evening)
+                 (learn, "LEARN: today's resources, slowly; pause and type out every example")]
+        if extra:
+            tasks.append((extra, "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the "
+                                 "examples, and rehearse the drill task in your head"))
+        work = fill_work_blocks([t for t in tasks if t[0] > 0], day_blocks)
+        rows = [(9 * 60, 10 * 60, "Breakfast + fresh-up")] + work[10 * 60] + [(13 * 60, 14 * 60, "Lunch + break")] + work[14 * 60]
+        if gym:
+            rows.append((16 * 60, 17 * 60 + 30, "Gym + meals"))
+        rows += [(17 * 60 + 30, 18 * 60, "Rest" if gym else "Rest + a snack"), (18 * 60, 19 * 60, CONTENT),
+                 (19 * 60, 21 * 60, "LIVE DRILL (2 h in one go): timer on, no AI, no notes; then compare with your real code and list the gaps"),
+                 (21 * 60, 21 * 60 + 45, "Dinner + break"),
+                 (21 * 60 + 45, 23 * 60 + 15, "EXPLAIN (60 min): answer today's questions out loud (record yourself), write the "
+                                             "learning log, mark shaky answers. Then JOB APPLICATIONS (30 min)"),
+                 (23 * 60 + 15, 23 * 60 + 30, "Break"), (23 * 60 + 30, 26 * 60, OWN_TIME)]
+        schedule = [[span(a, b), t] for a, b, t in rows]
         build_label = f"BUILD (live drill, no AI) - {label(build)}"
-        work_minutes = 30 + learn + build + 60 + 90
+        work_minutes = before_evening + build + 60 + 90
     elif kind == "review" and day["day"] == 45:
         build = 345  # release + FDE simulation + mock loop
         tasks = [(90, "RELEASE v1.1.0: changelog, tag, GitHub release with notes + 60-second demo, close the milestone"),
                  (120, "FDE SIMULATION: record it; a 30-min discovery call with a friend as the customer, then adapt ShipReady to their 10 docs and write a one-page pilot plan"),
                  (135, "MOCK LOOP: 45-min Python live-coding (no AI), 45-min system design, 30-min project deep-dive, 15-min behavioural")]
         schedule = weekday_timetable(tasks, "LINKEDIN / X: post the v1.1.0 release (demo + link)",
-                                     "JOB HUNT (45 min): weekly pipeline review + follow-ups. Then resume + LinkedIn updated with v1.1.0 numbers (30 min); learning log")
+                                     "JOB HUNT (45 min): weekly pipeline review + follow-ups. Then resume + LinkedIn updated with v1.1.0 numbers (30 min); learning log",
+                                     True, slot_text="Break: rest before the evening mock-loop round (no gym on Sundays)")
         build_label = f"BUILD - {label(build)} (release 1h 30m + FDE simulation 2h + mock loop 2h 15m)"
         work_minutes = 345 + 60 + 75
     elif kind == "review":
@@ -151,7 +203,8 @@ def plan_day(day, learn):
                 (13 * 60, 14 * 60, "Lunch + break"),
                 (14 * 60, 15 * 60, "RELEASE (part 2 of 2): GitHub release with notes + 60-second demo, close the milestone"),
                 (15 * 60, 16 * 60, "Free"),
-                (16 * 60, 17 * 60 + 30, "Gym + meals"), (17 * 60 + 30, 18 * 60, "Rest"),
+                (16 * 60, 17 * 60 + 30, "Optional: extra learning on the week's shaky topics, or rest (no gym on Sundays)"),
+                (17 * 60 + 30, 18 * 60, "Rest"),
                 (18 * 60, 19 * 60, "LINKEDIN / X: this week's release (demo + link)"),
                 (19 * 60, 20 * 60, "JOB HUNT: weekly pipeline review + follow-ups"),
                 (20 * 60, 23 * 60 + 30, "Free evening (dinner at 21:00): Sunday is lighter"),
@@ -166,7 +219,8 @@ def plan_day(day, learn):
                  (45, "JOB HUNT: create the application tracker and add 10 target companies"),
                  (30, "Write learning-log/day-00.md; answer the 'Explain it' questions")]
         schedule = weekday_timetable(tasks, "LINKEDIN / X: announce your 45-day public build (20 min), then connection messages (40 min)",
-                                     "Check every tool runs (uv, git, gh, docker, exercism, claude); finish anything left from setup")
+                                     "Check every tool runs (uv, git, gh, docker, exercism, claude); finish anything left from setup",
+                                     gym, "SETUP (continued) or extra learning: anything left from today's setup")
         build_label = f"BUILD (setup) - {label(build)}"
         work_minutes = learn + build + 75 + 60
     elif kind == "light":
@@ -182,7 +236,11 @@ def plan_day(day, learn):
         for minutes, text in blocks:
             rows.append((now, now + minutes, text))
             now += minutes
-        rows.append((now, 23 * 60 + 30, "The rest of the day is yours"))
+        if gym:
+            rows += [(now, 16 * 60, "The rest of the day is yours"), (16 * 60, 17 * 60 + 30, "Gym (a holiday, so optional)"),
+                     (17 * 60 + 30, 23 * 60 + 30, "The rest of the day is yours")]
+        else:
+            rows.append((now, 23 * 60 + 30, "The rest of the day is yours"))
         schedule = [[span(s, e), t] for s, e, t in rows]
         build_label = f"BUILD (light) - {label(build)}"
         work_minutes = total
@@ -206,7 +264,7 @@ TEMPLATES = {
                 ["10:00-13:00", "PLAN + EXERCISM (30 min), then LEARN: today's resources in order"],
                 ["13:00-14:00", "Lunch + break"],
                 ["14:00-16:00", "LEARN (if any left), then BUILD: today's feature on a branch, with a test"],
-                ["16:00-17:30", "Gym + meals"], ["17:30-18:00", "Rest"],
+                ["16:00-17:30", "Gym + meals on Mon, Tue, Thu, Fri; EXTRA LEARNING on the other days"], ["17:30-18:00", "Rest"],
                 ["18:00-19:00", CONTENT],
                 ["19:00-21:00", "BUILD: finish today's feature; any time left is buffer"],
                 ["21:00-21:45", "Dinner + break"],
@@ -216,16 +274,16 @@ TEMPLATES = {
               ["10:00-13:00", "PLAN + EXERCISM (30 min), then LEARN slowly: type out every example"],
               ["13:00-14:00", "Lunch + break"],
               ["14:00-16:00", "LEARN (continued)"],
-              ["16:00-17:30", "Gym + meals"], ["17:30-18:00", "Rest"],
+              ["16:00-17:30", "EXTRA LEARNING (no gym on depth days: that week's gym moves to Wednesday)"], ["17:30-18:00", "Rest"],
               ["18:00-19:00", CONTENT],
-              ["19:00-21:00", "LIVE DRILL: timer on, no AI, no notes (1-2 h); compare with your real code"],
+              ["19:00-21:00", "LIVE DRILL (2 h in one go): timer on, no AI, no notes; compare with your real code"],
               ["21:00-21:45", "Dinner + break"],
               ["21:45-23:15", "EXPLAIN (60 min, out loud, recorded), then JOB APPLICATIONS (30 min)"],
               ["23:15-23:30", "Break"], ["23:30-02:00", OWN_TIME]],
     "sunday": [["09:00-10:00", "Breakfast + fresh-up"],
                ["10:00-12:00", "BUFFER: finish or carry over the week's open feature; fix bugs"],
                ["12:00-15:00", "RELEASE (2 h, around lunch at 13:00): changelog, tag, GitHub release + demo"],
-               ["15:00-16:00", "Free"], ["16:00-17:30", "Gym + meals"], ["17:30-18:00", "Rest"],
+               ["15:00-16:00", "Free"], ["16:00-17:30", "Optional extra learning or rest (no gym on Sundays)"], ["17:30-18:00", "Rest"],
                ["18:00-19:00", "LINKEDIN / X: this week's release"],
                ["19:00-20:00", "JOB HUNT: weekly pipeline review + follow-ups"],
                ["20:00-23:30", "Free evening: Sunday is lighter"], ["23:30-02:00", OWN_TIME]],
@@ -252,14 +310,15 @@ def main():
     for resource in resources:
         learn_by_day[resource["day"]] = learn_by_day.get(resource["day"], 0) + resource["plan_minutes"]
 
+    gym = gym_dates(curriculum)
     for day in curriculum["days"]:
         exact = learn_by_day.get(day["day"], 0)
         learn = round_up_15(exact)
-        plan_day(day, learn)
+        plan_day(day, learn, day["day"] in gym)
         day["times"]["learn_exact_label"] = label(exact) if exact else ""
         times = day["times"]
         print(f"Day {day['day']:2d} {day['type']:6s} {times['learn_label']:34s} | "
-              f"{times['build_label']:42s} | plan work {times['total_label']}")
+              f"{times['build_label']:42s} | plan work {times['total_label']:7s} | {'gym' if day['day'] in gym else ''}")
 
     curriculum["schedules"] = TEMPLATES
     CURRICULUM_FILE.write_text(json.dumps(curriculum, indent=1, ensure_ascii=False) + "\n")

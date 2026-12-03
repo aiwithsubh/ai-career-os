@@ -3,112 +3,208 @@
  "schedules": {
   "weekday": [
    [
-    "07:00-07:30",
-    "Plan: open today's issue, re-read yesterday's learning-log, today's Exercism exercise (15–20 min, no AI)"
+    "09:00-10:00",
+    "Breakfast + fresh-up"
    ],
    [
-    "07:30-10:30",
-    "LEARN: today's resources, in R-number order; notes in your own words"
+    "10:00-13:00",
+    "PLAN + EXERCISM (30 min), then LEARN: today's resources in order"
    ],
    [
-    "10:30-13:30",
-    "BUILD: today's feature on a branch (feat/fNN-...), with a test. Type it yourself; use AI only to explain errors"
+    "13:00-14:00",
+    "Lunch + break"
    ],
    [
-    "13:30-14:30",
-    "Lunch / walk"
+    "14:00-16:00",
+    "LEARN (if any left), then BUILD: today's feature on a branch, with a test"
    ],
    [
-    "14:30-15:45",
-    "JOB HUNT: applications + referral outreach"
+    "16:00-17:30",
+    "Gym + meals"
    ],
    [
-    "15:45-16:45",
-    "SHIP: lint + tests, CHANGELOG line, pull request 'Closes #N', merge when CI is green; answer today's 'Explain it' questions out loud and write learning-log/day-NN.md"
+    "17:30-18:00",
+    "Rest"
+   ],
+   [
+    "18:00-19:00",
+    "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+   ],
+   [
+    "19:00-21:00",
+    "BUILD: finish today's feature; any time left is buffer"
+   ],
+   [
+    "21:00-21:45",
+    "Dinner + break"
+   ],
+   [
+    "21:45-23:15",
+    "SHIP (60 min, with a Claude Code review of your diff), then JOB APPLICATIONS (30 min)"
+   ],
+   [
+    "23:15-23:30",
+    "Break"
+   ],
+   [
+    "23:30-02:00",
+    "Your own work (outside this plan)"
    ]
   ],
   "depth": [
    [
-    "07:00-07:30",
-    "Plan + today's Exercism exercise (15–20 min, no AI)"
+    "09:00-10:00",
+    "Breakfast + fresh-up"
    ],
    [
-    "07:30-11:30",
-    "LEARN: today's resources, slowly; pause and type out every example"
+    "10:00-13:00",
+    "PLAN + EXERCISM (30 min), then LEARN slowly: type out every example"
    ],
    [
-    "11:30-13:30",
-    "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+    "13:00-14:00",
+    "Lunch + break"
    ],
    [
-    "13:30-14:30",
-    "Lunch / walk"
+    "14:00-16:00",
+    "LEARN (continued)"
    ],
    [
-    "14:30-15:45",
-    "JOB HUNT: applications + referral outreach"
+    "16:00-17:30",
+    "Gym + meals"
    ],
    [
-    "15:45-16:45",
-    "EXPLAIN: answer today's questions out loud (record yourself), write learning-log/day-NN.md, mark shaky answers"
+    "17:30-18:00",
+    "Rest"
+   ],
+   [
+    "18:00-19:00",
+    "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+   ],
+   [
+    "19:00-21:00",
+    "LIVE DRILL: timer on, no AI, no notes (1-2 h); compare with your real code"
+   ],
+   [
+    "21:00-21:45",
+    "Dinner + break"
+   ],
+   [
+    "21:45-23:15",
+    "EXPLAIN (60 min, out loud, recorded), then JOB APPLICATIONS (30 min)"
+   ],
+   [
+    "23:15-23:30",
+    "Break"
+   ],
+   [
+    "23:30-02:00",
+    "Your own work (outside this plan)"
    ]
   ],
   "sunday": [
    [
-    "09:00-11:00",
-    "BUFFER: finish or carry over any open feature of the week; fix bugs"
+    "09:00-10:00",
+    "Breakfast + fresh-up"
    ],
    [
-    "11:00-13:00",
-    "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+    "10:00-12:00",
+    "BUFFER: finish or carry over the week's open feature; fix bugs"
    ],
    [
-    "14:00-15:00",
-    "JOB HUNT: weekly pipeline review + follow-ups"
+    "12:00-15:00",
+    "RELEASE (2 h, around lunch at 13:00): changelog, tag, GitHub release + demo"
    ],
    [
     "15:00-16:00",
-    "LinkedIn post: this week's release (demo + link)"
+    "Free"
+   ],
+   [
+    "16:00-17:30",
+    "Gym + meals"
+   ],
+   [
+    "17:30-18:00",
+    "Rest"
+   ],
+   [
+    "18:00-19:00",
+    "LINKEDIN / X: this week's release"
+   ],
+   [
+    "19:00-20:00",
+    "JOB HUNT: weekly pipeline review + follow-ups"
+   ],
+   [
+    "20:00-23:30",
+    "Free evening: Sunday is lighter"
+   ],
+   [
+    "23:30-02:00",
+    "Your own work (outside this plan)"
    ]
   ],
   "light": [
    [
-    "10:00-10:15",
-    "Optional: one Exercism exercise with no AI"
+    "09:00-10:00",
+    "Breakfast + fresh-up"
    ],
    [
-    "10:15-10:45",
-    "LEARN: today's short reading (15–30 min), no rush"
+    "10:00-12:00",
+    "About 2 hours: optional Exercism, a short reading, one small task, 5 lines in the log"
    ],
    [
-    "10:45-12:00",
-    "BUILD (light): today's small task, nothing more"
-   ],
-   [
-    "12:00-12:15",
-    "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+    "12:00-23:30",
+    "The rest of the day is yours"
    ]
   ],
   "setup": [
    [
     "09:00-10:00",
-    "LEARN: the setup guides for today, in order"
+    "Breakfast + fresh-up"
    ],
    [
-    "10:00-14:00",
-    "SETUP: tools, Exercism, free accounts and keys, Docker, workspace"
+    "10:00-13:00",
+    "LEARN: the setup guides, then SETUP: tools, accounts, keys"
    ],
    [
-    "14:00-15:00",
-    "Lunch / walk"
+    "13:00-14:00",
+    "Lunch + break"
    ],
    [
-    "15:00-15:45",
-    "JOB HUNT: create the application tracker"
+    "14:00-16:00",
+    "SETUP (continued): Docker, Exercism, Claude Code, workspace"
    ],
    [
-    "15:45-16:15",
-    "Write learning-log/day-00.md; answer the 'Explain it' questions"
+    "16:00-17:30",
+    "Gym + meals"
+   ],
+   [
+    "17:30-18:00",
+    "Rest"
+   ],
+   [
+    "18:00-19:00",
+    "LINKEDIN / X: announce your public build, then connection messages"
+   ],
+   [
+    "19:00-21:00",
+    "SETUP (finish), JOB HUNT: application tracker, learning log"
+   ],
+   [
+    "21:00-21:45",
+    "Dinner + break"
+   ],
+   [
+    "21:45-23:15",
+    "Check every tool runs; finish anything left"
+   ],
+   [
+    "23:15-23:30",
+    "Break"
+   ],
+   [
+    "23:30-02:00",
+    "Your own work (outside this plan)"
    ]
   ]
  },
@@ -179,29 +275,73 @@
     "build_minutes": 240,
     "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
     "build_label": "BUILD (setup) - 4h",
-    "total_label": "6h 45m",
+    "total_label": "7h 45m",
     "learn_exact_label": "1h 19m"
    },
    "schedule": [
     [
-     "09:00-10:30",
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
+     "10:00-11:30",
      "LEARN: the setup guides for today, in order"
     ],
     [
-     "10:30-14:30",
-     "SETUP: tools, Exercism (hello-world), free accounts and keys, Docker, Claude Code, workspace"
+     "11:30-13:00",
+     "SETUP (part 1 of 3): tools, Exercism (hello-world), free accounts and keys, Docker, Claude Code, workspace"
     ],
     [
-     "14:30-15:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "15:30-16:15",
+     "14:00-16:00",
+     "SETUP (part 2 of 3): tools, Exercism (hello-world), free accounts and keys, Docker, Claude Code, workspace"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X: announce your 45-day public build (20 min), then connection messages (40 min)"
+    ],
+    [
+     "19:00-19:30",
+     "SETUP (part 3 of 3): tools, Exercism (hello-world), free accounts and keys, Docker, Claude Code, workspace"
+    ],
+    [
+     "19:30-20:15",
      "JOB HUNT: create the application tracker and add 10 target companies"
     ],
     [
-     "16:15-16:45",
+     "20:15-20:45",
      "Write learning-log/day-00.md; answer the 'Explain it' questions"
+    ],
+    [
+     "20:45-21:00",
+     "BUFFER: catch up on anything unfinished, or stop early"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "Check every tool runs (uv, git, gh, docker, exercism, claude); finish anything left from setup"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -236,36 +376,64 @@
    ],
    "times": {
     "learn_minutes": 150,
-    "build_minutes": 210,
+    "build_minutes": 240,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
-    "build_label": "BUILD - 3h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 4h",
+    "total_label": "9h 30m",
     "learn_exact_label": "2h 29m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-13:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "10:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "14:00-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "16:00-17:30",
+     "Gym + meals"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -301,36 +469,68 @@
    ],
    "times": {
     "learn_minutes": 210,
-    "build_minutes": 150,
+    "build_minutes": 180,
     "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
-    "build_label": "BUILD - 2h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 3h",
+    "total_label": "9h 30m",
     "learn_exact_label": "3h 25m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-11:00",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "11:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-15:00",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "15:00-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -362,24 +562,52 @@
    },
    "schedule": [
     [
-     "09:00-11:00",
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
+     "10:00-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
-     "11:00-13:00",
-     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+     "12:00-13:00",
+     "RELEASE (part 1 of 2): changelog, version bump, tag"
     ],
     [
      "13:00-14:00",
-     "Lunch / walk"
+     "Lunch + break"
     ],
     [
      "14:00-15:00",
-     "JOB HUNT: weekly pipeline review + follow-ups"
+     "RELEASE (part 2 of 2): GitHub release with notes + 60-second demo, close the milestone"
     ],
     [
      "15:00-16:00",
-     "LinkedIn post: this week's release (demo + link)"
+     "Free"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X: this week's release (demo + link)"
+    ],
+    [
+     "19:00-20:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "20:00-23:30",
+     "Free evening (dinner at 21:00): Sunday is lighter"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -415,36 +643,68 @@
    ],
    "times": {
     "learn_minutes": 210,
-    "build_minutes": 150,
+    "build_minutes": 180,
     "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
-    "build_label": "BUILD - 2h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 3h",
+    "total_label": "9h 30m",
     "learn_exact_label": "3h 20m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-11:00",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "11:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-15:00",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "15:00-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -482,33 +742,65 @@
     "build_minutes": 150,
     "learn_label": "LEARN (IN THIS ORDER) - 4h",
     "build_label": "BUILD - 2h 30m",
-    "total_label": "9h 15m",
+    "total_label": "9h 30m",
     "learn_exact_label": "3h 49m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-11:30",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "11:30-14:00",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "14:00-15:00",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "15:00-16:15",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-15:30",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "16:15-17:15",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "15:30-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -538,36 +830,68 @@
    ],
    "times": {
     "learn_minutes": 345,
-    "build_minutes": 60,
+    "build_minutes": 45,
     "learn_label": "LEARN (IN THIS ORDER) - 5h 45m",
-    "build_label": "BUILD (live drill, no AI) - 1h",
+    "build_label": "BUILD (live drill, no AI) - 45 min",
     "total_label": "9h 30m",
     "learn_exact_label": "5h 37m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan + today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-13:15",
-     "LEARN: today's resources, slowly; pause and type out every example"
+     "10:00-10:30",
+     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "13:15-14:15",
+     "10:30-13:00",
+     "LEARN (part 1 of 3): today's resources, slowly; pause and type out every example"
+    ],
+    [
+     "13:00-14:00",
+     "Lunch + break"
+    ],
+    [
+     "14:00-16:00",
+     "LEARN (part 2 of 3): today's resources, slowly; pause and type out every example"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-20:15",
+     "LEARN (part 3 of 3): today's resources, slowly; pause and type out every example"
+    ],
+    [
+     "20:15-21:00",
      "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
     ],
     [
-     "14:15-15:15",
-     "Lunch / walk"
+     "21:00-21:45",
+     "Dinner + break"
     ],
     [
-     "15:15-16:30",
-     "JOB HUNT: applications + referral outreach"
+     "21:45-23:15",
+     "EXPLAIN (60 min): answer today's questions out loud (record yourself), write the learning log, mark shaky answers. Then JOB APPLICATIONS (30 min)"
     ],
     [
-     "16:30-17:30",
-     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -602,36 +926,68 @@
    ],
    "times": {
     "learn_minutes": 195,
-    "build_minutes": 165,
+    "build_minutes": 195,
     "learn_label": "LEARN (IN THIS ORDER) - 3h 15m",
-    "build_label": "BUILD - 2h 45m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 3h 15m",
+    "total_label": "9h 30m",
     "learn_exact_label": "3h 10m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:45",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:45-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-14:45",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "14:45-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -667,36 +1023,68 @@
    ],
    "times": {
     "learn_minutes": 255,
-    "build_minutes": 150,
+    "build_minutes": 135,
     "learn_label": "LEARN (IN THIS ORDER) - 4h 15m",
-    "build_label": "BUILD - 2h 30m",
+    "build_label": "BUILD - 2h 15m",
     "total_label": "9h 30m",
     "learn_exact_label": "4h 11m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-11:45",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "11:45-14:15",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "14:15-15:15",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "15:15-16:30",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-15:45",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "16:30-17:30",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "15:45-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -732,36 +1120,68 @@
    ],
    "times": {
     "learn_minutes": 90,
-    "build_minutes": 270,
+    "build_minutes": 300,
     "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
-    "build_label": "BUILD - 4h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 5h",
+    "total_label": "9h 30m",
     "learn_exact_label": "1h 17m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-09:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-12:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "09:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "12:00-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -793,24 +1213,52 @@
    },
    "schedule": [
     [
-     "09:00-11:00",
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
+     "10:00-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
-     "11:00-13:00",
-     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+     "12:00-13:00",
+     "RELEASE (part 1 of 2): changelog, version bump, tag"
     ],
     [
      "13:00-14:00",
-     "Lunch / walk"
+     "Lunch + break"
     ],
     [
      "14:00-15:00",
-     "JOB HUNT: weekly pipeline review + follow-ups"
+     "RELEASE (part 2 of 2): GitHub release with notes + 60-second demo, close the milestone"
     ],
     [
      "15:00-16:00",
-     "LinkedIn post: this week's release (demo + link)"
+     "Free"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X: this week's release (demo + link)"
+    ],
+    [
+     "19:00-20:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "20:00-23:30",
+     "Free evening (dinner at 21:00): Sunday is lighter"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -845,36 +1293,68 @@
    ],
    "times": {
     "learn_minutes": 195,
-    "build_minutes": 165,
+    "build_minutes": 195,
     "learn_label": "LEARN (IN THIS ORDER) - 3h 15m",
-    "build_label": "BUILD - 2h 45m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 3h 15m",
+    "total_label": "9h 30m",
     "learn_exact_label": "3h 4m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:45",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:45-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-14:45",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "14:45-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -908,33 +1388,69 @@
     "build_minutes": 120,
     "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
     "build_label": "BUILD (live drill, no AI) - 2h",
-    "total_label": "8h 15m",
+    "total_label": "8h 30m",
     "learn_exact_label": "3h 22m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan + today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-11:00",
-     "LEARN: today's resources, slowly; pause and type out every example"
+     "10:00-10:30",
+     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "11:00-13:00",
-     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
      "13:00-14:00",
-     "Lunch / walk"
+     "Lunch + break"
     ],
     [
-     "14:00-15:15",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-15:00",
+     "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "15:15-16:15",
-     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+     "15:00-16:00",
+     "LIVE DRILL (part 1 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-20:00",
+     "LIVE DRILL (part 2 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "20:00-21:00",
+     "BUFFER: catch up on anything unfinished, or stop early"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "EXPLAIN (60 min): answer today's questions out loud (record yourself), write the learning log, mark shaky answers. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -970,36 +1486,68 @@
    ],
    "times": {
     "learn_minutes": 90,
-    "build_minutes": 270,
+    "build_minutes": 300,
     "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
-    "build_label": "BUILD - 4h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 5h",
+    "total_label": "9h 30m",
     "learn_exact_label": "1h 22m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-09:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-12:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "09:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "12:00-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1035,36 +1583,68 @@
    ],
    "times": {
     "learn_minutes": 90,
-    "build_minutes": 270,
+    "build_minutes": 300,
     "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
-    "build_label": "BUILD - 4h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 5h",
+    "total_label": "9h 30m",
     "learn_exact_label": "1h 24m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-09:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-12:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "09:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "12:00-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1100,36 +1680,68 @@
    ],
    "times": {
     "learn_minutes": 60,
-    "build_minutes": 300,
+    "build_minutes": 330,
     "learn_label": "LEARN (IN THIS ORDER) - 1h",
-    "build_label": "BUILD - 5h",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 5h 30m",
+    "total_label": "9h 30m",
     "learn_exact_label": "46 min"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-08:30",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-11:30",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:30-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "11:30-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1165,36 +1777,68 @@
    ],
    "times": {
     "learn_minutes": 60,
-    "build_minutes": 300,
+    "build_minutes": 330,
     "learn_label": "LEARN (IN THIS ORDER) - 1h",
-    "build_label": "BUILD - 5h",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 5h 30m",
+    "total_label": "9h 30m",
     "learn_exact_label": "47 min"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-08:30",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-11:30",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:30-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "11:30-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1227,24 +1871,52 @@
    },
    "schedule": [
     [
-     "09:00-11:00",
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
+     "10:00-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
-     "11:00-13:00",
-     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+     "12:00-13:00",
+     "RELEASE (part 1 of 2): changelog, version bump, tag"
     ],
     [
      "13:00-14:00",
-     "Lunch / walk"
+     "Lunch + break"
     ],
     [
      "14:00-15:00",
-     "JOB HUNT: weekly pipeline review + follow-ups"
+     "RELEASE (part 2 of 2): GitHub release with notes + 60-second demo, close the milestone"
     ],
     [
      "15:00-16:00",
-     "LinkedIn post: this week's release (demo + link)"
+     "Free"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X: this week's release (demo + link)"
+    ],
+    [
+     "19:00-20:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "20:00-23:30",
+     "Free evening (dinner at 21:00): Sunday is lighter"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1276,33 +1948,57 @@
     "build_minutes": 120,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
     "build_label": "BUILD (live drill, no AI) - 2h",
-    "total_label": "7h 15m",
+    "total_label": "7h 30m",
     "learn_exact_label": "2h 18m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan + today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-13:00",
      "LEARN: today's resources, slowly; pause and type out every example"
     ],
     [
-     "10:00-12:00",
+     "13:00-14:00",
+     "Lunch + break"
+    ],
+    [
+     "14:00-16:00",
      "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
     ],
     [
-     "12:00-13:00",
-     "Lunch / walk"
+     "16:00-17:30",
+     "Gym + meals"
     ],
     [
-     "13:00-14:15",
-     "JOB HUNT: applications + referral outreach"
+     "17:30-18:00",
+     "Rest"
     ],
     [
-     "14:15-15:15",
-     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "EXPLAIN (60 min): answer today's questions out loud (record yourself), write the learning log, mark shaky answers. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1337,36 +2033,64 @@
    ],
    "times": {
     "learn_minutes": 150,
-    "build_minutes": 210,
+    "build_minutes": 240,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
-    "build_label": "BUILD - 3h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 4h",
+    "total_label": "9h 30m",
     "learn_exact_label": "2h 26m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-13:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "10:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "14:00-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "16:00-17:30",
+     "Gym + meals"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1403,36 +2127,68 @@
    ],
    "times": {
     "learn_minutes": 180,
-    "build_minutes": 180,
+    "build_minutes": 210,
     "learn_label": "LEARN (IN THIS ORDER) - 3h",
-    "build_label": "BUILD - 3h",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 3h 30m",
+    "total_label": "9h 30m",
     "learn_exact_label": "2h 50m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:30",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-14:30",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "14:30-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1467,36 +2223,68 @@
    ],
    "times": {
     "learn_minutes": 75,
-    "build_minutes": 285,
+    "build_minutes": 315,
     "learn_label": "LEARN (IN THIS ORDER) - 1h 15m",
-    "build_label": "BUILD - 4h 45m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 5h 15m",
+    "total_label": "9h 30m",
     "learn_exact_label": "1h 10m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-08:45",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-11:45",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:45-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "11:45-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1529,6 +2317,10 @@
    },
    "schedule": [
     [
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
      "10:00-10:15",
      "Optional: today's tiny Exercism exercise, no AI"
     ],
@@ -1542,7 +2334,11 @@
     ],
     [
      "12:00-12:15",
-     "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+     "Explain today's one question out loud; 5 lines in the learning log"
+    ],
+    [
+     "12:15-23:30",
+     "The rest of the day is yours"
     ]
    ]
   },
@@ -1577,32 +2373,64 @@
    ],
    "times": {
     "learn_minutes": 0,
-    "build_minutes": 360,
+    "build_minutes": 390,
     "learn_label": "LEARN - no new lessons today",
-    "build_label": "BUILD - 6h",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 6h 30m",
+    "total_label": "9h 30m",
     "learn_exact_label": ""
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "10:30-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1636,24 +2464,52 @@
    },
    "schedule": [
     [
-     "09:00-11:00",
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
+     "10:00-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
-     "11:00-13:00",
-     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+     "12:00-13:00",
+     "RELEASE (part 1 of 2): changelog, version bump, tag"
     ],
     [
      "13:00-14:00",
-     "Lunch / walk"
+     "Lunch + break"
     ],
     [
      "14:00-15:00",
-     "JOB HUNT: weekly pipeline review + follow-ups"
+     "RELEASE (part 2 of 2): GitHub release with notes + 60-second demo, close the milestone"
     ],
     [
      "15:00-16:00",
-     "LinkedIn post: this week's release (demo + link)"
+     "Free"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X: this week's release (demo + link)"
+    ],
+    [
+     "19:00-20:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "20:00-23:30",
+     "Free evening (dinner at 21:00): Sunday is lighter"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1689,36 +2545,68 @@
    ],
    "times": {
     "learn_minutes": 165,
-    "build_minutes": 195,
+    "build_minutes": 225,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 45m",
-    "build_label": "BUILD - 3h 15m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 3h 45m",
+    "total_label": "9h 30m",
     "learn_exact_label": "2h 43m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:15",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:15-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-14:15",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "14:15-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1752,36 +2640,68 @@
    ],
    "times": {
     "learn_minutes": 75,
-    "build_minutes": 285,
+    "build_minutes": 315,
     "learn_label": "LEARN (IN THIS ORDER) - 1h 15m",
-    "build_label": "BUILD - 4h 45m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 5h 15m",
+    "total_label": "9h 30m",
     "learn_exact_label": "1h 11m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-08:45",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-11:45",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:45-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "11:45-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1816,36 +2736,68 @@
    ],
    "times": {
     "learn_minutes": 180,
-    "build_minutes": 180,
+    "build_minutes": 210,
     "learn_label": "LEARN (IN THIS ORDER) - 3h",
-    "build_label": "BUILD - 3h",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 3h 30m",
+    "total_label": "9h 30m",
     "learn_exact_label": "2h 55m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:30",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-14:30",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "14:30-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -1879,6 +2831,10 @@
    },
    "schedule": [
     [
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
      "10:00-10:15",
      "Optional: today's tiny Exercism exercise, no AI"
     ],
@@ -1892,7 +2848,11 @@
     ],
     [
      "11:45-12:00",
-     "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+     "Explain today's one question out loud; 5 lines in the learning log"
+    ],
+    [
+     "12:00-23:30",
+     "The rest of the day is yours"
     ]
    ]
   },
@@ -1926,6 +2886,10 @@
    },
    "schedule": [
     [
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
      "10:00-10:15",
      "Optional: today's tiny Exercism exercise, no AI"
     ],
@@ -1939,7 +2903,11 @@
     ],
     [
      "11:45-12:00",
-     "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+     "Explain today's one question out loud; 5 lines in the learning log"
+    ],
+    [
+     "12:00-23:30",
+     "The rest of the day is yours"
     ]
    ]
   },
@@ -1973,33 +2941,69 @@
     "build_minutes": 120,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 45m",
     "build_label": "BUILD (live drill, no AI) - 2h",
-    "total_label": "7h 30m",
+    "total_label": "7h 45m",
     "learn_exact_label": "2h 41m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan + today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:15",
-     "LEARN: today's resources, slowly; pause and type out every example"
+     "10:00-10:30",
+     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:15-12:15",
-     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "12:15-13:15",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "13:15-14:30",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-14:15",
+     "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "14:30-15:30",
-     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+     "14:15-16:00",
+     "LIVE DRILL (part 1 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-19:15",
+     "LIVE DRILL (part 2 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "19:15-21:00",
+     "BUFFER: catch up on anything unfinished, or stop early"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "EXPLAIN (60 min): answer today's questions out loud (record yourself), write the learning log, mark shaky answers. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2032,24 +3036,52 @@
    },
    "schedule": [
     [
-     "09:00-11:00",
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
+     "10:00-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
-     "11:00-13:00",
-     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+     "12:00-13:00",
+     "RELEASE (part 1 of 2): changelog, version bump, tag"
     ],
     [
      "13:00-14:00",
-     "Lunch / walk"
+     "Lunch + break"
     ],
     [
      "14:00-15:00",
-     "JOB HUNT: weekly pipeline review + follow-ups"
+     "RELEASE (part 2 of 2): GitHub release with notes + 60-second demo, close the milestone"
     ],
     [
      "15:00-16:00",
-     "LinkedIn post: this week's release (demo + link)"
+     "Free"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X: this week's release (demo + link)"
+    ],
+    [
+     "19:00-20:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "20:00-23:30",
+     "Free evening (dinner at 21:00): Sunday is lighter"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2083,36 +3115,68 @@
    ],
    "times": {
     "learn_minutes": 30,
-    "build_minutes": 330,
+    "build_minutes": 360,
     "learn_label": "LEARN (IN THIS ORDER) - 30 min",
-    "build_label": "BUILD - 5h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 6h",
+    "total_label": "9h 30m",
     "learn_exact_label": "30 min"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-08:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-11:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "11:00-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2146,6 +3210,10 @@
    },
    "schedule": [
     [
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
      "10:00-10:15",
      "Optional: today's tiny Exercism exercise, no AI"
     ],
@@ -2159,7 +3227,11 @@
     ],
     [
      "11:45-12:00",
-     "Explain today's one question out loud; 5 lines in the learning log. Then the day is yours."
+     "Explain today's one question out loud; 5 lines in the learning log"
+    ],
+    [
+     "12:00-23:30",
+     "The rest of the day is yours"
     ]
    ]
   },
@@ -2194,36 +3266,68 @@
    ],
    "times": {
     "learn_minutes": 135,
-    "build_minutes": 225,
+    "build_minutes": 255,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 15m",
-    "build_label": "BUILD - 3h 45m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 4h 15m",
+    "total_label": "9h 30m",
     "learn_exact_label": "2h 5m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-09:45",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-12:45",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "09:45-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "12:45-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2258,36 +3362,68 @@
    ],
    "times": {
     "learn_minutes": 60,
-    "build_minutes": 300,
+    "build_minutes": 330,
     "learn_label": "LEARN (IN THIS ORDER) - 1h",
-    "build_label": "BUILD - 5h",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 5h 30m",
+    "total_label": "9h 30m",
     "learn_exact_label": "52 min"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-08:30",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-11:30",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:30-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "11:30-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2322,36 +3458,68 @@
    ],
    "times": {
     "learn_minutes": 90,
-    "build_minutes": 270,
+    "build_minutes": 300,
     "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
-    "build_label": "BUILD - 4h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 5h",
+    "total_label": "9h 30m",
     "learn_exact_label": "1h 26m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-09:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-12:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "09:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "12:00-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2386,36 +3554,68 @@
    ],
    "times": {
     "learn_minutes": 165,
-    "build_minutes": 195,
+    "build_minutes": 225,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 45m",
-    "build_label": "BUILD - 3h 15m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 3h 45m",
+    "total_label": "9h 30m",
     "learn_exact_label": "2h 39m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-10:15",
-     "LEARN: today's resources, in order; notes in your own words"
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:15-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-14:15",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "14:15-16:00",
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2448,24 +3648,52 @@
    },
    "schedule": [
     [
-     "09:00-11:00",
+     "09:00-10:00",
+     "Breakfast + fresh-up"
+    ],
+    [
+     "10:00-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
-     "11:00-13:00",
-     "RELEASE: changelog, version bump, tag, GitHub release with notes + 60-second demo, close the milestone"
+     "12:00-13:00",
+     "RELEASE (part 1 of 2): changelog, version bump, tag"
     ],
     [
      "13:00-14:00",
-     "Lunch / walk"
+     "Lunch + break"
     ],
     [
      "14:00-15:00",
-     "JOB HUNT: weekly pipeline review + follow-ups"
+     "RELEASE (part 2 of 2): GitHub release with notes + 60-second demo, close the milestone"
     ],
     [
      "15:00-16:00",
-     "LinkedIn post: this week's release (demo + link)"
+     "Free"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X: this week's release (demo + link)"
+    ],
+    [
+     "19:00-20:00",
+     "JOB HUNT: weekly pipeline review + follow-ups"
+    ],
+    [
+     "20:00-23:30",
+     "Free evening (dinner at 21:00): Sunday is lighter"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2499,36 +3727,68 @@
    ],
    "times": {
     "learn_minutes": 135,
-    "build_minutes": 225,
+    "build_minutes": 255,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 15m",
-    "build_label": "BUILD - 3h 45m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 4h 15m",
+    "total_label": "9h 30m",
     "learn_exact_label": "2h 8m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-09:45",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-12:45",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "09:45-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "12:45-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2560,33 +3820,69 @@
     "build_minutes": 120,
     "learn_label": "LEARN (IN THIS ORDER) - 3h 45m",
     "build_label": "BUILD (live drill, no AI) - 2h",
-    "total_label": "8h 30m",
+    "total_label": "8h 45m",
     "learn_exact_label": "3h 39m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan + today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-11:15",
-     "LEARN: today's resources, slowly; pause and type out every example"
+     "10:00-10:30",
+     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "11:15-13:15",
-     "LIVE DRILL: timer on, no AI, no notes; then compare with your real code and list the gaps"
+     "10:30-13:00",
+     "LEARN (part 1 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "13:15-14:15",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:15-15:30",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-15:15",
+     "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "15:30-16:30",
-     "EXPLAIN: answer today's questions out loud (record yourself), write the learning log"
+     "15:15-16:00",
+     "LIVE DRILL (part 1 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-20:15",
+     "LIVE DRILL (part 2 of 2): timer on, no AI, no notes; then compare with your real code and list the gaps"
+    ],
+    [
+     "20:15-21:00",
+     "BUFFER: catch up on anything unfinished, or stop early"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "EXPLAIN (60 min): answer today's questions out loud (record yourself), write the learning log, mark shaky answers. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2621,36 +3917,68 @@
    ],
    "times": {
     "learn_minutes": 30,
-    "build_minutes": 330,
+    "build_minutes": 360,
     "learn_label": "LEARN (IN THIS ORDER) - 30 min",
-    "build_label": "BUILD - 5h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 6h",
+    "total_label": "9h 30m",
     "learn_exact_label": "30 min"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-08:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-11:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "11:00-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2685,36 +4013,68 @@
    ],
    "times": {
     "learn_minutes": 135,
-    "build_minutes": 225,
+    "build_minutes": 255,
     "learn_label": "LEARN (IN THIS ORDER) - 2h 15m",
-    "build_label": "BUILD - 3h 45m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 4h 15m",
+    "total_label": "9h 30m",
     "learn_exact_label": "2h 9m"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-09:45",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-12:45",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "09:45-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "12:45-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2749,36 +4109,68 @@
    ],
    "times": {
     "learn_minutes": 30,
-    "build_minutes": 330,
+    "build_minutes": 360,
     "learn_label": "LEARN (IN THIS ORDER) - 30 min",
-    "build_label": "BUILD - 5h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 6h",
+    "total_label": "9h 30m",
     "learn_exact_label": "25 min"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-08:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-11:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "11:00-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2813,36 +4205,68 @@
    ],
    "times": {
     "learn_minutes": 30,
-    "build_minutes": 330,
+    "build_minutes": 360,
     "learn_label": "LEARN (IN THIS ORDER) - 30 min",
-    "build_label": "BUILD - 5h 30m",
-    "total_label": "8h 45m",
+    "build_label": "BUILD - 6h",
+    "total_label": "9h 30m",
     "learn_exact_label": "26 min"
    },
    "schedule": [
     [
-     "07:00-07:30",
-     "Plan: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "07:30-08:00",
+     "10:00-10:30",
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+    ],
+    [
+     "10:30-11:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "08:00-13:30",
-     "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "11:00-13:00",
+     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "13:30-14:30",
-     "Lunch / walk"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "14:30-15:45",
-     "JOB HUNT: applications + referral outreach"
+     "14:00-16:00",
+     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:45-16:45",
-     "SHIP: lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log"
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+    ],
+    [
+     "19:00-21:00",
+     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   },
@@ -2871,33 +4295,69 @@
     "build_minutes": 345,
     "learn_label": "LEARN - no new lessons today",
     "build_label": "BUILD - 5h 45m (release 1h 30m + FDE simulation 2h + mock loop 2h 15m)",
-    "total_label": "7h",
+    "total_label": "8h",
     "learn_exact_label": ""
    },
    "schedule": [
     [
-     "09:00-10:30",
-     "RELEASE v1.1.0: changelog, tag, GitHub release with notes + 60-second demo of the UI, close the milestone"
+     "09:00-10:00",
+     "Breakfast + fresh-up"
     ],
     [
-     "10:30-12:30",
-     "FDE SIMULATION (record it): 30-min discovery call with a friend as the customer, then adapt ShipReady to their 10 docs and write a one-page pilot plan"
+     "10:00-11:30",
+     "RELEASE v1.1.0: changelog, tag, GitHub release with notes + 60-second demo, close the milestone"
     ],
     [
-     "12:30-13:30",
-     "Lunch / walk"
+     "11:30-13:00",
+     "FDE SIMULATION (part 1 of 2): record it; a 30-min discovery call with a friend as the customer, then adapt ShipReady to their 10 docs and write a one-page pilot plan"
     ],
     [
-     "13:30-15:45",
-     "MOCK LOOP: 45-min Python live-coding (no AI), 45-min system design, 30-min project deep-dive, 15-min behavioural"
+     "13:00-14:00",
+     "Lunch + break"
     ],
     [
-     "15:45-16:30",
-     "JOB HUNT: weekly pipeline review + follow-ups"
+     "14:00-14:30",
+     "FDE SIMULATION (part 2 of 2): record it; a 30-min discovery call with a friend as the customer, then adapt ShipReady to their 10 docs and write a one-page pilot plan"
     ],
     [
-     "16:30-17:00",
-     "Resume + LinkedIn updated with v1.1.0 numbers; learning log"
+     "14:30-16:00",
+     "MOCK LOOP (part 1 of 2): 45-min Python live-coding (no AI), 45-min system design, 30-min project deep-dive, 15-min behavioural"
+    ],
+    [
+     "16:00-17:30",
+     "Gym + meals"
+    ],
+    [
+     "17:30-18:00",
+     "Rest"
+    ],
+    [
+     "18:00-19:00",
+     "LINKEDIN / X: post the v1.1.0 release (demo + link)"
+    ],
+    [
+     "19:00-19:45",
+     "MOCK LOOP (part 2 of 2): 45-min Python live-coding (no AI), 45-min system design, 30-min project deep-dive, 15-min behavioural"
+    ],
+    [
+     "19:45-21:00",
+     "BUFFER: catch up on anything unfinished, or stop early"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "JOB HUNT (45 min): weekly pipeline review + follow-ups. Then resume + LinkedIn updated with v1.1.0 numbers (30 min); learning log"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
+    ],
+    [
+     "23:30-02:00",
+     "Your own work (outside this plan)"
     ]
    ]
   }

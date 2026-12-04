@@ -428,6 +428,14 @@ CANDIDATES = [
      "How a production LLM gateway (LiteLLM) handles provider failover, retries and fallbacks by error type. Read it to compare with the gateway you build yourself.",
      "Design a fallback chain that treats timeouts, rate limits and bad requests differently."),
 
+    # ---- Streamlit for internal tools (added 2026-12-05) ----
+    (28, "https://docs.streamlit.io/get-started/fundamentals/main-concepts",
+     "Streamlit's basic concepts: a Python script becomes a web app that reruns on every click. You will use it for the agents' review page and the ops dashboard.",
+     "Explain how a Streamlit app reruns and where state lives."),
+    (40, "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app",
+     "How to deploy a Streamlit app on Community Cloud, free for public repos.",
+     "Put your ops dashboard on a public URL."),
+
 ]
 
 # ---- Added 2026-12-01: lengths for resources whose page states none (shown and counted as given) ----

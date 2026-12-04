@@ -430,6 +430,29 @@ days[15]["explain"] = ["Draw your gateway: what happens to a call when Gemini ti
                        "What is a circuit breaker, and why not just keep retrying?",
                        "Explain fixed-window vs token-bucket rate limiting, and why 429 and not 403."]
 
+# Streamlit where it fits (user's request, 2026-12-05): an internal tool for the engineer, while the TypeScript UI
+# stays customer-facing. Basics on the 1 Jan light day, a human-approval page on Day 34, the ops dashboard on Day 40.
+days[2]["build"] = days[2]["build"].replace("Neon, UptimeRobot,", "Neon, Streamlit Community Cloud, UptimeRobot,")
+days[28]["topics"] = ["Streamlit basics (reading only)", "AWS Lambda, schedules and budgets (reading only)", "Month review"]
+days[28]["build"] = days[28]["build"].replace("1) Read the three short AWS pages (Lambda, EventBridge Scheduler, budgets).",
+                                              "1) Read Streamlit's basic concepts and the three short AWS pages (Lambda, EventBridge Scheduler, budgets).")
+days[34]["topics"] = days[34]["topics"] + ["A Streamlit review page for human approval"]
+days[34]["build"] = days[34]["build"].replace("a human approves before any change;",
+                                              "a human approves or rejects each proposed fix in a small Streamlit review page;")
+days[40]["goal"] = "Trace every request + a Streamlit ops dashboard"
+days[40]["topics"] = ["SQL reporting queries", "Request tracing", "An ops endpoint (/stats)", "Streamlit dashboard on Community Cloud"]
+days[40]["build"] = ("Each /ask writes a trace (request id, question, retrieved ids, provider and model from the gateway, latency, "
+                     "tokens, cost, error) to Postgres, with SQLite as the local fallback. A /stats endpoint returns today's "
+                     "requests, p95 latency, cost and errors. An internal Streamlit dashboard charts requests, p95 latency, cost, "
+                     "errors and eval scores over time, and is deployed on Streamlit Community Cloud (the TypeScript UI stays the "
+                     "customer view). Done when: traces table in Postgres; /stats returns requests, p95 latency and cost (tested); "
+                     "the Streamlit dashboard shows at least 5 charts from Postgres; its public URL works; it runs in docker "
+                     "compose too.")
+days[40]["ship"]["title"] = "Trace every request + Streamlit ops dashboard"
+days[40]["explain"] = ["What's in a trace, and how does a request id help you debug?",
+                       "Write the SQL for requests per day and total cost.",
+                       "Why is the ops dashboard internal (Streamlit) while customers get the TypeScript UI?"]
+
 # Wording that depends on the new weekdays
 days[21]["build"] = days[21]["build"].replace("Monday's injection tests", "Tuesday's injection tests")
 days[27]["build"] = (days[27]["build"].replace("next Wednesday's LangGraph rebuild", "next Thursday's multi-agent build")

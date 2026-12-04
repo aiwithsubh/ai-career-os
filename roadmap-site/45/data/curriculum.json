@@ -337,7 +337,7 @@
     "Docker Desktop",
     "Application tracker"
    ],
-   "build": "No feature today. 1) FREE ACCOUNTS (sign in with GitHub where offered): Google AI Studio (create a Gemini API key), Groq (API key), Notion, Render, Neon, UptimeRobot, DeepLearning.AI (for the 4 short courses) and a free Slack workspace (Day 43). AWS needs a card, so create it only on Day 36. Save every key in a password manager only; on Day 5 they go into a git-ignored .env, never into code, commits, chats or logs. 2) DOCKER: install Docker Desktop and run `docker run hello-world`. 3) JOB HUNT: create the application tracker and add 10 target companies. 4) Write learning-log/day-02.md. Then rest.",
+   "build": "No feature today. 1) FREE ACCOUNTS (sign in with GitHub where offered): Google AI Studio (create a Gemini API key), Groq (API key), Notion, Render, Neon, Streamlit Community Cloud, UptimeRobot, DeepLearning.AI (for the 4 short courses) and a free Slack workspace (Day 43). AWS needs a card, so create it only on Day 36. Save every key in a password manager only; on Day 5 they go into a git-ignored .env, never into code, commits, chats or logs. 2) DOCKER: install Docker Desktop and run `docker run hello-world`. 3) JOB HUNT: create the application tracker and add 10 target companies. 4) Write learning-log/day-02.md. Then rest.",
    "deliverable": "Every account and key ready (in a password manager); Docker runs hello-world; tracker with 10 companies; learning-log/day-02.md",
    "job_hunt": "Create the tracker + add 10 target companies",
    "explain": [
@@ -2660,10 +2660,11 @@
    "type": "light",
    "goal": "New Year's Day: light day (about 2 hours)",
    "topics": [
+    "Streamlit basics (reading only)",
     "AWS Lambda, schedules and budgets (reading only)",
     "Month review"
    ],
-   "build": "No feature today. 1) Read the three short AWS pages (Lambda, EventBridge Scheduler, budgets). 2) Month review: skim learning logs Days 1–26, copy your 5 shakiest 'Explain it' answers into learning-log/shaky.md, and update the application tracker. Then stop.",
+   "build": "No feature today. 1) Read Streamlit's basic concepts and the three short AWS pages (Lambda, EventBridge Scheduler, budgets). 2) Month review: skim learning logs Days 1–26, copy your 5 shakiest 'Explain it' answers into learning-log/shaky.md, and update the application tracker. Then stop.",
    "deliverable": "learning-log/shaky.md with 5 questions; tracker up to date",
    "job_hunt": "15 min: update the tracker only",
    "exercism": {
@@ -2675,12 +2676,12 @@
     "In your own words: what is a serverless function, and how is it billed?"
    ],
    "times": {
-    "learn_minutes": 15,
+    "learn_minutes": 30,
     "build_minutes": 75,
-    "learn_label": "LEARN (IN THIS ORDER) - 15 min",
+    "learn_label": "LEARN (IN THIS ORDER) - 30 min",
     "build_label": "BUILD (light) - 1h 15m",
-    "total_label": "2h",
-    "learn_exact_label": "10 min"
+    "total_label": "2h 15m",
+    "learn_exact_label": "21 min"
    },
    "schedule": [
     [
@@ -2692,19 +2693,19 @@
      "Optional: today's tiny Exercism exercise, no AI"
     ],
     [
-     "10:15-10:30",
+     "10:15-10:45",
      "LEARN: today's short reading, no rush"
     ],
     [
-     "10:30-11:45",
+     "10:45-12:00",
      "BUILD (light): today's small task, nothing more"
     ],
     [
-     "11:45-12:00",
+     "12:00-12:15",
      "Explain today's one question out loud; 5 lines in the learning log"
     ],
     [
-     "12:00-16:00",
+     "12:15-16:00",
      "The rest of the day is yours"
     ],
     [
@@ -3146,9 +3147,10 @@
    "topics": [
     "Orchestrator-worker (supervisor) pattern",
     "LangGraph: state, nodes, edges, parallel branches",
-    "Human-in-the-loop approval and checkpoints"
+    "Human-in-the-loop approval and checkpoints",
+    "A Streamlit review page for human approval"
    ],
-   "build": "Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a batch has both kinds; a checkpointer lets a paused run resume; a human approves before any change; every agent calls models through your gateway, so routing sends the supervisor to a cheap model and the specialists to a strong one. Done when: 5 failed cases are routed and handled; a test checks the routing for each case (a trajectory check); the approval step pauses the run; docs/agents.md compares single-agent and multi-agent on quality, tokens and time.",
+   "build": "Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a batch has both kinds; a checkpointer lets a paused run resume; a human approves or rejects each proposed fix in a small Streamlit review page; every agent calls models through your gateway, so routing sends the supervisor to a cheap model and the specialists to a strong one. Done when: 5 failed cases are routed and handled; a test checks the routing for each case (a trajectory check); the approval step pauses the run; docs/agents.md compares single-agent and multi-agent on quality, tokens and time.",
    "deliverable": "PR merged that adds F28; CHANGELOG line added; learning-log/day-34.md",
    "job_hunt": "3 applications + 4 outreach",
    "ship": {
@@ -3694,18 +3696,19 @@
    "day": 40,
    "week": 7,
    "type": "build",
-   "goal": "Trace every request + an ops panel",
+   "goal": "Trace every request + a Streamlit ops dashboard",
    "topics": [
     "SQL reporting queries",
     "Request tracing",
-    "An ops endpoint (/stats)"
+    "An ops endpoint (/stats)",
+    "Streamlit dashboard on Community Cloud"
    ],
-   "build": "Each /ask writes a trace (request id, question, retrieved ids, latency, tokens, cost, error) to Postgres, with SQLite as the local fallback. A /stats endpoint returns today's requests, p95 latency, cost and errors, and the demo UI shows them in a small ops panel (this replaces a separate dashboard). Done when: traces table in Postgres; /stats returns requests, p95 latency and cost; the UI shows the ops panel; a test covers /stats.",
+   "build": "Each /ask writes a trace (request id, question, retrieved ids, provider and model from the gateway, latency, tokens, cost, error) to Postgres, with SQLite as the local fallback. A /stats endpoint returns today's requests, p95 latency, cost and errors. An internal Streamlit dashboard charts requests, p95 latency, cost, errors and eval scores over time, and is deployed on Streamlit Community Cloud (the TypeScript UI stays the customer view). Done when: traces table in Postgres; /stats returns requests, p95 latency and cost (tested); the Streamlit dashboard shows at least 5 charts from Postgres; its public URL works; it runs in docker compose too.",
    "deliverable": "PR merged that closes #19 (F19); CHANGELOG line added; learning-log/day-40.md",
    "job_hunt": "5 applications + 5 outreach",
    "ship": {
     "id": "F19",
-    "title": "Trace every request + ops panel (/stats)",
+    "title": "Trace every request + Streamlit ops dashboard",
     "issue": 19,
     "release": "v1.0.0"
    },
@@ -3717,15 +3720,15 @@
    "explain": [
     "What's in a trace, and how does a request id help you debug?",
     "Write the SQL for requests per day and total cost.",
-    "Why put ops numbers in the customer UI instead of a separate dashboard?"
+    "Why is the ops dashboard internal (Streamlit) while customers get the TypeScript UI?"
    ],
    "times": {
-    "learn_minutes": 105,
-    "build_minutes": 285,
-    "learn_label": "LEARN (IN THIS ORDER) - 1h 45m",
-    "build_label": "BUILD - 4h 45m",
+    "learn_minutes": 120,
+    "build_minutes": 270,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h",
+    "build_label": "BUILD - 4h 30m",
     "total_label": "9h 30m",
-    "learn_exact_label": "1h 44m"
+    "learn_exact_label": "1h 47m"
    },
    "schedule": [
     [
@@ -3737,11 +3740,11 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-12:15",
+     "10:30-12:30",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "12:15-13:00",
+     "12:30-13:00",
      "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [

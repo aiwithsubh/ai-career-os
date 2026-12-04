@@ -301,7 +301,7 @@
       "day": 34,
       "release": "v0.5.0",
       "title": "Multi-agent orchestration in LangGraph (supervisor + specialists)",
-      "what": "Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a batch has both kinds; a checkpointer lets a paused run resume; a human approves before any change; every agent calls models through your gateway, so routing sends the supervisor to a cheap model and the specialists to a strong one.",
+      "what": "Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a batch has both kinds; a checkpointer lets a paused run resume; a human approves or rejects each proposed fix in a small Streamlit review page; every agent calls models through your gateway, so routing sends the supervisor to a cheap model and the specialists to a strong one.",
       "done_when": [
         "5 failed cases are routed and handled",
         "a test checks the routing for each case (a trajectory check)",
@@ -353,13 +353,14 @@
       "id": "F19",
       "day": 40,
       "release": "v1.0.0",
-      "title": "Trace every request + ops panel (/stats)",
-      "what": "Each /ask writes a trace (request id, question, retrieved ids, latency, tokens, cost, error) to Postgres, with SQLite as the local fallback. A /stats endpoint returns today's requests, p95 latency, cost and errors, and the demo UI shows them in a small ops panel (this replaces a separate dashboard).",
+      "title": "Trace every request + Streamlit ops dashboard",
+      "what": "Each /ask writes a trace (request id, question, retrieved ids, provider and model from the gateway, latency, tokens, cost, error) to Postgres, with SQLite as the local fallback. A /stats endpoint returns today's requests, p95 latency, cost and errors. An internal Streamlit dashboard charts requests, p95 latency, cost, errors and eval scores over time, and is deployed on Streamlit Community Cloud (the TypeScript UI stays the customer view).",
       "done_when": [
         "traces table in Postgres",
-        "/stats returns requests, p95 latency and cost",
-        "the UI shows the ops panel",
-        "a test covers /stats"
+        "/stats returns requests, p95 latency and cost (tested)",
+        "the Streamlit dashboard shows at least 5 charts from Postgres",
+        "its public URL works",
+        "it runs in docker compose too"
       ],
       "issue": 19
     },

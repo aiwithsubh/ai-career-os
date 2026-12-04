@@ -261,12 +261,12 @@
     "Why open a pull request when you are the only developer?"
    ],
    "times": {
-    "learn_minutes": 210,
-    "build_minutes": 180,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
-    "build_label": "BUILD - 3h",
+    "learn_minutes": 240,
+    "build_minutes": 150,
+    "learn_label": "LEARN (IN THIS ORDER) - 4h",
+    "build_label": "BUILD - 2h 30m",
     "total_label": "11h",
-    "learn_exact_label": "3h 22m"
+    "learn_exact_label": "3h 50m"
    },
    "schedule": [
     [
@@ -286,15 +286,15 @@
      "Lunch + break"
     ],
     [
-     "14:00-15:00",
+     "14:00-15:30",
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:00-16:30",
+     "15:30-17:00",
      "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
-     "16:30-17:30",
+     "17:00-17:30",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -531,12 +531,12 @@
     "Why do the tests use tmp_path instead of a real folder?"
    ],
    "times": {
-    "learn_minutes": 210,
-    "build_minutes": 180,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
-    "build_label": "BUILD - 3h",
+    "learn_minutes": 240,
+    "build_minutes": 150,
+    "learn_label": "LEARN (IN THIS ORDER) - 4h",
+    "build_label": "BUILD - 2h 30m",
     "total_label": "9h 30m",
-    "learn_exact_label": "3h 20m"
+    "learn_exact_label": "3h 55m"
    },
    "schedule": [
     [
@@ -556,11 +556,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-15:00",
+     "14:00-15:30",
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:00-16:00",
+     "15:30-16:00",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -718,12 +718,12 @@
     "What should a good test for chunk_text check, and what should it not?"
    ],
    "times": {
-    "learn_minutes": 345,
+    "learn_minutes": 360,
     "build_minutes": 120,
-    "learn_label": "LEARN (IN THIS ORDER) - 5h 45m",
+    "learn_label": "LEARN (IN THIS ORDER) - 6h",
     "build_label": "BUILD (live drill, no AI) - 2h",
     "total_label": "11h",
-    "learn_exact_label": "5h 37m"
+    "learn_exact_label": "5h 59m"
    },
    "schedule": [
     [
@@ -743,12 +743,8 @@
      "Lunch + break"
     ],
     [
-     "14:00-17:15",
+     "14:00-17:30",
      "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
-    ],
-    [
-     "17:15-17:30",
-     "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the examples, and rehearse the drill task in your head"
     ],
     [
      "17:30-18:00",
@@ -810,12 +806,12 @@
     "When is falling back to another provider a bad idea?"
    ],
    "times": {
-    "learn_minutes": 195,
-    "build_minutes": 195,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h 15m",
-    "build_label": "BUILD - 3h 15m",
+    "learn_minutes": 210,
+    "build_minutes": 180,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
+    "build_label": "BUILD - 3h",
     "total_label": "9h 30m",
-    "learn_exact_label": "3h 10m"
+    "learn_exact_label": "3h 28m"
    },
    "schedule": [
     [
@@ -835,11 +831,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-14:45",
+     "14:00-15:00",
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "14:45-16:00",
+     "15:00-16:00",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -1271,12 +1267,12 @@
     "What are the trade-offs of small vs large chunks? Quote your experiment."
    ],
    "times": {
-    "learn_minutes": 210,
+    "learn_minutes": 240,
     "build_minutes": 120,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
+    "learn_label": "LEARN (IN THIS ORDER) - 4h",
     "build_label": "BUILD (live drill, no AI) - 2h",
     "total_label": "11h",
-    "learn_exact_label": "3h 22m"
+    "learn_exact_label": "3h 47m"
    },
    "schedule": [
     [
@@ -1296,11 +1292,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-15:00",
+     "14:00-15:30",
      "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "15:00-17:30",
+     "15:30-17:30",
      "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the examples, and rehearse the drill task in your head"
     ],
     [
@@ -1732,12 +1728,12 @@
     "The free instance sleeps after 15 idle minutes. What did you do, and what would you do with a budget?"
    ],
    "times": {
-    "learn_minutes": 60,
-    "build_minutes": 330,
-    "learn_label": "LEARN (IN THIS ORDER) - 1h",
-    "build_label": "BUILD - 5h 30m",
+    "learn_minutes": 75,
+    "build_minutes": 315,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 15m",
+    "build_label": "BUILD - 5h 15m",
     "total_label": "9h 30m",
-    "learn_exact_label": "47 min"
+    "learn_exact_label": "1h 6m"
    },
    "schedule": [
     [
@@ -1749,11 +1745,11 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-11:30",
+     "10:30-11:45",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "11:30-13:00",
+     "11:45-13:00",
      "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -1827,7 +1823,7 @@
     "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
     "build_label": "BUILD (live drill, no AI) - 2h",
     "total_label": "11h",
-    "learn_exact_label": "2h 18m"
+    "learn_exact_label": "2h 29m"
    },
    "schedule": [
     [
@@ -1910,12 +1906,12 @@
     "Your hit@5 is 60%. What are the first three things you try?"
    ],
    "times": {
-    "learn_minutes": 150,
-    "build_minutes": 240,
-    "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
-    "build_label": "BUILD - 4h",
+    "learn_minutes": 165,
+    "build_minutes": 225,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 45m",
+    "build_label": "BUILD - 3h 45m",
     "total_label": "9h 30m",
-    "learn_exact_label": "2h 26m"
+    "learn_exact_label": "2h 40m"
    },
    "schedule": [
     [
@@ -1928,14 +1924,18 @@
     ],
     [
      "10:30-13:00",
-     "LEARN: today's resources, in order; notes in your own words"
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-16:00",
+     "14:00-14:15",
+     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
+    ],
+    [
+     "14:15-16:00",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -2004,12 +2004,12 @@
     "What are position and verbosity bias in LLM judges?"
    ],
    "times": {
-    "learn_minutes": 180,
-    "build_minutes": 210,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h",
-    "build_label": "BUILD - 3h 30m",
+    "learn_minutes": 225,
+    "build_minutes": 165,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h 45m",
+    "build_label": "BUILD - 2h 45m",
     "total_label": "9h 30m",
-    "learn_exact_label": "2h 50m"
+    "learn_exact_label": "3h 42m"
    },
    "schedule": [
     [
@@ -2029,11 +2029,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-14:30",
+     "14:00-15:15",
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "14:30-16:00",
+     "15:15-16:00",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -2090,12 +2090,12 @@
     "Name 3 injection defences beyond the system prompt and where each sits."
    ],
    "times": {
-    "learn_minutes": 30,
+    "learn_minutes": 45,
     "build_minutes": 75,
-    "learn_label": "LEARN (IN THIS ORDER) - 30 min",
+    "learn_label": "LEARN (IN THIS ORDER) - 45 min",
     "build_label": "BUILD (light) - 1h 15m",
-    "total_label": "2h 15m",
-    "learn_exact_label": "30 min"
+    "total_label": "2h 30m",
+    "learn_exact_label": "42 min"
    },
    "schedule": [
     [
@@ -2107,19 +2107,19 @@
      "Optional: today's tiny Exercism exercise, no AI"
     ],
     [
-     "10:15-10:45",
+     "10:15-11:00",
      "LEARN: today's short reading, no rush"
     ],
     [
-     "10:45-12:00",
+     "11:00-12:15",
      "BUILD (light): today's small task, nothing more"
     ],
     [
-     "12:00-12:15",
+     "12:15-12:30",
      "Explain today's one question out loud; 5 lines in the learning log"
     ],
     [
-     "12:15-16:00",
+     "12:30-16:00",
      "The rest of the day is yours"
     ],
     [
@@ -2162,12 +2162,12 @@
     "How were the synthetic questions generated, and what are their risks?"
    ],
    "times": {
-    "learn_minutes": 75,
-    "build_minutes": 315,
-    "learn_label": "LEARN (IN THIS ORDER) - 1h 15m",
-    "build_label": "BUILD - 5h 15m",
+    "learn_minutes": 90,
+    "build_minutes": 300,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
+    "build_label": "BUILD - 5h",
     "total_label": "11h",
-    "learn_exact_label": "1h 10m"
+    "learn_exact_label": "1h 27m"
    },
    "schedule": [
     [
@@ -2179,11 +2179,11 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-11:45",
+     "10:30-12:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "11:45-13:00",
+     "12:00-13:00",
      "EXTRA LEARNING (no gym today, this replaces the 16 (part 1 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
@@ -2191,11 +2191,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-14:15",
+     "14:00-14:30",
      "EXTRA LEARNING (no gym today, this replaces the 16 (part 2 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
-     "14:15-17:30",
+     "14:30-17:30",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -2525,12 +2525,12 @@
     "What did you leave out of the context window, and why?"
    ],
    "times": {
-    "learn_minutes": 120,
-    "build_minutes": 270,
-    "learn_label": "LEARN (IN THIS ORDER) - 2h",
-    "build_label": "BUILD - 4h 30m",
+    "learn_minutes": 150,
+    "build_minutes": 240,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
+    "build_label": "BUILD - 4h",
     "total_label": "11h",
-    "learn_exact_label": "1h 47m"
+    "learn_exact_label": "2h 16m"
    },
    "schedule": [
     [
@@ -2542,23 +2542,19 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-12:30",
+     "10:30-13:00",
      "LEARN: today's resources, in order; notes in your own words"
-    ],
-    [
-     "12:30-13:00",
-     "EXTRA LEARNING (no gym today, this replaces the 16 (part 1 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-15:00",
-     "EXTRA LEARNING (no gym today, this replaces the 16 (part 2 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
+     "14:00-15:30",
+     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
-     "15:00-17:30",
+     "15:30-17:30",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -2919,12 +2915,12 @@
     "Why report p95 latency instead of the average?"
    ],
    "times": {
-    "learn_minutes": 165,
+    "learn_minutes": 255,
     "build_minutes": 120,
-    "learn_label": "LEARN (IN THIS ORDER) - 2h 45m",
+    "learn_label": "LEARN (IN THIS ORDER) - 4h 15m",
     "build_label": "BUILD (live drill, no AI) - 2h",
     "total_label": "11h",
-    "learn_exact_label": "2h 41m"
+    "learn_exact_label": "4h 2m"
    },
    "schedule": [
     [
@@ -2944,11 +2940,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-14:15",
+     "14:00-15:45",
      "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "14:15-17:30",
+     "15:45-17:30",
      "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the examples, and rehearse the drill task in your head"
     ],
     [
@@ -3170,12 +3166,12 @@
     "Why put a human-approval step before an agent changes anything?"
    ],
    "times": {
-    "learn_minutes": 180,
-    "build_minutes": 210,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h",
-    "build_label": "BUILD - 3h 30m",
+    "learn_minutes": 195,
+    "build_minutes": 195,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h 15m",
+    "build_label": "BUILD - 3h 15m",
     "total_label": "9h 30m",
-    "learn_exact_label": "2h 50m"
+    "learn_exact_label": "3h 5m"
    },
    "schedule": [
     [
@@ -3195,11 +3191,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-14:30",
+     "14:00-14:45",
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "14:30-16:00",
+     "14:45-16:00",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -3266,12 +3262,12 @@
     "Where must an API key live: in the browser or on the server? Why?"
    ],
    "times": {
-    "learn_minutes": 60,
-    "build_minutes": 330,
-    "learn_label": "LEARN (IN THIS ORDER) - 1h",
-    "build_label": "BUILD - 5h 30m",
+    "learn_minutes": 90,
+    "build_minutes": 300,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
+    "build_label": "BUILD - 5h",
     "total_label": "9h 30m",
-    "learn_exact_label": "52 min"
+    "learn_exact_label": "1h 29m"
    },
    "schedule": [
     [
@@ -3283,11 +3279,11 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-11:30",
+     "10:30-12:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "11:30-13:00",
+     "12:00-13:00",
      "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -3362,12 +3358,12 @@
     "How would you keep this job's monthly cost close to zero?"
    ],
    "times": {
-    "learn_minutes": 90,
-    "build_minutes": 300,
-    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
-    "build_label": "BUILD - 5h",
+    "learn_minutes": 120,
+    "build_minutes": 270,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h",
+    "build_label": "BUILD - 4h 30m",
     "total_label": "11h",
-    "learn_exact_label": "1h 26m"
+    "learn_exact_label": "1h 50m"
    },
    "schedule": [
     [
@@ -3379,11 +3375,11 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-12:00",
+     "10:30-12:30",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "12:00-13:00",
+     "12:30-13:00",
      "EXTRA LEARNING (no gym today, this replaces the 16 (part 1 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
@@ -3391,11 +3387,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-14:30",
+     "14:00-15:00",
      "EXTRA LEARNING (no gym today, this replaces the 16 (part 2 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
-     "14:30-17:30",
+     "15:00-17:30",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -3630,12 +3626,12 @@
     "Whiteboard ShipReady at 100 customers: what breaks first?"
    ],
    "times": {
-    "learn_minutes": 330,
+    "learn_minutes": 345,
     "build_minutes": 120,
-    "learn_label": "LEARN (IN THIS ORDER) - 5h 30m",
+    "learn_label": "LEARN (IN THIS ORDER) - 5h 45m",
     "build_label": "BUILD (live drill, no AI) - 2h",
     "total_label": "11h",
-    "learn_exact_label": "5h 25m"
+    "learn_exact_label": "5h 45m"
    },
    "schedule": [
     [
@@ -3655,11 +3651,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-17:00",
+     "14:00-17:15",
      "LEARN (part 2 of 2): today's resources, slowly; pause and type out every example"
     ],
     [
-     "17:00-17:30",
+     "17:15-17:30",
      "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the examples, and rehearse the drill task in your head"
     ],
     [
@@ -3723,12 +3719,12 @@
     "Why is the ops dashboard internal (Streamlit) while customers get the TypeScript UI?"
    ],
    "times": {
-    "learn_minutes": 120,
-    "build_minutes": 270,
-    "learn_label": "LEARN (IN THIS ORDER) - 2h",
-    "build_label": "BUILD - 4h 30m",
+    "learn_minutes": 150,
+    "build_minutes": 240,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
+    "build_label": "BUILD - 4h",
     "total_label": "9h 30m",
-    "learn_exact_label": "1h 47m"
+    "learn_exact_label": "2h 22m"
    },
    "schedule": [
     [
@@ -3740,12 +3736,8 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-12:30",
+     "10:30-13:00",
      "LEARN: today's resources, in order; notes in your own words"
-    ],
-    [
-     "12:30-13:00",
-     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "13:00-14:00",
@@ -3753,7 +3745,7 @@
     ],
     [
      "14:00-16:00",
-     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "16:00-17:30",
@@ -3769,7 +3761,7 @@
     ],
     [
      "19:00-21:00",
-     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "21:00-21:45",

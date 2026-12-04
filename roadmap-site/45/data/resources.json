@@ -163,6 +163,20 @@
  },
  {
   "day": 1,
+  "url": "https://www.youtube.com/watch?v=6eBSHbLKuN0",
+  "why": "Anthropic's own 28-minute walkthrough of Claude Code: watch it first, then use the quickstart page as your setup checklist.",
+  "after_this_you_can": "Run a Claude Code session confidently in your own project.",
+  "type": "video",
+  "title": "Mastering Claude Code in 30 minutes",
+  "channel": "Anthropic",
+  "duration": "28 min",
+  "plan_minutes": 28,
+  "verified_on": "2026-12-05",
+  "id": "R012",
+  "order": 12
+ },
+ {
+  "day": 1,
   "url": "https://code.claude.com/docs/en/quickstart",
   "why": "Claude Code's official quickstart: install, sign in with your Claude Pro account, first session. Included in Pro, so no API key or extra cost.",
   "after_this_you_can": "Start Claude Code in your project and ask it about your code.",
@@ -173,8 +187,8 @@
   "http_status": 200,
   "plan_minutes": 27,
   "verified_on": "2026-12-05",
-  "id": "R012",
-  "order": 12
+  "id": "R013",
+  "order": 13
  },
  {
   "day": 2,
@@ -188,8 +202,8 @@
   "http_status": 200,
   "plan_minutes": 12,
   "verified_on": "2026-12-05",
-  "id": "R013",
-  "order": 13
+  "id": "R014",
+  "order": 14
  },
  {
   "day": 2,
@@ -203,8 +217,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R014",
-  "order": 14
+  "id": "R015",
+  "order": 15
  },
  {
   "day": 3,
@@ -217,8 +231,8 @@
   "duration": "1h 46m",
   "plan_minutes": 106,
   "verified_on": "2026-12-05",
-  "id": "R015",
-  "order": 15
+  "id": "R016",
+  "order": 16
  },
  {
   "day": 3,
@@ -231,8 +245,8 @@
   "duration": "1h 21m",
   "plan_minutes": 81,
   "verified_on": "2026-12-05",
-  "id": "R016",
-  "order": 16
+  "id": "R017",
+  "order": 17
  },
  {
   "day": 3,
@@ -246,8 +260,8 @@
   "http_status": 200,
   "plan_minutes": 18,
   "verified_on": "2026-12-05",
-  "id": "R017",
-  "order": 17
+  "id": "R018",
+  "order": 18
  },
  {
   "day": 4,
@@ -260,8 +274,8 @@
   "duration": "45 min",
   "plan_minutes": 45,
   "verified_on": "2026-12-05",
-  "id": "R018",
-  "order": 18
+  "id": "R019",
+  "order": 19
  },
  {
   "day": 4,
@@ -274,8 +288,8 @@
   "duration": "1h 32m",
   "plan_minutes": 92,
   "verified_on": "2026-12-05",
-  "id": "R019",
-  "order": 19
+  "id": "R020",
+  "order": 20
  },
  {
   "day": 4,
@@ -289,8 +303,8 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-05",
-  "id": "R020",
-  "order": 20
+  "id": "R021",
+  "order": 21
  },
  {
   "day": 4,
@@ -304,8 +318,22 @@
   "http_status": 200,
   "plan_minutes": 5,
   "verified_on": "2026-12-05",
-  "id": "R021",
-  "order": 21
+  "id": "R022",
+  "order": 22
+ },
+ {
+  "day": 4,
+  "url": "https://www.youtube.com/watch?v=yxa-DJuuTBI",
+  "why": "Corey Schafer's pathlib tutorial: the same ground as the docs, shown step by step. Watch first, then use the docs page for exact method names.",
+  "after_this_you_can": "Build, join and inspect file paths with pathlib.",
+  "type": "video",
+  "title": "Python Tutorial: Pathlib - The Modern Way to Handle File Paths",
+  "channel": "Corey Schafer",
+  "duration": "35 min",
+  "plan_minutes": 35,
+  "verified_on": "2026-12-05",
+  "id": "R023",
+  "order": 23
  },
  {
   "day": 4,
@@ -319,8 +347,8 @@
   "http_status": 200,
   "plan_minutes": 50,
   "verified_on": "2026-12-05",
-  "id": "R022",
-  "order": 22
+  "id": "R024",
+  "order": 24
  },
  {
   "day": 5,
@@ -333,8 +361,8 @@
   "duration": "1h 0m",
   "plan_minutes": 60,
   "verified_on": "2026-12-05",
-  "id": "R023",
-  "order": 23
+  "id": "R025",
+  "order": 25
  },
  {
   "day": 5,
@@ -347,8 +375,8 @@
   "duration": "27 min",
   "plan_minutes": 27,
   "verified_on": "2026-12-05",
-  "id": "R024",
-  "order": 24
+  "id": "R026",
+  "order": 26
  },
  {
   "day": 5,
@@ -362,8 +390,8 @@
   "http_status": 200,
   "plan_minutes": 42,
   "verified_on": "2026-12-05",
-  "id": "R025",
-  "order": 25
+  "id": "R027",
+  "order": 27
  },
  {
   "day": 5,
@@ -377,8 +405,8 @@
   "http_status": 200,
   "plan_minutes": 100,
   "verified_on": "2026-12-05",
-  "id": "R026",
-  "order": 26
+  "id": "R028",
+  "order": 28
  },
  {
   "day": 6,
@@ -391,8 +419,8 @@
   "duration": "2h 48m",
   "plan_minutes": 168,
   "verified_on": "2026-12-05",
-  "id": "R027",
-  "order": 27
+  "id": "R029",
+  "order": 29
  },
  {
   "day": 6,
@@ -405,8 +433,22 @@
   "duration": "2h 29m",
   "plan_minutes": 149,
   "verified_on": "2026-12-05",
-  "id": "R028",
-  "order": 28
+  "id": "R030",
+  "order": 30
+ },
+ {
+  "day": 6,
+  "url": "https://www.youtube.com/watch?v=CqvZ3vGoGs0",
+  "why": "Corey Schafer on imports and the standard library: watch first, then read the tutorial chapter for packages and __name__.",
+  "after_this_you_can": "Split code into modules and import them correctly.",
+  "type": "video",
+  "title": "Python Tutorial for Beginners 9: Import Modules and Exploring The Standard Library",
+  "channel": "Corey Schafer",
+  "duration": "22 min",
+  "plan_minutes": 22,
+  "verified_on": "2026-12-05",
+  "id": "R031",
+  "order": 31
  },
  {
   "day": 6,
@@ -420,8 +462,8 @@
   "http_status": 200,
   "plan_minutes": 20,
   "verified_on": "2026-12-05",
-  "id": "R029",
-  "order": 29
+  "id": "R032",
+  "order": 32
  },
  {
   "day": 7,
@@ -434,8 +476,8 @@
   "duration": "21 min",
   "plan_minutes": 21,
   "verified_on": "2026-12-05",
-  "id": "R030",
-  "order": 30
+  "id": "R033",
+  "order": 33
  },
  {
   "day": 7,
@@ -449,8 +491,8 @@
   "http_status": 200,
   "plan_minutes": 90,
   "verified_on": "2026-12-05",
-  "id": "R031",
-  "order": 31
+  "id": "R034",
+  "order": 34
  },
  {
   "day": 7,
@@ -464,8 +506,8 @@
   "http_status": 200,
   "plan_minutes": 28,
   "verified_on": "2026-12-05",
-  "id": "R032",
-  "order": 32
+  "id": "R035",
+  "order": 35
  },
  {
   "day": 7,
@@ -479,8 +521,22 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R033",
-  "order": 33
+  "id": "R036",
+  "order": 36
+ },
+ {
+  "day": 7,
+  "url": "https://www.youtube.com/watch?v=yj-wSRJwrrc",
+  "why": "Jason Liu's talk on why structured outputs with Pydantic matter for LLM apps. Watch first, then read the Pydantic and Gemini pages for the details.",
+  "after_this_you_can": "Explain why you validate LLM output with a Pydantic model.",
+  "type": "video",
+  "title": "Pydantic is all you need: Jason Liu",
+  "channel": "AI Engineer",
+  "duration": "18 min",
+  "plan_minutes": 18,
+  "verified_on": "2026-12-05",
+  "id": "R037",
+  "order": 37
  },
  {
   "day": 7,
@@ -494,8 +550,8 @@
   "http_status": 200,
   "plan_minutes": 38,
   "verified_on": "2026-12-05",
-  "id": "R034",
-  "order": 34
+  "id": "R038",
+  "order": 38
  },
  {
   "day": 7,
@@ -509,8 +565,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R035",
-  "order": 35
+  "id": "R039",
+  "order": 39
  },
  {
   "day": 8,
@@ -523,8 +579,8 @@
   "duration": "14 min",
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R036",
-  "order": 36
+  "id": "R040",
+  "order": 40
  },
  {
   "day": 8,
@@ -537,8 +593,8 @@
   "duration": "1h 17m",
   "plan_minutes": 77,
   "verified_on": "2026-12-05",
-  "id": "R037",
-  "order": 37
+  "id": "R041",
+  "order": 41
  },
  {
   "day": 8,
@@ -552,8 +608,8 @@
   "http_status": 200,
   "plan_minutes": 83,
   "verified_on": "2026-12-05",
-  "id": "R038",
-  "order": 38
+  "id": "R042",
+  "order": 42
  },
  {
   "day": 8,
@@ -566,8 +622,8 @@
   "duration": "51 min",
   "plan_minutes": 51,
   "verified_on": "2026-12-05",
-  "id": "R039",
-  "order": 39
+  "id": "R043",
+  "order": 43
  },
  {
   "day": 8,
@@ -581,8 +637,8 @@
   "http_status": 200,
   "plan_minutes": 26,
   "verified_on": "2026-12-05",
-  "id": "R040",
-  "order": 40
+  "id": "R044",
+  "order": 44
  },
  {
   "day": 10,
@@ -595,8 +651,8 @@
   "duration": "3 min",
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R041",
-  "order": 41
+  "id": "R045",
+  "order": 45
  },
  {
   "day": 10,
@@ -610,8 +666,8 @@
   "http_status": 200,
   "plan_minutes": 29,
   "verified_on": "2026-12-05",
-  "id": "R042",
-  "order": 42
+  "id": "R046",
+  "order": 46
  },
  {
   "day": 10,
@@ -625,8 +681,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R043",
-  "order": 43
+  "id": "R047",
+  "order": 47
  },
  {
   "day": 10,
@@ -640,8 +696,8 @@
   "http_status": 200,
   "plan_minutes": 35,
   "verified_on": "2026-12-05",
-  "id": "R044",
-  "order": 44
+  "id": "R048",
+  "order": 48
  },
  {
   "day": 10,
@@ -655,8 +711,8 @@
   "http_status": 200,
   "plan_minutes": 46,
   "verified_on": "2026-12-05",
-  "id": "R045",
-  "order": 45
+  "id": "R049",
+  "order": 49
  },
  {
   "day": 11,
@@ -669,8 +725,8 @@
   "duration": "7 min",
   "plan_minutes": 7,
   "verified_on": "2026-12-05",
-  "id": "R046",
-  "order": 46
+  "id": "R050",
+  "order": 50
  },
  {
   "day": 11,
@@ -683,8 +739,8 @@
   "duration": "2h 33m",
   "plan_minutes": 153,
   "verified_on": "2026-12-05",
-  "id": "R047",
-  "order": 47
+  "id": "R051",
+  "order": 51
  },
  {
   "day": 11,
@@ -697,8 +753,8 @@
   "duration": "10 min",
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R048",
-  "order": 48
+  "id": "R052",
+  "order": 52
  },
  {
   "day": 11,
@@ -711,8 +767,8 @@
   "duration": "14 min",
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R049",
-  "order": 49
+  "id": "R053",
+  "order": 53
  },
  {
   "day": 12,
@@ -725,8 +781,8 @@
   "duration": "2h 20m",
   "plan_minutes": 140,
   "verified_on": "2026-12-05",
-  "id": "R050",
-  "order": 50
+  "id": "R054",
+  "order": 54
  },
  {
   "day": 12,
@@ -740,8 +796,22 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R051",
-  "order": 51
+  "id": "R055",
+  "order": 55
+ },
+ {
+  "day": 12,
+  "url": "https://www.youtube.com/watch?v=Qb9s3UiMSTA",
+  "why": "Tech With Tim's asyncio tutorial: how async/await actually runs. Watch first, then read FastAPI's page on when to use async def.",
+  "after_this_you_can": "Explain the event loop and when async helps an API.",
+  "type": "video",
+  "title": "Asyncio in Python - Full Tutorial",
+  "channel": "Tech With Tim",
+  "duration": "25 min",
+  "plan_minutes": 25,
+  "verified_on": "2026-12-05",
+  "id": "R056",
+  "order": 56
  },
  {
   "day": 12,
@@ -755,8 +825,8 @@
   "http_status": 200,
   "plan_minutes": 22,
   "verified_on": "2026-12-05",
-  "id": "R052",
-  "order": 52
+  "id": "R057",
+  "order": 57
  },
  {
   "day": 12,
@@ -770,8 +840,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R053",
-  "order": 53
+  "id": "R058",
+  "order": 58
  },
  {
   "day": 12,
@@ -785,8 +855,8 @@
   "http_status": 200,
   "plan_minutes": 12,
   "verified_on": "2026-12-05",
-  "id": "R054",
-  "order": 54
+  "id": "R059",
+  "order": 59
  },
  {
   "day": 13,
@@ -800,8 +870,8 @@
   "http_status": 200,
   "plan_minutes": 4,
   "verified_on": "2026-12-05",
-  "id": "R055",
-  "order": 55
+  "id": "R060",
+  "order": 60
  },
  {
   "day": 13,
@@ -814,8 +884,8 @@
   "duration": "1h 5m",
   "plan_minutes": 65,
   "verified_on": "2026-12-05",
-  "id": "R056",
-  "order": 56
+  "id": "R061",
+  "order": 61
  },
  {
   "day": 13,
@@ -829,8 +899,8 @@
   "http_status": 200,
   "plan_minutes": 13,
   "verified_on": "2026-12-05",
-  "id": "R057",
-  "order": 57
+  "id": "R062",
+  "order": 62
  },
  {
   "day": 14,
@@ -843,8 +913,8 @@
   "duration": "25 min",
   "plan_minutes": 25,
   "verified_on": "2026-12-05",
-  "id": "R058",
-  "order": 58
+  "id": "R063",
+  "order": 63
  },
  {
   "day": 14,
@@ -858,8 +928,8 @@
   "http_status": 200,
   "plan_minutes": 16,
   "verified_on": "2026-12-05",
-  "id": "R059",
-  "order": 59
+  "id": "R064",
+  "order": 64
  },
  {
   "day": 14,
@@ -873,8 +943,8 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-05",
-  "id": "R060",
-  "order": 60
+  "id": "R065",
+  "order": 65
  },
  {
   "day": 14,
@@ -888,8 +958,8 @@
   "http_status": 200,
   "plan_minutes": 35,
   "verified_on": "2026-12-05",
-  "id": "R061",
-  "order": 61
+  "id": "R066",
+  "order": 66
  },
  {
   "day": 15,
@@ -903,8 +973,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R062",
-  "order": 62
+  "id": "R067",
+  "order": 67
  },
  {
   "day": 15,
@@ -918,8 +988,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R063",
-  "order": 63
+  "id": "R068",
+  "order": 68
  },
  {
   "day": 15,
@@ -933,8 +1003,8 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-05",
-  "id": "R064",
-  "order": 64
+  "id": "R069",
+  "order": 69
  },
  {
   "day": 15,
@@ -948,8 +1018,8 @@
   "http_status": 200,
   "plan_minutes": 5,
   "verified_on": "2026-12-05",
-  "id": "R065",
-  "order": 65
+  "id": "R070",
+  "order": 70
  },
  {
   "day": 15,
@@ -963,8 +1033,8 @@
   "http_status": 200,
   "plan_minutes": 6,
   "verified_on": "2026-12-05",
-  "id": "R066",
-  "order": 66
+  "id": "R071",
+  "order": 71
  },
  {
   "day": 15,
@@ -978,8 +1048,8 @@
   "http_status": 200,
   "plan_minutes": 31,
   "verified_on": "2026-12-05",
-  "id": "R067",
-  "order": 67
+  "id": "R072",
+  "order": 72
  },
  {
   "day": 17,
@@ -992,8 +1062,8 @@
   "duration": "2 min",
   "plan_minutes": 2,
   "verified_on": "2026-12-05",
-  "id": "R068",
-  "order": 68
+  "id": "R073",
+  "order": 73
  },
  {
   "day": 17,
@@ -1007,8 +1077,22 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R069",
-  "order": 69
+  "id": "R074",
+  "order": 74
+ },
+ {
+  "day": 17,
+  "url": "https://www.youtube.com/watch?v=jlLs6hfAga4",
+  "why": "CampusX dockerises a FastAPI app end to end. Watch first, then read FastAPI's own Docker page for best practices.",
+  "after_this_you_can": "Write a Dockerfile for a FastAPI service.",
+  "type": "video",
+  "title": "FastAPI + Docker Tutorial for Beginners | How to Dockerize a FastAPI API Application | CampusX",
+  "channel": "CampusX",
+  "duration": "19 min",
+  "plan_minutes": 19,
+  "verified_on": "2026-12-05",
+  "id": "R075",
+  "order": 75
  },
  {
   "day": 17,
@@ -1022,8 +1106,8 @@
   "http_status": 200,
   "plan_minutes": 25,
   "verified_on": "2026-12-05",
-  "id": "R070",
-  "order": 70
+  "id": "R076",
+  "order": 76
  },
  {
   "day": 17,
@@ -1037,8 +1121,8 @@
   "http_status": 200,
   "plan_minutes": 7,
   "verified_on": "2026-12-05",
-  "id": "R071",
-  "order": 71
+  "id": "R077",
+  "order": 77
  },
  {
   "day": 17,
@@ -1052,8 +1136,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R072",
-  "order": 72
+  "id": "R078",
+  "order": 78
  },
  {
   "day": 18,
@@ -1066,8 +1150,22 @@
   "duration": "1h 52m",
   "plan_minutes": 112,
   "verified_on": "2026-12-05",
-  "id": "R073",
-  "order": 73
+  "id": "R079",
+  "order": 79
+ },
+ {
+  "day": 18,
+  "url": "https://www.youtube.com/watch?v=aTDbySa7Nm8",
+  "why": "ritvikmath explains Cohen's kappa with a worked example. Watch first, then use the article for the formula and interpretation scales.",
+  "after_this_you_can": "Compute Cohen's kappa by hand and explain what it corrects for.",
+  "type": "video",
+  "title": "Cohen's Kappa : Data Science Basics",
+  "channel": "ritvikmath",
+  "duration": "11 min",
+  "plan_minutes": 11,
+  "verified_on": "2026-12-05",
+  "id": "R080",
+  "order": 80
  },
  {
   "day": 18,
@@ -1081,8 +1179,22 @@
   "http_status": 200,
   "plan_minutes": 26,
   "verified_on": "2026-12-05",
-  "id": "R074",
-  "order": 74
+  "id": "R081",
+  "order": 81
+ },
+ {
+  "day": 19,
+  "url": "https://www.youtube.com/watch?v=3rlYBCDK0K4",
+  "why": "Hamel Husain (the article's author) explains the core eval ideas in 15 minutes. Watch first, then read the article for the full method.",
+  "after_this_you_can": "Explain the three levels of evals.",
+  "type": "video",
+  "title": "AI Eval Concepts Explained in 15 Minutes",
+  "channel": "Hamel Husain",
+  "duration": "14 min",
+  "plan_minutes": 14,
+  "verified_on": "2026-12-05",
+  "id": "R082",
+  "order": 82
  },
  {
   "day": 19,
@@ -1096,8 +1208,8 @@
   "http_status": 200,
   "plan_minutes": 21,
   "verified_on": "2026-12-05",
-  "id": "R075",
-  "order": 75
+  "id": "R083",
+  "order": 83
  },
  {
   "day": 19,
@@ -1111,8 +1223,22 @@
   "http_status": 200,
   "plan_minutes": 125,
   "verified_on": "2026-12-05",
-  "id": "R076",
-  "order": 76
+  "id": "R084",
+  "order": 84
+ },
+ {
+  "day": 20,
+  "url": "https://www.youtube.com/watch?v=GL0XhAj5LPE",
+  "why": "Hamel Husain on the most common eval mistakes. Watch first, then read his LLM-as-judge guide.",
+  "after_this_you_can": "Spot the classic mistakes before you build a judge.",
+  "type": "video",
+  "title": "LLM Evals: Common Mistakes",
+  "channel": "Hamel Husain",
+  "duration": "28 min",
+  "plan_minutes": 28,
+  "verified_on": "2026-12-05",
+  "id": "R085",
+  "order": 85
  },
  {
   "day": 20,
@@ -1126,8 +1252,22 @@
   "http_status": 200,
   "plan_minutes": 41,
   "verified_on": "2026-12-05",
-  "id": "R077",
-  "order": 77
+  "id": "R086",
+  "order": 86
+ },
+ {
+  "day": 20,
+  "url": "https://www.youtube.com/watch?v=kP_aaFnXLmY",
+  "why": "Evidently AI's hands-on tutorial: build an LLM judge and align it with human labels, exactly today's F14 task. Watch it last, right before building.",
+  "after_this_you_can": "Build a judge and measure its agreement with your own labels.",
+  "type": "video",
+  "title": "3. Tutorial: How to create an LLM judge and align with human labels",
+  "channel": "Evidently AI",
+  "duration": "24 min",
+  "plan_minutes": 24,
+  "verified_on": "2026-12-05",
+  "id": "R087",
+  "order": 87
  },
  {
   "day": 20,
@@ -1140,8 +1280,22 @@
   "duration": "part 1 of 2: 0:00:00 to 2:08:37 = 2h 9m",
   "plan_minutes": 129,
   "verified_on": "2026-12-05",
-  "id": "R078",
-  "order": 78
+  "id": "R088",
+  "order": 88
+ },
+ {
+  "day": 21,
+  "url": "https://www.youtube.com/watch?v=FgxwCaL6UTA",
+  "why": "Simon Willison (the series' author) explains prompt injection in 12 minutes. Watch first, then read the posts.",
+  "after_this_you_can": "Explain why prompt injection is hard to fix.",
+  "type": "video",
+  "title": "Prompt Injection, explained",
+  "channel": "Simon Willison",
+  "duration": "12 min",
+  "plan_minutes": 12,
+  "verified_on": "2026-12-05",
+  "id": "R089",
+  "order": 89
  },
  {
   "day": 21,
@@ -1155,8 +1309,22 @@
   "http_status": 200,
   "plan_minutes": 30,
   "verified_on": "2026-12-05",
-  "id": "R079",
-  "order": 79
+  "id": "R090",
+  "order": 90
+ },
+ {
+  "day": 22,
+  "url": "https://www.youtube.com/watch?v=LzeC1AQ-U5o",
+  "why": "Eugene Yan (the article's author) presents the same building blocks in a 17-minute talk. Watch first, then read the article for depth.",
+  "after_this_you_can": "Name the core patterns of LLM products and where each fits.",
+  "type": "video",
+  "title": "Building Blocks for LLM Systems & Products: Eugene Yan",
+  "channel": "AI Engineer",
+  "duration": "17 min",
+  "plan_minutes": 17,
+  "verified_on": "2026-12-05",
+  "id": "R091",
+  "order": 91
  },
  {
   "day": 22,
@@ -1170,8 +1338,8 @@
   "http_status": 200,
   "plan_minutes": 67,
   "verified_on": "2026-12-05",
-  "id": "R080",
-  "order": 80
+  "id": "R092",
+  "order": 92
  },
  {
   "day": 22,
@@ -1185,8 +1353,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R081",
-  "order": 81
+  "id": "R093",
+  "order": 93
  },
  {
   "day": 25,
@@ -1200,8 +1368,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R082",
-  "order": 82
+  "id": "R094",
+  "order": 94
  },
  {
   "day": 25,
@@ -1214,8 +1382,8 @@
   "duration": "9 min",
   "plan_minutes": 9,
   "verified_on": "2026-12-05",
-  "id": "R083",
-  "order": 83
+  "id": "R095",
+  "order": 95
  },
  {
   "day": 25,
@@ -1229,8 +1397,8 @@
   "http_status": 200,
   "plan_minutes": 9,
   "verified_on": "2026-12-05",
-  "id": "R084",
-  "order": 84
+  "id": "R096",
+  "order": 96
  },
  {
   "day": 25,
@@ -1244,8 +1412,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R085",
-  "order": 85
+  "id": "R097",
+  "order": 97
  },
  {
   "day": 25,
@@ -1258,8 +1426,8 @@
   "duration": "part 2 of 2: 2:08:37 to end = 2h 12m",
   "plan_minutes": 132,
   "verified_on": "2026-12-05",
-  "id": "R086",
-  "order": 86
+  "id": "R098",
+  "order": 98
  },
  {
   "day": 26,
@@ -1273,8 +1441,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R087",
-  "order": 87
+  "id": "R099",
+  "order": 99
  },
  {
   "day": 26,
@@ -1288,8 +1456,22 @@
   "http_status": 200,
   "plan_minutes": 60,
   "verified_on": "2026-12-05",
-  "id": "R088",
-  "order": 88
+  "id": "R100",
+  "order": 100
+ },
+ {
+  "day": 26,
+  "url": "https://www.youtube.com/watch?v=uhJJgc-0iTQ",
+  "why": "Anthropic on building more effective agents: watch first for the big picture, then read the tools and context-engineering posts.",
+  "after_this_you_can": "Explain what makes an agent effective in practice.",
+  "type": "video",
+  "title": "Building more effective AI agents",
+  "channel": "Anthropic",
+  "duration": "19 min",
+  "plan_minutes": 19,
+  "verified_on": "2026-12-05",
+  "id": "R101",
+  "order": 101
  },
  {
   "day": 26,
@@ -1303,8 +1485,22 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-05",
-  "id": "R089",
-  "order": 89
+  "id": "R102",
+  "order": 102
+ },
+ {
+  "day": 26,
+  "url": "https://www.youtube.com/watch?v=BBPQYtR7oUk",
+  "why": "Google Cloud Tech explains context engineering in 10 minutes. Watch first, then read Anthropic's post.",
+  "after_this_you_can": "Explain context engineering vs prompt engineering.",
+  "type": "video",
+  "title": "Context engineering explained: What every AI developer should know",
+  "channel": "Google Cloud Tech",
+  "duration": "10 min",
+  "plan_minutes": 10,
+  "verified_on": "2026-12-05",
+  "id": "R103",
+  "order": 103
  },
  {
   "day": 26,
@@ -1318,8 +1514,8 @@
   "http_status": 200,
   "plan_minutes": 16,
   "verified_on": "2026-12-05",
-  "id": "R090",
-  "order": 90
+  "id": "R104",
+  "order": 104
  },
  {
   "day": 27,
@@ -1333,8 +1529,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R091",
-  "order": 91
+  "id": "R105",
+  "order": 105
  },
  {
   "day": 28,
@@ -1348,8 +1544,8 @@
   "http_status": 200,
   "plan_minutes": 4,
   "verified_on": "2026-12-05",
-  "id": "R092",
-  "order": 92
+  "id": "R106",
+  "order": 106
  },
  {
   "day": 28,
@@ -1363,8 +1559,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R093",
-  "order": 93
+  "id": "R107",
+  "order": 107
  },
  {
   "day": 28,
@@ -1378,8 +1574,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R094",
-  "order": 94
+  "id": "R108",
+  "order": 108
  },
  {
   "day": 28,
@@ -1393,8 +1589,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-05",
-  "id": "R095",
-  "order": 95
+  "id": "R109",
+  "order": 109
  },
  {
   "day": 29,
@@ -1408,8 +1604,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-05",
-  "id": "R096",
-  "order": 96
+  "id": "R110",
+  "order": 110
  },
  {
   "day": 29,
@@ -1423,8 +1619,8 @@
   "http_status": 200,
   "plan_minutes": 118,
   "verified_on": "2026-12-05",
-  "id": "R097",
-  "order": 97
+  "id": "R111",
+  "order": 111
  },
  {
   "day": 29,
@@ -1438,8 +1634,8 @@
   "http_status": 200,
   "plan_minutes": 46,
   "verified_on": "2026-12-05",
-  "id": "R098",
-  "order": 98
+  "id": "R112",
+  "order": 112
  },
  {
   "day": 31,
@@ -1453,8 +1649,8 @@
   "http_status": 200,
   "plan_minutes": 21,
   "verified_on": "2026-12-05",
-  "id": "R099",
-  "order": 99
+  "id": "R113",
+  "order": 113
  },
  {
   "day": 31,
@@ -1468,8 +1664,22 @@
   "http_status": 200,
   "plan_minutes": 35,
   "verified_on": "2026-12-05",
-  "id": "R100",
-  "order": 100
+  "id": "R114",
+  "order": 114
+ },
+ {
+  "day": 31,
+  "url": "https://www.youtube.com/watch?v=Ua6LDIOVN1s",
+  "why": "Tiger Data's 47-minute pgvector deep dive (indexes, tuning, pitfalls). Watch first, then use the README for exact syntax.",
+  "after_this_you_can": "Choose a pgvector index and tune it.",
+  "type": "video",
+  "title": "18 Months of Pgvector Learnings in 47 Minutes (Tutorial)",
+  "channel": "Tiger Data (creators of TimescaleDB)",
+  "duration": "47 min",
+  "plan_minutes": 47,
+  "verified_on": "2026-12-05",
+  "id": "R115",
+  "order": 115
  },
  {
   "day": 31,
@@ -1483,8 +1693,8 @@
   "http_status": 200,
   "plan_minutes": 28,
   "verified_on": "2026-12-05",
-  "id": "R101",
-  "order": 101
+  "id": "R116",
+  "order": 116
  },
  {
   "day": 31,
@@ -1498,8 +1708,8 @@
   "http_status": 200,
   "plan_minutes": 16,
   "verified_on": "2026-12-05",
-  "id": "R102",
-  "order": 102
+  "id": "R117",
+  "order": 117
  },
  {
   "day": 31,
@@ -1513,8 +1723,8 @@
   "http_status": 200,
   "plan_minutes": 9,
   "verified_on": "2026-12-05",
-  "id": "R103",
-  "order": 103
+  "id": "R118",
+  "order": 118
  },
  {
   "day": 31,
@@ -1527,8 +1737,22 @@
   "duration": "23 min",
   "plan_minutes": 23,
   "verified_on": "2026-12-05",
-  "id": "R104",
-  "order": 104
+  "id": "R119",
+  "order": 119
+ },
+ {
+  "day": 31,
+  "url": "https://www.youtube.com/watch?v=zmdjNSmRXF4",
+  "why": "Corey Schafer's pandas Part 2: selecting rows and columns. Watch first, then skim '10 minutes to pandas'.",
+  "after_this_you_can": "Select, filter and group rows in a DataFrame.",
+  "type": "video",
+  "title": "Python Pandas Tutorial (Part 2): DataFrame and Series Basics - Selecting Rows and Columns",
+  "channel": "Corey Schafer",
+  "duration": "34 min",
+  "plan_minutes": 34,
+  "verified_on": "2026-12-05",
+  "id": "R120",
+  "order": 120
  },
  {
   "day": 31,
@@ -1542,8 +1766,8 @@
   "http_status": 200,
   "plan_minutes": 29,
   "verified_on": "2026-12-05",
-  "id": "R105",
-  "order": 105
+  "id": "R121",
+  "order": 121
  },
  {
   "day": 32,
@@ -1557,8 +1781,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-05",
-  "id": "R106",
-  "order": 106
+  "id": "R122",
+  "order": 122
  },
  {
   "day": 33,
@@ -1572,8 +1796,8 @@
   "http_status": 200,
   "plan_minutes": 22,
   "verified_on": "2026-12-05",
-  "id": "R107",
-  "order": 107
+  "id": "R123",
+  "order": 123
  },
  {
   "day": 33,
@@ -1587,8 +1811,8 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-05",
-  "id": "R108",
-  "order": 108
+  "id": "R124",
+  "order": 124
  },
  {
   "day": 34,
@@ -1602,8 +1826,8 @@
   "http_status": 200,
   "plan_minutes": 107,
   "verified_on": "2026-12-05",
-  "id": "R109",
-  "order": 109
+  "id": "R125",
+  "order": 125
  },
  {
   "day": 34,
@@ -1617,8 +1841,22 @@
   "http_status": 200,
   "plan_minutes": 18,
   "verified_on": "2026-12-05",
-  "id": "R110",
-  "order": 110
+  "id": "R126",
+  "order": 126
+ },
+ {
+  "day": 34,
+  "url": "https://www.youtube.com/watch?v=D7_ipDqhtwk",
+  "why": "Barry Zhang (Anthropic) on how they build effective agents. Watch first, then read how their multi-agent research system works.",
+  "after_this_you_can": "Explain when an orchestrator with subagents beats one agent.",
+  "type": "video",
+  "title": "How We Build Effective Agents: Barry Zhang, Anthropic",
+  "channel": "AI Engineer",
+  "duration": "15 min",
+  "plan_minutes": 15,
+  "verified_on": "2026-12-05",
+  "id": "R127",
+  "order": 127
  },
  {
   "day": 34,
@@ -1632,8 +1870,8 @@
   "http_status": 200,
   "plan_minutes": 20,
   "verified_on": "2026-12-05",
-  "id": "R111",
-  "order": 111
+  "id": "R128",
+  "order": 128
  },
  {
   "day": 34,
@@ -1647,8 +1885,22 @@
   "http_status": 200,
   "plan_minutes": 25,
   "verified_on": "2026-12-05",
-  "id": "R112",
-  "order": 112
+  "id": "R129",
+  "order": 129
+ },
+ {
+  "day": 35,
+  "url": "https://www.youtube.com/watch?v=NNS4a9_nY44",
+  "why": "Traversy Media's TypeScript crash course. Watch first, then read the handbook page on everyday types.",
+  "after_this_you_can": "Read and write everyday TypeScript types.",
+  "type": "video",
+  "title": "TypeScript Crash Course 2027: Everything You Need To Know",
+  "channel": "Traversy Media",
+  "duration": "22 min",
+  "plan_minutes": 22,
+  "verified_on": "2026-12-05",
+  "id": "R130",
+  "order": 130
  },
  {
   "day": 35,
@@ -1662,8 +1914,8 @@
   "http_status": 200,
   "plan_minutes": 27,
   "verified_on": "2026-12-05",
-  "id": "R113",
-  "order": 113
+  "id": "R131",
+  "order": 131
  },
  {
   "day": 35,
@@ -1677,8 +1929,22 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R114",
-  "order": 114
+  "id": "R132",
+  "order": 132
+ },
+ {
+  "day": 35,
+  "url": "https://www.youtube.com/watch?v=gSSsZReIFRk",
+  "why": "Vercel's own video on App Router routing and data fetching. Watch first, then read the docs page.",
+  "after_this_you_can": "Fetch data in a Next.js page the right way.",
+  "type": "video",
+  "title": "Next.js App Router: Routing, Data Fetching, Caching",
+  "channel": "Vercel",
+  "duration": "15 min",
+  "plan_minutes": 15,
+  "verified_on": "2026-12-05",
+  "id": "R133",
+  "order": 133
  },
  {
   "day": 35,
@@ -1692,8 +1958,22 @@
   "http_status": 200,
   "plan_minutes": 15,
   "verified_on": "2026-12-05",
-  "id": "R115",
-  "order": 115
+  "id": "R134",
+  "order": 134
+ },
+ {
+  "day": 36,
+  "url": "https://www.youtube.com/watch?v=23fE57EFRK4",
+  "why": "A full walkthrough of deploying a Lambda function from a container image. Watch first, then follow AWS's guide.",
+  "after_this_you_can": "Deploy a Python Lambda from a container image.",
+  "type": "video",
+  "title": "AWS Lambda Container Image tutorial",
+  "channel": "Srce Cde",
+  "duration": "24 min",
+  "plan_minutes": 24,
+  "verified_on": "2026-12-05",
+  "id": "R135",
+  "order": 135
  },
  {
   "day": 36,
@@ -1707,8 +1987,8 @@
   "http_status": 200,
   "plan_minutes": 19,
   "verified_on": "2026-12-05",
-  "id": "R116",
-  "order": 116
+  "id": "R136",
+  "order": 136
  },
  {
   "day": 36,
@@ -1721,8 +2001,8 @@
   "duration": "part 1 of 2: 0:00:00 to 1:06:39 = 1h 7m",
   "plan_minutes": 67,
   "verified_on": "2026-12-05",
-  "id": "R117",
-  "order": 117
+  "id": "R137",
+  "order": 137
  },
  {
   "day": 38,
@@ -1735,8 +2015,8 @@
   "duration": "part 2 of 2: 1:06:39 to end = 1h 40m",
   "plan_minutes": 100,
   "verified_on": "2026-12-05",
-  "id": "R118",
-  "order": 118
+  "id": "R138",
+  "order": 138
  },
  {
   "day": 38,
@@ -1749,8 +2029,8 @@
   "duration": "32 min",
   "plan_minutes": 32,
   "verified_on": "2026-12-05",
-  "id": "R119",
-  "order": 119
+  "id": "R139",
+  "order": 139
  },
  {
   "day": 38,
@@ -1764,8 +2044,8 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-05",
-  "id": "R120",
-  "order": 120
+  "id": "R140",
+  "order": 140
  },
  {
   "day": 38,
@@ -1779,8 +2059,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R121",
-  "order": 121
+  "id": "R141",
+  "order": 141
  },
  {
   "day": 39,
@@ -1794,8 +2074,8 @@
   "http_status": 200,
   "plan_minutes": 41,
   "verified_on": "2026-12-05",
-  "id": "R122",
-  "order": 122
+  "id": "R142",
+  "order": 142
  },
  {
   "day": 39,
@@ -1808,8 +2088,8 @@
   "duration": "3h 31m",
   "plan_minutes": 211,
   "verified_on": "2026-12-05",
-  "id": "R123",
-  "order": 123
+  "id": "R143",
+  "order": 143
  },
  {
   "day": 39,
@@ -1823,8 +2103,8 @@
   "http_status": 200,
   "plan_minutes": 5,
   "verified_on": "2026-12-05",
-  "id": "R124",
-  "order": 124
+  "id": "R144",
+  "order": 144
  },
  {
   "day": 39,
@@ -1838,8 +2118,22 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R125",
-  "order": 125
+  "id": "R145",
+  "order": 145
+ },
+ {
+  "day": 39,
+  "url": "https://www.youtube.com/watch?v=C_GG5g38vLU",
+  "why": "Tejas Kumar's AI Engineer talk: a deep dive on agent harnesses. Watch first, then read OpenAI's post.",
+  "after_this_you_can": "Explain the parts of an agent harness.",
+  "type": "video",
+  "title": "Harnesses in AI: A Deep Dive — Tejas Kumar, IBM",
+  "channel": "AI Engineer",
+  "duration": "20 min",
+  "plan_minutes": 20,
+  "verified_on": "2026-12-05",
+  "id": "R146",
+  "order": 146
  },
  {
   "day": 39,
@@ -1853,8 +2147,8 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-05",
-  "id": "R126",
-  "order": 126
+  "id": "R147",
+  "order": 147
  },
  {
   "day": 39,
@@ -1868,8 +2162,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-05",
-  "id": "R127",
-  "order": 127
+  "id": "R148",
+  "order": 148
  },
  {
   "day": 39,
@@ -1883,8 +2177,8 @@
   "http_status": 200,
   "plan_minutes": 37,
   "verified_on": "2026-12-05",
-  "id": "R128",
-  "order": 128
+  "id": "R149",
+  "order": 149
  },
  {
   "day": 40,
@@ -1897,8 +2191,22 @@
   "duration": "30 min",
   "plan_minutes": 30,
   "verified_on": "2026-12-05",
-  "id": "R129",
-  "order": 129
+  "id": "R150",
+  "order": 150
+ },
+ {
+  "day": 40,
+  "url": "https://www.youtube.com/watch?v=qBHfQT3YtyY",
+  "why": "The authors' own talk, 'Lessons From A Year Building With LLMs'. Watch first, then read the full write-up.",
+  "after_this_you_can": "Name the tactical, operational and strategic lessons.",
+  "type": "video",
+  "title": "Lessons From A Year Building With LLMs",
+  "channel": "AI Engineer",
+  "duration": "35 min",
+  "plan_minutes": 35,
+  "verified_on": "2026-12-05",
+  "id": "R151",
+  "order": 151
  },
  {
   "day": 40,
@@ -1912,8 +2220,8 @@
   "http_status": 200,
   "plan_minutes": 74,
   "verified_on": "2026-12-05",
-  "id": "R130",
-  "order": 130
+  "id": "R152",
+  "order": 152
  },
  {
   "day": 40,
@@ -1927,8 +2235,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R131",
-  "order": 131
+  "id": "R153",
+  "order": 153
  },
  {
   "day": 41,
@@ -1942,8 +2250,8 @@
   "http_status": 200,
   "plan_minutes": 4,
   "verified_on": "2026-12-05",
-  "id": "R132",
-  "order": 132
+  "id": "R154",
+  "order": 154
  },
  {
   "day": 41,
@@ -1956,8 +2264,8 @@
   "duration": "2h 5m",
   "plan_minutes": 125,
   "verified_on": "2026-12-05",
-  "id": "R133",
-  "order": 133
+  "id": "R155",
+  "order": 155
  },
  {
   "day": 42,
@@ -1971,8 +2279,8 @@
   "http_status": 200,
   "plan_minutes": 13,
   "verified_on": "2026-12-05",
-  "id": "R134",
-  "order": 134
+  "id": "R156",
+  "order": 156
  },
  {
   "day": 42,
@@ -1986,8 +2294,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R135",
-  "order": 135
+  "id": "R157",
+  "order": 157
  },
  {
   "day": 42,
@@ -2001,8 +2309,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-05",
-  "id": "R136",
-  "order": 136
+  "id": "R158",
+  "order": 158
  },
  {
   "day": 43,
@@ -2016,8 +2324,8 @@
   "http_status": 200,
   "plan_minutes": 18,
   "verified_on": "2026-12-05",
-  "id": "R137",
-  "order": 137
+  "id": "R159",
+  "order": 159
  },
  {
   "day": 43,
@@ -2031,7 +2339,7 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-05",
-  "id": "R138",
-  "order": 138
+  "id": "R160",
+  "order": 160
  }
 ]

@@ -241,7 +241,7 @@
     "Git: commit, push, branch, pull request",
     "uv projects, pytest, ruff"
    ],
-   "build": "SETUP FIRST (about 1 h 30 min): check uv, Python 3.12, git and gh; install the Exercism CLI, join the Python track and submit hello-world; install Claude Code, sign in with Claude Pro and add {\"attribution\": {\"commit\": \"\"}} to ~/.claude/settings.json (you write and commit the code). THEN F01: Create the project yourself with uv: a `shipready` package with a version number and a small text helper (word and character counts) with tests. Every later feature plugs into this structure, and CI checks it on every pull request. Done when: `uv init --package` project with `src/shipready/__init__.py` holding __version__; text_stats(text) returns word and character counts; 2 tests pass with `uv run pytest`; `uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop).",
+   "build": "SETUP (1 h 30 min, in the 15:30 slot after the lessons): check uv, Python 3.12, git and gh; install the Exercism CLI, join the Python track and submit hello-world; install Claude Code, sign in with Claude Pro and add {\"attribution\": {\"commit\": \"\"}} to ~/.claude/settings.json (you write and commit the code). THEN F01: Create the project yourself with uv: a `shipready` package with a version number and a small text helper (word and character counts) with tests. Every later feature plugs into this structure, and CI checks it on every pull request. Done when: `uv init --package` project with `src/shipready/__init__.py` holding __version__; text_stats(text) returns word and character counts; 2 tests pass with `uv run pytest`; `uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop).",
    "deliverable": "First commit of the starter files, then a PR that closes #1 (F01); learning-log/day-01.md",
    "job_hunt": "Apply to Celonis Galaxy Graduate Program (Bangalore).",
    "ship": {
@@ -249,11 +249,6 @@
     "title": "Project setup: a uv package with tests and a clean lint",
     "issue": 1,
     "release": "v0.1.0"
-   },
-   "exercism": {
-    "slug": "guidos-gorgeous-lasagna",
-    "why": "Variables, functions and docstrings: today's Python basics.",
-    "url": "https://exercism.org/tracks/python/exercises/guidos-gorgeous-lasagna"
    },
    "explain": [
     "What does `uv run` do that plain `python` doesn't?",
@@ -264,8 +259,8 @@
     "learn_minutes": 240,
     "build_minutes": 150,
     "learn_label": "LEARN (IN THIS ORDER) - 4h",
-    "build_label": "BUILD - 2h 30m",
-    "total_label": "11h",
+    "build_label": "BUILD - 2h 30m (+ 1h 30m setup at 15:30)",
+    "total_label": "9h 45m",
     "learn_exact_label": "3h 50m"
    },
    "schedule": [
@@ -274,40 +269,48 @@
      "Breakfast + fresh-up"
     ],
     [
-     "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "10:00-10:15",
+     "PLAN: read today's goal and issue #1 (no Exercism today: Day 1's exercise is tomorrow morning)"
     ],
     [
-     "10:30-13:00",
-     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
+     "10:15-13:00",
+     "LEARN (part 1 of 2): today's resources, in order; notes in your own words; a 10-minute break every hour"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-15:30",
-     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
+     "14:00-15:15",
+     "LEARN (part 2 of 2): finish today's resources"
+    ],
+    [
+     "15:15-15:30",
+     "Break"
     ],
     [
      "15:30-17:00",
-     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
+     "SETUP (the gym slot; no gym on Saturdays): check uv, Python 3.12, git, gh; Exercism CLI + hello-world; Claude Code with co-author lines off"
     ],
     [
-     "17:00-17:30",
-     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
-    ],
-    [
-     "17:30-18:00",
-     "Rest + a snack"
+     "17:00-18:00",
+     "Rest + a snack (a real break: away from the screen)"
     ],
     [
      "18:00-19:00",
-     "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then connection and referral messages (40 min)"
+     "BUILD (part 1 of 2): F01 on a branch; no post today (posting starts tomorrow). If setup ran over, finish it here first"
     ],
     [
-     "19:00-21:00",
-     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "19:00-19:15",
+     "Break"
+    ],
+    [
+     "19:15-20:45",
+     "BUILD (part 2 of 2): F01 with a test. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "20:45-21:00",
+     "Stretch / buffer"
     ],
     [
      "21:00-21:45",
@@ -315,15 +318,19 @@
     ],
     [
      "21:45-23:15",
-     "SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); CHANGELOG line, PR 'Closes #N', merge on green CI; 'Explain it' out loud; learning log. Then JOB APPLICATIONS (30 min)"
+     "SHIP (60 min): lint + tests, a Claude Code review of your diff (it reviews, you fix), CHANGELOG line, PR 'Closes #1', merge on green CI; learning log. Then JOB APPLICATIONS (30 min)"
     ],
     [
      "23:15-23:30",
      "Break"
     ],
     [
-     "23:30-02:00",
-     "Your own work (outside this plan)"
+     "23:30-01:00",
+     "BUFFER, only if setup or F01 ran over; otherwise rest (no new work)"
+    ],
+    [
+     "01:00-02:00",
+     "Wind down; sleep by 02:00"
     ]
    ]
   },
@@ -340,16 +347,21 @@
    "build": "No feature today. 1) FREE ACCOUNTS (sign in with GitHub where offered): Google AI Studio (create a Gemini API key), Groq (API key), Notion, Render, Neon, Streamlit Community Cloud, UptimeRobot, DeepLearning.AI (for the 4 short courses) and a free Slack workspace (Day 43). AWS needs a card, so create it only on Day 36. Save every key in a password manager only; on Day 5 they go into a git-ignored .env, never into code, commits, chats or logs. 2) DOCKER: install Docker Desktop and run `docker run hello-world`. 3) JOB HUNT: create the application tracker and add 10 target companies. 4) Write learning-log/day-02.md. Then rest.",
    "deliverable": "Every account and key ready (in a password manager); Docker runs hello-world; tracker with 10 companies; learning-log/day-02.md",
    "job_hunt": "Create the tracker + add 10 target companies",
+   "exercism": {
+    "slug": "guidos-gorgeous-lasagna",
+    "why": "Yesterday's concepts, from memory: variables, functions and docstrings: today's Python basics.",
+    "url": "https://exercism.org/tracks/python/exercises/guidos-gorgeous-lasagna"
+   },
    "explain": [
     "Why must an API key never appear in code, a commit or a chat?",
     "What is Docker, in one sentence, and why will ShipReady need it?"
    ],
    "times": {
     "learn_minutes": 30,
-    "build_minutes": 180,
+    "build_minutes": 170,
     "learn_label": "LEARN (IN THIS ORDER) - 30 min",
-    "build_label": "BUILD (setup) - 3h",
-    "total_label": "5h 45m",
+    "build_label": "BUILD (setup) - 2h 50m",
+    "total_label": "5h 35m",
     "learn_exact_label": "26 min"
    },
    "schedule": [
@@ -358,11 +370,15 @@
      "Breakfast + fresh-up"
     ],
     [
-     "10:00-10:30",
+     "10:00-10:20",
+     "EXERCISM: yesterday's exercise, from memory (no AI)"
+    ],
+    [
+     "10:20-10:50",
      "LEARN: the setup guides for today, in order"
     ],
     [
-     "10:30-13:00",
+     "10:50-13:00",
      "SETUP (part 1 of 2): free accounts and API keys (into a password manager), Docker Desktop + hello-world"
     ],
     [
@@ -370,19 +386,19 @@
      "Lunch + break"
     ],
     [
-     "14:00-14:30",
+     "14:00-14:40",
      "SETUP (part 2 of 2): free accounts and API keys (into a password manager), Docker Desktop + hello-world"
     ],
     [
-     "14:30-15:15",
+     "14:40-15:25",
      "JOB HUNT: create the application tracker and add 10 target companies"
     ],
     [
-     "15:15-15:45",
+     "15:25-15:55",
      "Write learning-log/day-02.md; answer the 'Explain it' questions"
     ],
     [
-     "15:45-16:00",
+     "15:55-16:00",
      "BUFFER: catch up on anything unfinished, or stop early"
     ],
     [
@@ -423,11 +439,6 @@
     "issue": 2,
     "release": "v0.1.0"
    },
-   "exercism": {
-    "slug": "ghost-gobble-arcade-game",
-    "why": "Booleans and logic, from today's CS50P lectures.",
-    "url": "https://exercism.org/tracks/python/exercises/ghost-gobble-arcade-game"
-   },
    "explain": [
     "Walk through chunk_text on a 25-character text with size 10 and overlap 3: what are the chunks?",
     "Why overlap at all? What breaks with 0 overlap, and with overlap ≥ size?",
@@ -448,7 +459,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN: open today's issue and re-read yesterday's learning log (no Exercism this morning)"
     ],
     [
      "10:30-13:00",
@@ -521,9 +532,9 @@
     "release": "v0.1.0"
    },
    "exercism": {
-    "slug": "currency-exchange",
-    "why": "Numbers and arithmetic in functions.",
-    "url": "https://exercism.org/tracks/python/exercises/currency-exchange"
+    "slug": "ghost-gobble-arcade-game",
+    "why": "Yesterday's concepts, from memory: booleans and logic, from today's CS50P lectures.",
+    "url": "https://exercism.org/tracks/python/exercises/ghost-gobble-arcade-game"
    },
    "explain": [
     "Why is the API key in .env and not in the code, and what stops .env being committed?",
@@ -545,7 +556,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -617,9 +628,9 @@
     "release": "v0.1.0"
    },
    "exercism": {
-    "slug": "meltdown-mitigation",
-    "why": "if / elif / else, which your provider switch uses today.",
-    "url": "https://exercism.org/tracks/python/exercises/meltdown-mitigation"
+    "slug": "currency-exchange",
+    "why": "Yesterday's concepts, from memory: numbers and arithmetic in functions.",
+    "url": "https://exercism.org/tracks/python/exercises/currency-exchange"
    },
    "explain": [
     "What is a token, and why do you pay per token?",
@@ -641,7 +652,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -708,9 +719,9 @@
    "deliverable": "Drill notes in learning-log/day-06.md (time taken, where you got stuck, what you looked up); optional refactor PR; 2 Exercism exercises done",
    "job_hunt": "1 application + 3 outreach",
    "exercism": {
-    "slug": "little-sisters-vocab",
-    "why": "Strings: the raw material of every document and prompt.",
-    "url": "https://exercism.org/tracks/python/exercises/little-sisters-vocab"
+    "slug": "meltdown-mitigation",
+    "why": "Yesterday's concepts, from memory: if / elif / else, which your provider switch uses today.",
+    "url": "https://exercism.org/tracks/python/exercises/meltdown-mitigation"
    },
    "explain": [
     "What's the difference between a class and an object? Show it in 5 lines.",
@@ -732,7 +743,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: yesterday's Exercism exercise (15–20 min, no AI), then today's plan"
     ],
     [
      "10:30-13:00",
@@ -796,9 +807,9 @@
     "release": "v0.1.0"
    },
    "exercism": {
-    "slug": "little-sisters-essay",
-    "why": "String methods for cleaning model output before parsing JSON.",
-    "url": "https://exercism.org/tracks/python/exercises/little-sisters-essay"
+    "slug": "little-sisters-vocab",
+    "why": "Yesterday's concepts, from memory: strings: the raw material of every document and prompt.",
+    "url": "https://exercism.org/tracks/python/exercises/little-sisters-vocab"
    },
    "explain": [
     "Why does the wait double between retries, and why add random jitter?",
@@ -820,7 +831,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -893,9 +904,9 @@
     "release": "v0.1.0"
    },
    "exercism": {
-    "slug": "card-games",
-    "why": "Lists: logs, chunks and results are all lists.",
-    "url": "https://exercism.org/tracks/python/exercises/card-games"
+    "slug": "little-sisters-essay",
+    "why": "Yesterday's concepts, from memory: string methods for cleaning model output before parsing JSON.",
+    "url": "https://exercism.org/tracks/python/exercises/little-sisters-essay"
    },
    "explain": [
     "Work out the cost of a call with 1,200 input and 300 output tokens from Gemini's price page.",
@@ -917,7 +928,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -984,6 +995,11 @@
     "version": "v0.1.0",
     "title": "Loads, chunks and talks to a real LLM"
    },
+   "exercism": {
+    "slug": "card-games",
+    "why": "Yesterday's concepts, from memory: lists: logs, chunks and results are all lists.",
+    "url": "https://exercism.org/tracks/python/exercises/card-games"
+   },
    "explain": [
     "Explain v0.1.0 to a non-engineer in 60 seconds."
    ],
@@ -1001,7 +1017,11 @@
      "Breakfast + fresh-up"
     ],
     [
-     "10:00-12:00",
+     "10:00-10:20",
+     "EXERCISM: yesterday's exercise, from memory (no AI)"
+    ],
+    [
+     "10:20-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
@@ -1067,11 +1087,6 @@
     "issue": 7,
     "release": "v0.2.0"
    },
-   "exercism": {
-    "slug": "chaitanas-colossal-coaster",
-    "why": "List methods (append, insert, sort) for building an index.",
-    "url": "https://exercism.org/tracks/python/exercises/chaitanas-colossal-coaster"
-   },
    "explain": [
     "What is an embedding, in one sentence a buyer would understand?",
     "Your 2,000 chunks hit the free-tier rate limit. What do you do?",
@@ -1093,7 +1108,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN: open today's issue and re-read yesterday's learning log (no Exercism this morning)"
     ],
     [
      "10:30-12:45",
@@ -1165,9 +1180,9 @@
     "release": "v0.2.0"
    },
    "exercism": {
-    "slug": "black-jack",
-    "why": "Comparisons, the heart of ranking chunks by score.",
-    "url": "https://exercism.org/tracks/python/exercises/black-jack"
+    "slug": "chaitanas-colossal-coaster",
+    "why": "Yesterday's concepts, from memory: list methods (append, insert, sort) for building an index.",
+    "url": "https://exercism.org/tracks/python/exercises/chaitanas-colossal-coaster"
    },
    "explain": [
     "Compute the cosine similarity of [1, 0] and [1, 1] by hand.",
@@ -1189,7 +1204,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -1257,9 +1272,9 @@
    "deliverable": "Drill notes + chunk-size experiment table in learning-log/day-12.md",
    "job_hunt": "2 applications + 3 outreach",
    "exercism": {
-    "slug": "making-the-grade",
-    "why": "Loops over lists, the pattern behind every batch job.",
-    "url": "https://exercism.org/tracks/python/exercises/making-the-grade"
+    "slug": "black-jack",
+    "why": "Yesterday's concepts, from memory: comparisons, the heart of ranking chunks by score.",
+    "url": "https://exercism.org/tracks/python/exercises/black-jack"
    },
    "explain": [
     "What happens, step by step, when a client calls POST /ask?",
@@ -1281,7 +1296,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: yesterday's Exercism exercise (15–20 min, no AI), then today's plan"
     ],
     [
      "10:30-13:00",
@@ -1350,9 +1365,9 @@
     "release": "v0.2.0"
    },
    "exercism": {
-    "slug": "tisbury-treasure-hunt",
-    "why": "Tuples: (chunk, score) pairs from retrieval.",
-    "url": "https://exercism.org/tracks/python/exercises/tisbury-treasure-hunt"
+    "slug": "making-the-grade",
+    "why": "Yesterday's concepts, from memory: loops over lists, the pattern behind every batch job.",
+    "url": "https://exercism.org/tracks/python/exercises/making-the-grade"
    },
    "explain": [
     "How does /ask decide to say 'I don't know', and how did you pick the threshold?",
@@ -1374,7 +1389,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-12:00",
@@ -1447,9 +1462,9 @@
     "release": "v0.2.0"
    },
    "exercism": {
-    "slug": "inventory-management",
-    "why": "Dicts: every JSON payload and Notion page is one.",
-    "url": "https://exercism.org/tracks/python/exercises/inventory-management"
+    "slug": "tisbury-treasure-hunt",
+    "why": "Yesterday's concepts, from memory: tuples: (chunk, score) pairs from retrieval.",
+    "url": "https://exercism.org/tracks/python/exercises/tisbury-treasure-hunt"
    },
    "explain": [
     "How does Notion pagination work, and what bug appears if you ignore has_more?",
@@ -1471,7 +1486,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-12:00",
@@ -1544,9 +1559,9 @@
     "release": "v0.2.0"
    },
    "exercism": {
-    "slug": "mecha-munch-management",
-    "why": "Dict methods (get, setdefault) for counting requests per IP.",
-    "url": "https://exercism.org/tracks/python/exercises/mecha-munch-management"
+    "slug": "inventory-management",
+    "why": "Yesterday's concepts, from memory: dicts: every JSON payload and Notion page is one.",
+    "url": "https://exercism.org/tracks/python/exercises/inventory-management"
    },
    "explain": [
     "Draw your gateway: what happens to a call when Gemini times out, and when Gemini is down?",
@@ -1568,7 +1583,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-12:00",
@@ -1635,6 +1650,11 @@
     "version": "v0.2.0",
     "title": "Retrieval and a cited-answer API"
    },
+   "exercism": {
+    "slug": "mecha-munch-management",
+    "why": "Yesterday's concepts, from memory: dict methods (get, setdefault) for counting requests per IP.",
+    "url": "https://exercism.org/tracks/python/exercises/mecha-munch-management"
+   },
    "explain": [
     "Draw ShipReady's architecture from memory and explain each box."
    ],
@@ -1652,7 +1672,11 @@
      "Breakfast + fresh-up"
     ],
     [
-     "10:00-12:00",
+     "10:00-10:20",
+     "EXERCISM: yesterday's exercise, from memory (no AI)"
+    ],
+    [
+     "10:20-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
@@ -1717,11 +1741,6 @@
     "issue": 12,
     "release": "v0.3.0"
    },
-   "exercism": {
-    "slug": "locomotive-engineer",
-    "why": "Unpacking and *args/**kwargs, all over FastAPI and real code.",
-    "url": "https://exercism.org/tracks/python/exercises/locomotive-engineer"
-   },
    "explain": [
     "What's the difference between an image and a container?",
     "Why must the app listen on $PORT on Render?",
@@ -1742,7 +1761,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN: open today's issue and re-read yesterday's learning log (no Exercism this morning)"
     ],
     [
      "10:30-11:45",
@@ -1808,9 +1827,9 @@
    "deliverable": "Drill notes in learning-log/day-18.md; golden-question draft; 3 people asked to try the live API",
    "job_hunt": "2 applications + 3 outreach",
    "exercism": {
-    "slug": "flatten-array",
-    "why": "Recursion on nested lists, matching today's recursion course.",
-    "url": "https://exercism.org/tracks/python/exercises/flatten-array"
+    "slug": "locomotive-engineer",
+    "why": "Yesterday's concepts, from memory: unpacking and *args/**kwargs, all over FastAPI and real code.",
+    "url": "https://exercism.org/tracks/python/exercises/locomotive-engineer"
    },
    "explain": [
     "What is a base case, and what happens without one?",
@@ -1832,7 +1851,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: yesterday's Exercism exercise (15–20 min, no AI), then today's plan"
     ],
     [
      "10:30-13:00",
@@ -1896,9 +1915,9 @@
     "release": "v0.3.0"
    },
    "exercism": {
-    "slug": "cater-waiter",
-    "why": "Sets: hit@k is a set question (is a correct chunk in the top k?).",
-    "url": "https://exercism.org/tracks/python/exercises/cater-waiter"
+    "slug": "flatten-array",
+    "why": "Yesterday's concepts, from memory: recursion on nested lists, matching today's recursion course.",
+    "url": "https://exercism.org/tracks/python/exercises/flatten-array"
    },
    "explain": [
     "What is hit@k, and why look at both hit@3 and hit@5?",
@@ -1920,7 +1939,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -1994,9 +2013,9 @@
     "release": "v0.3.0"
    },
    "exercism": {
-    "slug": "ellens-alien-game",
-    "why": "Classes, ahead of the judge's result objects.",
-    "url": "https://exercism.org/tracks/python/exercises/ellens-alien-game"
+    "slug": "cater-waiter",
+    "why": "Yesterday's concepts, from memory: sets: hit@k is a set question (is a correct chunk in the top k?).",
+    "url": "https://exercism.org/tracks/python/exercises/cater-waiter"
    },
    "explain": [
     "How do you know your LLM judge can be trusted?",
@@ -2018,7 +2037,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -2082,9 +2101,9 @@
    "deliverable": "3 planned attacks in learning-log/day-21.md",
    "job_hunt": "Off for Christmas",
    "exercism": {
-    "slug": "reverse-string",
-    "why": "Optional and tiny: it's Christmas.",
-    "url": "https://exercism.org/tracks/python/exercises/reverse-string"
+    "slug": "ellens-alien-game",
+    "why": "Yesterday's concepts, from memory: classes, ahead of the judge's result objects.",
+    "url": "https://exercism.org/tracks/python/exercises/ellens-alien-game"
    },
    "explain": [
     "Name 3 injection defences beyond the system prompt and where each sits."
@@ -2104,7 +2123,7 @@
     ],
     [
      "10:00-10:15",
-     "Optional: today's tiny Exercism exercise, no AI"
+     "Optional: yesterday's Exercism exercise, from memory (no AI)"
     ],
     [
      "10:15-11:00",
@@ -2152,9 +2171,9 @@
     "release": "v0.3.0"
    },
    "exercism": {
-    "slug": "word-count",
-    "why": "Counting with dicts, like the totals in your report.",
-    "url": "https://exercism.org/tracks/python/exercises/word-count"
+    "slug": "reverse-string",
+    "why": "Yesterday's concepts, from memory: optional and tiny: it's Christmas.",
+    "url": "https://exercism.org/tracks/python/exercises/reverse-string"
    },
    "explain": [
     "What goes into the go-live brief, and why only one page?",
@@ -2176,7 +2195,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-12:00",
@@ -2244,6 +2263,11 @@
     "version": "v0.3.0",
     "title": "Live, and measured"
    },
+   "exercism": {
+    "slug": "word-count",
+    "why": "Yesterday's concepts, from memory: counting with dicts, like the totals in your report.",
+    "url": "https://exercism.org/tracks/python/exercises/word-count"
+   },
    "explain": [
     "Demo the live URL, then explain what happens inside one /ask request, in 5 minutes."
    ],
@@ -2261,7 +2285,11 @@
      "Breakfast + fresh-up"
     ],
     [
-     "10:00-12:00",
+     "10:00-10:20",
+     "EXERCISM: yesterday's exercise, from memory (no AI)"
+    ],
+    [
+     "10:20-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
@@ -2325,11 +2353,6 @@
     "issue": 16,
     "release": "v0.4.0"
    },
-   "exercism": {
-    "slug": "acronym",
-    "why": "Small string parsing, a common live-coding warm-up.",
-    "url": "https://exercism.org/tracks/python/exercises/acronym"
-   },
    "explain": [
     "Walk me through your pilot demo in 3 minutes.",
     "Which success criteria would you agree with a customer before a pilot?",
@@ -2350,7 +2373,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN: open today's issue and re-read yesterday's learning log (no Exercism this morning)"
     ],
     [
      "10:30-13:00",
@@ -2419,9 +2442,9 @@
     "release": "v0.4.0"
    },
    "exercism": {
-    "slug": "bob",
-    "why": "Reacting to different kinds of input, like your injection checks.",
-    "url": "https://exercism.org/tracks/python/exercises/bob"
+    "slug": "acronym",
+    "why": "Yesterday's concepts, from memory: small string parsing, a common live-coding warm-up.",
+    "url": "https://exercism.org/tracks/python/exercises/acronym"
    },
    "explain": [
     "Direct vs indirect prompt injection: give an example of each.",
@@ -2443,7 +2466,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -2515,9 +2538,9 @@
     "release": "v0.4.0"
    },
    "exercism": {
-    "slug": "robot-simulator",
-    "why": "A loop that reads commands and changes state: the core of every agent.",
-    "url": "https://exercism.org/tracks/python/exercises/robot-simulator"
+    "slug": "bob",
+    "why": "Yesterday's concepts, from memory: reacting to different kinds of input, like your injection checks.",
+    "url": "https://exercism.org/tracks/python/exercises/bob"
    },
    "explain": [
     "Workflow vs agent: does triage really need an agent?",
@@ -2539,7 +2562,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -2600,9 +2623,9 @@
    "deliverable": "The graph sketch (photo is fine) in learning-log/day-27.md",
    "job_hunt": "Off",
    "exercism": {
-    "slug": "leap",
-    "why": "Optional and tiny: leap years, for New Year's Eve.",
-    "url": "https://exercism.org/tracks/python/exercises/leap"
+    "slug": "robot-simulator",
+    "why": "Yesterday's concepts, from memory: a loop that reads commands and changes state: the core of every agent.",
+    "url": "https://exercism.org/tracks/python/exercises/robot-simulator"
    },
    "explain": [
     "What would a framework give your agent that your own loop doesn't?"
@@ -2622,7 +2645,7 @@
     ],
     [
      "10:00-10:15",
-     "Optional: today's tiny Exercism exercise, no AI"
+     "Optional: yesterday's Exercism exercise, from memory (no AI)"
     ],
     [
      "10:15-10:30",
@@ -2664,9 +2687,9 @@
    "deliverable": "learning-log/shaky.md with 5 questions; tracker up to date",
    "job_hunt": "15 min: update the tracker only",
    "exercism": {
-    "slug": "gigasecond",
-    "why": "Optional and tiny: dates with datetime and timedelta.",
-    "url": "https://exercism.org/tracks/python/exercises/gigasecond"
+    "slug": "leap",
+    "why": "Yesterday's concepts, from memory: optional and tiny: leap years, for New Year's Eve.",
+    "url": "https://exercism.org/tracks/python/exercises/leap"
    },
    "explain": [
     "In your own words: what is a serverless function, and how is it billed?"
@@ -2686,7 +2709,7 @@
     ],
     [
      "10:00-10:15",
-     "Optional: today's tiny Exercism exercise, no AI"
+     "Optional: yesterday's Exercism exercise, from memory (no AI)"
     ],
     [
      "10:15-10:45",
@@ -2734,9 +2757,9 @@
     "release": "v0.4.0"
    },
    "exercism": {
-    "slug": "circular-buffer",
-    "why": "A fixed-size queue: the kind of structure tools and servers use for recent requests.",
-    "url": "https://exercism.org/tracks/python/exercises/circular-buffer"
+    "slug": "gigasecond",
+    "why": "Yesterday's concepts, from memory: optional and tiny: dates with datetime and timedelta.",
+    "url": "https://exercism.org/tracks/python/exercises/gigasecond"
    },
    "explain": [
     "How is an MCP tool different from a REST endpoint?",
@@ -2758,7 +2781,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -2827,6 +2850,11 @@
     "version": "v0.4.0",
     "title": "Pilot-ready, with an agent and MCP"
    },
+   "exercism": {
+    "slug": "circular-buffer",
+    "why": "Yesterday's concepts, from memory: a fixed-size queue: the kind of structure tools and servers use for recent requests.",
+    "url": "https://exercism.org/tracks/python/exercises/circular-buffer"
+   },
    "explain": [
     "Give the 3-minute pilot demo, then answer: what would you build next and why?"
    ],
@@ -2844,7 +2872,11 @@
      "Breakfast + fresh-up"
     ],
     [
-     "10:00-12:00",
+     "10:00-10:20",
+     "EXERCISM: yesterday's exercise, from memory (no AI)"
+    ],
+    [
+     "10:20-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
@@ -2903,11 +2935,6 @@
    "build": "No new feature today. 1) LEARN. 2) LIVE DRILL (no AI, 45 min): write, from memory, the SQL for an eval_results table (create table, insert, 3 reporting queries: average score per run, failures per category, slowest cases). 3) Compute p95 by hand for 20 latency numbers, then check it with statistics.quantiles. 4) Load your eval results into a pandas DataFrame, group by run and draw one line chart of scores. 5) Create a free Neon project and enable pgvector, so Day 33 (Postgres) starts with a working database.",
    "deliverable": "Drill notes and the p95 check in learning-log/day-31.md; one pandas chart of your eval scores; Neon project ready",
    "job_hunt": "3 applications + 4 outreach",
-   "exercism": {
-    "slug": "matrix",
-    "why": "Rows and columns from text, the idea behind a DataFrame.",
-    "url": "https://exercism.org/tracks/python/exercises/matrix"
-   },
    "explain": [
     "What does an HNSW index give up to be fast?",
     "Why are query parameters safer than f-strings in SQL?",
@@ -2929,7 +2956,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
+     "PLAN: re-read yesterday's learning log and today's goal"
     ],
     [
      "10:30-13:00",
@@ -2990,9 +3017,9 @@
    "deliverable": "UI sketch + list of API fields in learning-log/day-32.md",
    "job_hunt": "Off",
    "exercism": {
-    "slug": "isogram",
-    "why": "Optional and tiny: it's your birthday.",
-    "url": "https://exercism.org/tracks/python/exercises/isogram"
+    "slug": "matrix",
+    "why": "Yesterday's concepts, from memory: rows and columns from text, the idea behind a DataFrame.",
+    "url": "https://exercism.org/tracks/python/exercises/matrix"
    },
    "explain": [
     "What is a type, and why would a customer-facing UI want them?"
@@ -3012,7 +3039,7 @@
     ],
     [
      "10:00-10:15",
-     "Optional: today's tiny Exercism exercise, no AI"
+     "Optional: yesterday's Exercism exercise, from memory (no AI)"
     ],
     [
      "10:15-10:30",
@@ -3059,9 +3086,9 @@
     "release": "v0.5.0"
    },
    "exercism": {
-    "slug": "binary-search",
-    "why": "A classic interview algorithm; think about how an index finds things fast.",
-    "url": "https://exercism.org/tracks/python/exercises/binary-search"
+    "slug": "isogram",
+    "why": "Yesterday's concepts, from memory: optional and tiny: it's your birthday.",
+    "url": "https://exercism.org/tracks/python/exercises/isogram"
    },
    "explain": [
     "Why move from a JSON index to Postgres? What do you gain and lose?",
@@ -3083,7 +3110,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-11:00",
@@ -3152,13 +3179,13 @@
    "ship": {
     "id": "F28",
     "title": "Multi-agent orchestration in LangGraph (supervisor + specialists)",
-    "issue": null,
+    "issue": 36,
     "release": "v0.5.0"
    },
    "exercism": {
-    "slug": "rest-api",
-    "why": "Handle requests and JSON state: what an agent's tools do all day.",
-    "url": "https://exercism.org/tracks/python/exercises/rest-api"
+    "slug": "binary-search",
+    "why": "Yesterday's concepts, from memory: a classic interview algorithm; think about how an index finds things fast.",
+    "url": "https://exercism.org/tracks/python/exercises/binary-search"
    },
    "explain": [
     "When is a multi-agent system worth its extra tokens, and when is one agent better?",
@@ -3180,7 +3207,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -3248,13 +3275,13 @@
    "ship": {
     "id": "F26",
     "title": "Customer demo UI in TypeScript (Next.js)",
-    "issue": null,
+    "issue": 37,
     "release": "v0.5.0"
    },
    "exercism": {
-    "slug": "wordy",
-    "why": "Turn a messy sentence into a calculation: the same skill as turning a customer's request into code.",
-    "url": "https://exercism.org/tracks/python/exercises/wordy"
+    "slug": "rest-api",
+    "why": "Yesterday's concepts, from memory: handle requests and JSON state: what an agent's tools do all day.",
+    "url": "https://exercism.org/tracks/python/exercises/rest-api"
    },
    "explain": [
     "What does TypeScript catch that JavaScript doesn't? Give one bug it caught today.",
@@ -3276,7 +3303,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-12:00",
@@ -3344,13 +3371,13 @@
    "ship": {
     "id": "F29",
     "title": "Nightly evals on AWS Lambda + EventBridge",
-    "issue": null,
+    "issue": 34,
     "release": "v0.5.0"
    },
    "exercism": {
-    "slug": "grep",
-    "why": "Search files line by line: the shape of every log or eval-result scan.",
-    "url": "https://exercism.org/tracks/python/exercises/grep"
+    "slug": "wordy",
+    "why": "Yesterday's concepts, from memory: turn a messy sentence into a calculation: the same skill as turning a customer's request into code.",
+    "url": "https://exercism.org/tracks/python/exercises/wordy"
    },
    "explain": [
     "Walk through what happens from the schedule firing to a new row in your database.",
@@ -3372,7 +3399,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-12:30",
@@ -3440,6 +3467,11 @@
     "version": "v0.5.0",
     "title": "Orchestrated agents, a customer UI and the cloud"
    },
+   "exercism": {
+    "slug": "grep",
+    "why": "Yesterday's concepts, from memory: search files line by line: the shape of every log or eval-result scan.",
+    "url": "https://exercism.org/tracks/python/exercises/grep"
+   },
    "explain": [
     "Show one trace row and explain how you'd use it to debug a slow or wrong answer."
    ],
@@ -3457,7 +3489,11 @@
      "Breakfast + fresh-up"
     ],
     [
-     "10:00-12:00",
+     "10:00-10:20",
+     "EXERCISM: yesterday's exercise, from memory (no AI)"
+    ],
+    [
+     "10:20-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [
@@ -3521,11 +3557,6 @@
     "issue": 24,
     "release": "v1.0.0"
    },
-   "exercism": {
-    "slug": "matching-brackets",
-    "why": "A stack problem that comes up in live-coding rounds.",
-    "url": "https://exercism.org/tracks/python/exercises/matching-brackets"
-   },
    "explain": [
     "How does the UI container reach the API container in compose?",
     "How do secrets reach containers without being committed?",
@@ -3546,7 +3577,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN: open today's issue and re-read yesterday's learning log (no Exercism this morning)"
     ],
     [
      "10:30-13:00",
@@ -3614,9 +3645,9 @@
    "deliverable": "learning-log/day-39.md with the recording link; shaky-question list cleared",
    "job_hunt": "5 applications + 5 outreach",
    "exercism": {
-    "slug": "tournament",
-    "why": "Parse text into a sorted table: a realistic 45-minute interview task.",
-    "url": "https://exercism.org/tracks/python/exercises/tournament"
+    "slug": "matching-brackets",
+    "why": "Yesterday's concepts, from memory: a stack problem that comes up in live-coding rounds.",
+    "url": "https://exercism.org/tracks/python/exercises/matching-brackets"
    },
    "explain": [
     "Explain how an LLM is trained and how it generates text, in 3 minutes.",
@@ -3640,7 +3671,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: yesterday's Exercism exercise (15–20 min, no AI), then today's plan"
     ],
     [
      "10:30-13:00",
@@ -3709,9 +3740,9 @@
     "release": "v1.0.0"
    },
    "exercism": {
-    "slug": "grade-school",
-    "why": "A class that stores and sorts records, like a small table.",
-    "url": "https://exercism.org/tracks/python/exercises/grade-school"
+    "slug": "tournament",
+    "why": "Yesterday's concepts, from memory: parse text into a sorted table: a realistic 45-minute interview task.",
+    "url": "https://exercism.org/tracks/python/exercises/tournament"
    },
    "explain": [
     "What's in a trace, and how does a request id help you debug?",
@@ -3733,7 +3764,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-13:00",
@@ -3801,9 +3832,9 @@
     "release": "v1.0.0"
    },
    "exercism": {
-    "slug": "phone-number",
-    "why": "Cleaning and validating phone numbers: real PII work, like today's redactor.",
-    "url": "https://exercism.org/tracks/python/exercises/phone-number"
+    "slug": "grade-school",
+    "why": "Yesterday's concepts, from memory: a class that stores and sorts records, like a small table.",
+    "url": "https://exercism.org/tracks/python/exercises/grade-school"
    },
    "explain": [
     "Write a regex for an Indian mobile number and say what it misses.",
@@ -3825,7 +3856,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-12:45",
@@ -3893,13 +3924,13 @@
    "ship": {
     "id": "F27",
     "title": "Hybrid search + reranker, measured with hit@k",
-    "issue": null,
+    "issue": 27,
     "release": "v1.0.0"
    },
    "exercism": {
-    "slug": "anagram",
-    "why": "Compare words by their letters: the idea behind keyword matching.",
-    "url": "https://exercism.org/tracks/python/exercises/anagram"
+    "slug": "phone-number",
+    "why": "Yesterday's concepts, from memory: cleaning and validating phone numbers: real PII work, like today's redactor.",
+    "url": "https://exercism.org/tracks/python/exercises/phone-number"
    },
    "explain": [
     "When does keyword search beat embeddings? Give an example from your own documents.",
@@ -3921,7 +3952,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-11:15",
@@ -3989,13 +4020,13 @@
    "ship": {
     "id": "F30",
     "title": "Slack app: ask ShipReady from Slack",
-    "issue": null,
+    "issue": 32,
     "release": "v1.0.0"
    },
    "exercism": {
-    "slug": "markdown",
-    "why": "Refactor a Markdown parser: Slack messages are formatted with a Markdown-like syntax.",
-    "url": "https://exercism.org/tracks/python/exercises/markdown"
+    "slug": "anagram",
+    "why": "Yesterday's concepts, from memory: compare words by their letters: the idea behind keyword matching.",
+    "url": "https://exercism.org/tracks/python/exercises/anagram"
    },
    "explain": [
     "How do you verify a request really came from Slack?",
@@ -4017,7 +4048,7 @@
     ],
     [
      "10:00-10:30",
-     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
+     "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
      "10:30-11:00",
@@ -4085,6 +4116,11 @@
     "version": "v1.0.0",
     "title": "Launch"
    },
+   "exercism": {
+    "slug": "markdown",
+    "why": "Yesterday's concepts, from memory: refactor a Markdown parser: Slack messages are formatted with a Markdown-like syntax.",
+    "url": "https://exercism.org/tracks/python/exercises/markdown"
+   },
    "explain": [
     "Full mock: 2-minute demo, system design, and 'tell me about a hard bug'."
    ],
@@ -4102,7 +4138,11 @@
      "Breakfast + fresh-up"
     ],
     [
-     "10:00-12:00",
+     "10:00-10:20",
+     "EXERCISM: yesterday's exercise, from memory (no AI)"
+    ],
+    [
+     "10:20-12:00",
      "BUFFER: finish or carry over any open feature of the week; fix bugs"
     ],
     [

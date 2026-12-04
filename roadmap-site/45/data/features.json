@@ -297,7 +297,7 @@
     },
     {
       "id": "F28",
-      "issue": null,
+      "issue": 36,
       "day": 34,
       "release": "v0.5.0",
       "title": "Multi-agent orchestration in LangGraph (supervisor + specialists)",
@@ -311,7 +311,7 @@
     },
     {
       "id": "F26",
-      "issue": null,
+      "issue": 37,
       "day": 35,
       "release": "v0.5.0",
       "title": "Customer demo UI in TypeScript (Next.js)",
@@ -325,7 +325,7 @@
     },
     {
       "id": "F29",
-      "issue": null,
+      "issue": 34,
       "day": 36,
       "release": "v0.5.0",
       "title": "Nightly evals on AWS Lambda + EventBridge",
@@ -378,7 +378,7 @@
     },
     {
       "id": "F27",
-      "issue": null,
+      "issue": 27,
       "day": 42,
       "release": "v1.0.0",
       "title": "Hybrid search + reranker, measured with hit@k",
@@ -391,7 +391,7 @@
     },
     {
       "id": "F30",
-      "issue": null,
+      "issue": 32,
       "day": 43,
       "release": "v1.0.0",
       "title": "Slack app: ask ShipReady from Slack",
@@ -409,11 +409,6 @@
       "title": "Model-swap comparison (same eval set on two models, score diff)",
       "why": "Upgrade models without silent regressions. Moved out of December to make room for the customer pilot demo.",
       "issue": 26
-    },
-    {
-      "title": "Hybrid search (keyword BM25 + vectors) and a reranker",
-      "why": "Better retrieval on exact terms like product codes.",
-      "issue": 27
     },
     {
       "title": "GitHub Action: run ShipReady on every pull request",
@@ -436,19 +431,9 @@
       "issue": 31
     },
     {
-      "title": "Slack bot front end",
-      "why": "Most internal assistants live in Slack.",
-      "issue": 32
-    },
-    {
       "title": "PDF and HTML document ingestion",
       "why": "Real company docs are rarely only Markdown.",
       "issue": 33
-    },
-    {
-      "title": "Scheduled nightly eval runs with alerts",
-      "why": "Catch quality drift without anyone remembering to run evals.",
-      "issue": 34
     },
     {
       "title": "Incremental ingestion (skip files that haven't changed)",

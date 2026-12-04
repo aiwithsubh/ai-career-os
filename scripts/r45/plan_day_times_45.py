@@ -147,10 +147,37 @@ CONTENT = "LINKEDIN / X + JOB CONNECTS: post about today's work (20 min), then c
 def plan_day(day, learn, gym):
     kind = day["type"]
     work_minutes = 0
-    if kind == "build":
+    if kind == "build" and day["day"] == 1:
+        # Day 1 (Sat 5 Dec): lessons first, setup in the 15:30 slot (no gym on Saturday), no Exercism (it moves to
+        # Day 2's morning), no post (posting starts on Day 2), real breaks between blocks.
+        build = 150
+        assert learn == 240, f"Day 1 lessons changed to {learn} min: re-check the Day 1 timetable"
+        rows = [(9 * 60, 10 * 60, "Breakfast + fresh-up"),
+                (10 * 60, 10 * 60 + 15, "PLAN: read today's goal and issue #1 (no Exercism today: Day 1's exercise is tomorrow morning)"),
+                (10 * 60 + 15, 13 * 60, "LEARN (part 1 of 2): today's resources, in order; notes in your own words; a 10-minute break every hour"),
+                (13 * 60, 14 * 60, "Lunch + break"),
+                (14 * 60, 15 * 60 + 15, "LEARN (part 2 of 2): finish today's resources"),
+                (15 * 60 + 15, 15 * 60 + 30, "Break"),
+                (15 * 60 + 30, 17 * 60, "SETUP (the gym slot; no gym on Saturdays): check uv, Python 3.12, git, gh; Exercism CLI + hello-world; Claude Code with co-author lines off"),
+                (17 * 60, 18 * 60, "Rest + a snack (a real break: away from the screen)"),
+                (18 * 60, 19 * 60, "BUILD (part 1 of 2): F01 on a branch; no post today (posting starts tomorrow). If setup ran over, finish it here first"),
+                (19 * 60, 19 * 60 + 15, "Break"),
+                (19 * 60 + 15, 20 * 60 + 45, "BUILD (part 2 of 2): F01 with a test. Type it yourself; use AI only to explain errors"),
+                (20 * 60 + 45, 21 * 60, "Stretch / buffer"),
+                (21 * 60, 21 * 60 + 45, "Dinner + break"),
+                (21 * 60 + 45, 23 * 60 + 15, "SHIP (60 min): lint + tests, a Claude Code review of your diff (it reviews, you fix), CHANGELOG line, PR 'Closes #1', merge on green CI; learning log. Then JOB APPLICATIONS (30 min)"),
+                (23 * 60 + 15, 23 * 60 + 30, "Break"),
+                (23 * 60 + 30, 25 * 60, "BUFFER, only if setup or F01 ran over; otherwise rest (no new work)"),
+                (25 * 60, 26 * 60, "Wind down; sleep by 02:00")]
+        schedule = [[span(a, b), t] for a, b, t in rows]
+        build_label = f"BUILD - {label(build)} (+ 1h 30m setup at 15:30)"
+        work_minutes = 15 + learn + 90 + build + 90
+    elif kind == "build":
         build = WORK_MINUTES - 30 - learn
         assert build >= 120, f"Day {day['day']}: only {build} min left to build"
-        tasks = [(30, "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"),
+        plan_text = ("PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
+                     if day.get("exercism") else "PLAN: open today's issue and re-read yesterday's learning log (no Exercism this morning)")
+        tasks = [(30, plan_text),
                  (learn, "LEARN: today's resources, in order; notes in your own words"),
                  (build, "BUILD: today's feature on a branch, with a test. Type it yourself; use AI only to explain errors")]
         evening = ("SHIP (60 min): lint + tests, then an AI review: ask Claude Code to review your diff (it reviews, you fix); "
@@ -167,7 +194,8 @@ def plan_day(day, learn, gym):
         assert 30 + learn <= before_evening, f"Day {day['day']}: lessons run into the drill block"
         build = 120
         extra = before_evening - 30 - learn
-        tasks = [(30, "PLAN + EXERCISM: today's Exercism exercise (15–20 min, no AI)"),
+        tasks = [(30, "PLAN + EXERCISM: yesterday's Exercism exercise (15–20 min, no AI), then today's plan"
+                      if day.get("exercism") else "PLAN: re-read yesterday's learning log and today's goal"),
                  (learn, "LEARN: today's resources, slowly; pause and type out every example")]
         if extra:
             tasks.append((extra, "EXTRA LEARNING (no gym on depth days): slow down on today's lessons, re-type the "
@@ -198,7 +226,8 @@ def plan_day(day, learn, gym):
     elif kind == "review":
         build = 240
         rows = [(9 * 60, 10 * 60, "Breakfast + fresh-up"),
-                (10 * 60, 12 * 60, "BUFFER: finish or carry over any open feature of the week; fix bugs"),
+                *([(10 * 60, 10 * 60 + 20, "EXERCISM: yesterday's exercise, from memory (no AI)")] if day.get("exercism") else []),
+                (10 * 60 + (20 if day.get("exercism") else 0), 12 * 60, "BUFFER: finish or carry over any open feature of the week; fix bugs"),
                 (12 * 60, 13 * 60, "RELEASE (part 1 of 2): changelog, version bump, tag"),
                 (13 * 60, 14 * 60, "Lunch + break"),
                 (14 * 60, 15 * 60, "RELEASE (part 2 of 2): GitHub release with notes + 60-second demo, close the milestone"),
@@ -214,8 +243,9 @@ def plan_day(day, learn, gym):
         work_minutes = 240 + 60 + 60
     elif kind == "setup":
         # Day 2 (Sun 6 Dec): a lighter Sunday that finishes setup; no gym on Sundays
-        build = 180
-        tasks = [(learn, "LEARN: the setup guides for today, in order"),
+        build = 170
+        tasks = [(20, "EXERCISM: yesterday's exercise, from memory (no AI)") if day.get("exercism") else (0, ""),
+                 (learn, "LEARN: the setup guides for today, in order"),
                  (build, "SETUP: free accounts and API keys (into a password manager), Docker Desktop + hello-world"),
                  (45, "JOB HUNT: create the application tracker and add 10 target companies"),
                  (30, "Write learning-log/day-02.md; answer the 'Explain it' questions")]
@@ -240,7 +270,7 @@ def plan_day(day, learn, gym):
         work_minutes = 285 + 60 + 75 + (0 if gym else 90)
     elif kind == "light":
         build = 75
-        blocks = [(15, "Optional: today's tiny Exercism exercise, no AI"),
+        blocks = [(15 if day.get("exercism") else 0, "Optional: yesterday's Exercism exercise, from memory (no AI)"),
                   (learn, "LEARN: today's short reading, no rush"),
                   (build, "BUILD (light): today's small task, nothing more"),
                   (15, "Explain today's one question out loud; 5 lines in the learning log")]

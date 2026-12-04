@@ -155,7 +155,7 @@ function renderCurriculum(curriculum, resources) {
           <div><h4>${d.times ? timedHeading(d.times.build_label) : "Build"}</h4>
             ${d.ship ? `<div class="ship"><span class="ship-k">Ship today</span><a href="${ISSUE_URL(d.ship.issue)}" target="_blank" rel="noopener">${d.ship.id} ${escapeHtml(d.ship.title)}${d.ship.issue ? ` (#${d.ship.issue})` : ""}</a><span class="ship-r">→ ${d.ship.release}</span></div>` : ""}
             ${d.release ? `<div class="ship release"><span class="ship-k">Release day</span><a href="https://github.com/${REPO}/releases" target="_blank" rel="noopener">${d.release.version}: ${escapeHtml(d.release.title)}</a></div>` : ""}
-            ${d.exercism ? `<div class="task exercism"><b>Exercism warm-up (${d.type === "light" ? "optional, " : ""}15–20 min, no AI)</b><a href="${escapeHtml(d.exercism.url)}" target="_blank" rel="noopener">${escapeHtml(d.exercism.slug)}</a> · ${escapeHtml(d.exercism.why)}<code class="excmd">exercism download --track=python --exercise=${escapeHtml(d.exercism.slug)}</code></div>` : ""}
+            ${d.exercism ? `<div class="task exercism"><b>Exercism: yesterday's exercise, the next morning (${d.type === "light" ? "optional, " : ""}15–20 min, no AI)</b><a href="${escapeHtml(d.exercism.url)}" target="_blank" rel="noopener">${escapeHtml(d.exercism.slug)}</a> · ${escapeHtml(d.exercism.why)}<code class="excmd">exercism download --track=python --exercise=${escapeHtml(d.exercism.slug)}</code></div>` : ""}
             <div class="task"><b>Topics</b>${d.topics.map(escapeHtml).join(" · ")}</div>
             <div class="task"><b>${d.ship ? "Feature" : "Tasks"}</b>${escapeHtml(d.build)}</div>
             <div class="task"><b>Shipped when</b>${escapeHtml(d.deliverable)}</div>

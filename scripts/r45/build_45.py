@@ -117,8 +117,13 @@ NEW_SHIPS = {
 }
 
 
+# GitHub issues on aiwithsubh/shipready for the 45-day-only features. Three reuse "Later" backlog issues that
+# became scheduled features (#27 hybrid search, #34 nightly evals, #32 Slack); F26 and F28 get new issues.
+ISSUE_OF = {"F27": 27, "F29": 34, "F30": 32, "F26": 37, "F28": 36}
+
+
 def ship(fid):
-    return {"id": fid, "title": NEW_SHIPS[fid]["title"], "issue": None, "release": NEW_SHIPS[fid]["release"]}
+    return {"id": fid, "title": NEW_SHIPS[fid]["title"], "issue": ISSUE_OF.get(fid), "release": NEW_SHIPS[fid]["release"]}
 
 
 days[33] = new_day(33, type="build", goal="Agent frameworks: rebuild the triage agent in LangGraph",
@@ -453,6 +458,15 @@ days[40]["explain"] = ["What's in a trace, and how does a request id help you de
                        "Write the SQL for requests per day and total cost.",
                        "Why is the ops dashboard internal (Streamlit) while customers get the TypeScript UI?"]
 
+# Exercism the next morning (user's request, 2026-12-05): each day's exercise is done the following morning, as a
+# "do I really remember yesterday?" check. Day 1 has none; Day 2 gets Day 1's, Day 3 gets Day 2's, and so on.
+_ex = {n: days[n].pop("exercism", None) for n in days}
+for n in range(1, 45):
+    if _ex.get(n):
+        days[n + 1]["exercism"] = {**_ex[n], "why": "Yesterday's concepts, from memory: " + _ex[n]["why"][0].lower() + _ex[n]["why"][1:]}
+# Day 1: setup in the 15:30 slot (no gym on Saturday), no Exercism, no post
+days[1]["build"] = days[1]["build"].replace("SETUP FIRST (about 1 h 30 min):", "SETUP (1 h 30 min, in the 15:30 slot after the lessons):")
+
 # Wording that depends on the new weekdays
 days[21]["build"] = days[21]["build"].replace("Monday's injection tests", "Tuesday's injection tests")
 days[27]["build"] = (days[27]["build"].replace("next Wednesday's LangGraph rebuild", "next Thursday's multi-agent build")
@@ -519,7 +533,7 @@ new_features = []
 RELEASE_BY_SUNDAY = dict(zip(SUNDAYS, ["v0.1.0", "v0.2.0", "v0.3.0", "v0.4.0", "v0.5.0", "v1.0.0"]))
 RELEASE_OF = {fid: RELEASE_BY_SUNDAY[min(x for x in SUNDAYS if x > d["day"])] for fid, d in ship_day.items()}
 for fid, d in sorted(ship_day.items(), key=lambda kv: kv[1]["day"]):
-    base = copy.deepcopy(by_id.get(fid, {"id": fid, "issue": None}))
+    base = copy.deepcopy(by_id.get(fid, {"id": fid, "issue": d["ship"].get("issue")}))
     base.update(day=d["day"], release=RELEASE_OF[fid], title=d["ship"]["title"])
     base["what"] = renumber2(renumber(base["what"])) if fid in by_id and fid not in ("F11", "F19", "F20", "F22", "F24", "F28") else base.get("what", "")
     if fid not in by_id or fid in ("F11", "F19", "F20", "F22", "F24", "F28"):  # rewritten features get their new description
@@ -531,6 +545,7 @@ for fid, d in sorted(ship_day.items(), key=lambda kv: kv[1]["day"]):
 for f in new_features:  # same cross-reference fix as Day 21; F15 is otherwise unchanged
     f["what"] = f["what"].replace("and the dashboard shows them from Day 33", "and the demo UI shows the latest score from Day 35")
 features["features"] = new_features
+features["later"] = [x for x in features["later"] if x.get("issue") not in [n for n in ISSUE_OF.values() if n]]
 features["releases"] = [
     {"version": "v0.1.0", "title": "Loads, chunks and talks to a real LLM", "due": "2026-12-13",
      "summary": "A tested uv package that loads and chunks Markdown documents, makes Gemini calls with JSON validated by Pydantic, retries with a Groq fallback and logs the cost of every call."},

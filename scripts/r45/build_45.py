@@ -303,29 +303,183 @@ days[27]["build"] = days[27]["build"].replace("Screenshot of an eval run through
 days[27]["topics"] = days[27]["topics"] + ["Claude Code as an MCP client"]
 curriculum["start_date"] = START_DATE
 
+# ---------------- Restart on Sat 5 Dec 2026, no separate Day 0 (user's request, 2026-12-05) ----------------
+# Setup is spread over Day 1 (Sat 5 Dec: tools, Exercism, Claude Code, then F01) and Day 2 (Sun 6 Dec: accounts,
+# keys, Docker, job tracker). Sundays stay release days and holidays stay light days; every other day slides one
+# slot later in the same order. The old "user fixes" day (F25) folds into the last Sunday's buffer and its
+# system-design notes move to the Day 39 depth day. Day 45 = Mon 18 Jan: launch day (FDE simulation + mock loop).
+START_DATE = "2026-12-05"
+curriculum["start_date"] = START_DATE
+OLD_FREE = [n for n in range(1, 45) if n not in (3, 10, 17, 24, 31, 38, 22, 28, 29, 33, 39)]
+NEW_FREE = [n for n in range(1, 45) if n not in (2, 9, 16, 23, 30, 37, 44, 21, 27, 28, 32)]
+assert len(OLD_FREE) == len(NEW_FREE) == 33
+REMAP2 = dict(zip(OLD_FREE, NEW_FREE))
+REMAP2.update({3: 9, 10: 16, 17: 23, 24: 30, 31: 37, 38: 44, 22: 21, 28: 27, 29: 28, 33: 32, 45: 45, 0: 1, 39: 38})
+SUNDAYS = [9, 16, 23, 30, 37, 44]
+
+
+def renumber2(text):
+    text = re.sub(r"\bDays (\d+)–(\d+)\b", lambda m: f"Days {REMAP2[int(m.group(1))]}–{REMAP2[int(m.group(2))]}", text)
+    text = re.sub(r"\bDay (\d+)\b", lambda m: f"Day {REMAP2[int(m.group(1))]}", text)
+    return re.sub(r"learning-log/day-(\d\d)\.md", lambda m: f"learning-log/day-{REMAP2[int(m.group(1))]:02d}.md", text)
+
+
+def renumber2_all(value):
+    if isinstance(value, str):
+        return renumber2(value)
+    if isinstance(value, list):
+        return [renumber2_all(v) for v in value]
+    if isinstance(value, dict):
+        return {k: (renumber2_all(v) if k not in ("url", "slug") else v) for k, v in value.items()}
+    return value
+
+
+old_day0, old_f25 = days[0], days[39]
+moved = {}
+for n, d in days.items():
+    if n in (0, 39):
+        continue
+    d = renumber2_all(d)
+    d["day"] = REMAP2[n]
+    moved[REMAP2[n]] = d
+days = moved
+for d in days.values():
+    d["week"] = 1 if d["day"] <= 2 else min(7, (d["day"] - 3) // 7 + 2)
+
+# Day 1: the essential tools first, then F01
+days[1]["topics"] = ["Setup: uv + Python 3.12, git + gh, Exercism CLI, Claude Code"] + days[1]["topics"]
+days[1]["build"] = ("SETUP FIRST (about 1 h 30 min): check uv, Python 3.12, git and gh; install the Exercism CLI, join the "
+                    "Python track and submit hello-world; install Claude Code, sign in with Claude Pro and add "
+                    "{\"attribution\": {\"commit\": \"\"}} to ~/.claude/settings.json (you write and commit the code). "
+                    "THEN F01: " + days[1]["build"])
+# Day 2: a lighter Sunday that finishes setup
+days[2] = {"day": 2, "week": 1, "type": "setup",
+           "goal": "Lighter Sunday: finish setup (accounts, keys, Docker) and start the job tracker",
+           "topics": ["Free accounts and API keys", "Docker Desktop", "Application tracker"],
+           "build": ("No feature today. 1) FREE ACCOUNTS (sign in with GitHub where offered): Google AI Studio (create a "
+                     "Gemini API key), Groq (API key), Notion, Render, Neon, UptimeRobot, DeepLearning.AI (for the 4 short "
+                     "courses) and a free Slack workspace (Day 43). AWS needs a card, so create it only on Day 36. Save every "
+                     "key in a password manager only; on Day 5 they go into a git-ignored .env, never into code, commits, "
+                     "chats or logs. 2) DOCKER: install Docker Desktop and run `docker run hello-world`. 3) JOB HUNT: create "
+                     "the application tracker and add 10 target companies. 4) Write learning-log/day-02.md. Then rest."),
+           "deliverable": "Every account and key ready (in a password manager); Docker runs hello-world; tracker with 10 companies; learning-log/day-02.md",
+           "job_hunt": "Create the tracker + add 10 target companies",
+           "explain": ["Why must an API key never appear in code, a commit or a chat?",
+                       "What is Docker, in one sentence, and why will ShipReady need it?"]}
+
+# Agent orchestration and harness engineering (job data: multi-agent/orchestration in 15% of 5,052 AI posts,
+# tool calling 11%, MCP 10%)
+days[10]["build"] = days[10]["build"].rstrip() + (
+    " THEN (45 min) CODING-AGENT HARNESS: set up Claude Code for ShipReady: a CLAUDE.md with the project's rules (you write "
+    "the code, tests first, no secrets), a hook that runs ruff and pytest after edits, and a 'reviewer' subagent you call in "
+    "every SHIP review. Commit the .claude/ setup yourself.")
+days[10]["topics"] = days[10]["topics"] + ["Coding-agent harness: CLAUDE.md, hooks, subagents"]
+days[10]["explain"] = days[10]["explain"] + ["What does each part of your Claude Code harness (CLAUDE.md, the hook, the reviewer subagent) do?"]
+days[26]["goal"] = "Agent harness: a triage agent on a loop you build yourself"
+days[26]["topics"] = ["Workflows vs agents", "Function calling and tool design", "Agent harness: step budget, errors, context budget"]
+days[26]["build"] = ("Build the agent harness yourself, with no framework: two tools (search docs, inspect chunk) whose names, "
+                     "JSON schemas and error messages follow 'Writing effective tools for agents'; a loop with a step budget "
+                     "(at most 6 steps), clear stop conditions and recovery from tool errors; a context budget that trims old "
+                     "tool results; every step logged. The agent proposes a fix for each failed eval case. Done when: it uses "
+                     "Gemini function calling; it suggests fixes for at least 3 failed cases; tests cover the step budget and a "
+                     "failing tool.")
+days[26]["ship"]["title"] = "Triage agent on a hand-built harness"
+days[26]["explain"] = ["Workflow vs agent: does triage really need an agent?",
+                       "Walk through your harness: what stops the loop, and what happens when a tool fails?",
+                       "What did you leave out of the context window, and why?"]
+days[34]["goal"] = "Agent orchestration: a supervisor and specialist agents in LangGraph"
+days[34]["topics"] = ["Orchestrator-worker (supervisor) pattern", "LangGraph: state, nodes, edges, parallel branches",
+                      "Human-in-the-loop approval and checkpoints"]
+days[34]["build"] = ("Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it "
+                     "to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a "
+                     "batch has both kinds; a checkpointer lets a paused run resume; a human approves before any change. Done "
+                     "when: 5 failed cases are routed and handled; a test checks the routing for each case (a trajectory check); "
+                     "the approval step pauses the run; docs/agents.md compares single-agent and multi-agent on quality, tokens "
+                     "and time.")
+days[34]["ship"]["title"] = "Multi-agent orchestration in LangGraph (supervisor + specialists)"
+days[34]["explain"] = ["When is a multi-agent system worth its extra tokens, and when is one agent better?",
+                       "How does your supervisor decide where a case goes, and how do you test that?",
+                       "Why put a human-approval step before an agent changes anything?"]
+days[39]["topics"] = days[39]["topics"] + ["Harness engineering: loops, tools, context, memory, permissions, evals",
+                                           "System design: ShipReady at 100 customers"]
+days[39]["build"] = days[39]["build"].rstrip() + (
+    " 6) HARNESS ENGINEERING: from memory, draw ShipReady's whole harness: the agent loop and step budget, tools, context "
+    "budget, memory and checkpoints, human approval, Claude Code hooks and subagents, the eval harness and traces; then "
+    "compare it with how Claude Code works. 7) Write docs/system-design.md: ShipReady at 100 customers, what breaks first.")
+days[39]["explain"] = days[39]["explain"] + ["What is an agent harness? Name 5 parts of yours.",
+                                             "Whiteboard ShipReady at 100 customers: what breaks first?"]
+days[39]["build"] = days[39]["build"].replace("Days 1–38", "Days 1–38")
+
+# Wording that depends on the new weekdays
+days[21]["build"] = days[21]["build"].replace("Monday's injection tests", "Tuesday's injection tests")
+days[27]["build"] = (days[27]["build"].replace("next Wednesday's LangGraph rebuild", "next Thursday's multi-agent build")
+                     .replace("and where a human should approve.", "where a human should approve, and which steps could be separate specialist agents."))
+days[28]["build"] = days[28]["build"].replace("Days 1–29", "Days 1–26")
+days[32]["build"] = days[32]["build"].replace("customer UI for Thursday", "customer UI for Friday")
+
+# Sunday releases (contents regroup by Sunday)
+days[9]["build"] = ("Draw the architecture diagram for the README. Live drill (no AI, 25 min): rebuild load_documents and your "
+                    "retry-with-fallback wrapper with a test from a blank file. Release v0.1.0 with a 60-second demo: load a "
+                    "folder, chunk it, ask Gemini for JSON, and show the cost of the call.")
+days[16]["build"] = ("Live drill (no AI, 25 min): rebuild cosine_similarity and search() with a test from a blank file. Release "
+                     "v0.2.0 with a 60-second demo of cited answers from your API running locally, including a page pulled "
+                     "from Notion.")
+days[23]["goal"] = "Lighter Sunday: release v0.3.0, your first public demo"
+days[23]["build"] = ("Release v0.3.0 with a 60-second demo of cited answers on the live URL and the first eval report. Share the "
+                     "link with 3–5 developers and ask for user-feedback issues. Live drill: draw the /ask request flow (rate "
+                     "limit → retrieve → answer with citations) on a whiteboard in 5 minutes, and record it.")
+days[30]["build"] = ("Rehearse the customer pilot demo (docs/pilot-scenario.md) three times; record the best take; fix 3 things. "
+                     "Release v0.4.0 with the go-live brief, the demo recording, the triage agent and the MCP server. Mock "
+                     "technical interview #1 (a friend, or record yourself): explain RAG, evals and your trade-offs.")
+days[37]["build"] = ("Finish the README (hook, GIF, quick start, market-gap table, deploy guide). Release v0.5.0 (Postgres, "
+                     "multi-agent orchestration, the TypeScript customer UI, nightly evals on AWS) with the UI as the demo. Mock "
+                     "interview #2: a 45-minute technical round (RAG, evals, agents, production trade-offs).")
+days[44]["goal"] = "Lighter Sunday: release v1.0.0 + MOCK INTERVIEW #3"
+days[44]["build"] = ("BUFFER: close the top 2 issues opened by people who tried your live demo. Run the VERIFICATION checklist "
+                     "on ShipReady. Release v1.0.0. Update resume bullets with real numbers from the releases. Full mock: "
+                     "2-minute demo + system design + behavioural.")
+days[44]["release"] = {"version": "v1.0.0", "title": "Launch"}
+for n, version, title in [(9, "v0.1.0", "Loads, chunks and talks to a real LLM"), (16, "v0.2.0", "Retrieval and a cited-answer API"),
+                          (23, "v0.3.0", "Live, and measured"), (30, "v0.4.0", "Pilot-ready, with an agent and MCP"),
+                          (37, "v0.5.0", "Orchestrated agents, a customer UI and the cloud")]:
+    days[n]["release"] = {"version": version, "title": title}
+    days[n]["goal"] = re.sub(r"release v\d\.\d\.\d", f"release {version}", days[n]["goal"])
+# Day 45: launch day, no release
+days[45] = {"day": 45, "week": 7, "type": "launch",
+            "goal": "Launch day: a recorded FDE customer simulation + a full mock interview loop",
+            "topics": ["Mock customer discovery call and pilot plan", "Full mock interview loop", "Launch posts"],
+            "build": ("1) FDE simulation, recorded: a friend plays a customer; run a 30-minute discovery call, then adapt "
+                      "ShipReady to their 10 documents and send a one-page pilot plan (goal, success metric, timeline, risks). "
+                      "2) Mock loop: 45-min Python live-coding with no AI (a small endpoint + one test), 45-min system design "
+                      "(ShipReady for 100 customers), 30-min project deep-dive, 15-min behavioural. 3) Launch posts on "
+                      "LinkedIn and X with the v1.0.0 demo; update your resume and LinkedIn with real numbers."),
+            "deliverable": "Recordings + pilot plan in learning-log/day-45.md; launch posts live; resume updated",
+            "job_hunt": "Weekly pipeline review; follow up on every open application",
+            "explain": ["Full mock: recap the customer's problem, defend your pilot plan, and answer 'why this architecture?'."]}
+
 ORDER = ["day", "week", "type", "goal", "topics", "build", "deliverable", "job_hunt", "ship", "release", "exercism", "explain"]
-curriculum["days"] = [{k: days[n][k] for k in ORDER if k in days[n]} for n in range(0, 46)]  # new numbering
+curriculum["days"] = [{k: days[n][k] for k in ORDER if k in days[n]} for n in range(1, 46)]  # Day 1 = Sat 5 Dec
 curriculum["weeks"] = [
-    {"week": 1, "title": "Setup day, Python, Git and the project skeleton", "milestone": "Release v0.1.0: Project skeleton and chunking"},
-    {"week": 2, "title": "Files, a first LLM call, a depth day, reliable calls and embeddings", "milestone": "Release v0.2.0: Talks to a real LLM, reliably"},
-    {"week": 3, "title": "Retrieval, a depth day, an API, real customer data and a public URL", "milestone": "Release v0.3.0: Cited answers, live on the internet"},
-    {"week": 4, "title": "A depth day, evals and the ship-readiness report (with a light Christmas)", "milestone": "Release v0.4.0: Evals and the ship-readiness report"},
-    {"week": 5, "title": "Injection tests, agents and MCP (with a light New Year)", "milestone": "Release v0.5.0: Injection tests, an agent and MCP"},
-    {"week": 6, "title": "Postgres, LangGraph, a TypeScript customer UI, AWS and launch", "milestone": "Release v1.0.0: Launch"},
-    {"week": 7, "title": "User fixes, interview depth, then production hardening: traces, PII, hybrid search, Slack", "milestone": "Release v1.1.0: Production hardening"},
+    {"week": 1, "title": "Setup and the project skeleton (Sat 5 – Sun 6 Dec)", "milestone": "Every tool, account and key ready; F01 shipped"},
+    {"week": 2, "title": "Files, a first LLM call, a depth day and reliable calls", "milestone": "Release v0.1.0: Loads, chunks and talks to a real LLM"},
+    {"week": 3, "title": "Embeddings, retrieval, a depth day, your API and real customer data", "milestone": "Release v0.2.0: Retrieval and a cited-answer API"},
+    {"week": 4, "title": "Live on the internet, a depth day and evals (with a light Christmas)", "milestone": "Release v0.3.0: Live, and measured"},
+    {"week": 5, "title": "Pilot demo, injection tests, a hand-built agent harness and MCP (with a light New Year)", "milestone": "Release v0.4.0: Pilot-ready, with an agent and MCP"},
+    {"week": 6, "title": "Postgres, multi-agent orchestration, a TypeScript UI and AWS", "milestone": "Release v0.5.0: Orchestrated agents, a customer UI and the cloud"},
+    {"week": 7, "title": "One-command setup, a harness deep dive, production hardening and launch", "milestone": "Release v1.0.0: Launch (Sun 17 Jan), then launch day (Mon 18 Jan)"},
 ]
 
 # ---------------- features + releases ----------------
 by_id = {f["id"]: f for f in features["features"]}
 ship_day = {d["ship"]["id"]: d for d in curriculum["days"] if d.get("ship")}
 new_features = []
-RELEASE_BY_SUNDAY = dict(zip(SUNDAYS, ["v0.1.0", "v0.2.0", "v0.3.0", "v0.4.0", "v0.5.0", "v1.0.0", "v1.1.0"]))
+RELEASE_BY_SUNDAY = dict(zip(SUNDAYS, ["v0.1.0", "v0.2.0", "v0.3.0", "v0.4.0", "v0.5.0", "v1.0.0"]))
 RELEASE_OF = {fid: RELEASE_BY_SUNDAY[min(x for x in SUNDAYS if x > d["day"])] for fid, d in ship_day.items()}
 for fid, d in sorted(ship_day.items(), key=lambda kv: kv[1]["day"]):
     base = copy.deepcopy(by_id.get(fid, {"id": fid, "issue": None}))
     base.update(day=d["day"], release=RELEASE_OF[fid], title=d["ship"]["title"])
-    base["what"] = renumber(base["what"]) if fid in by_id and fid not in ("F19", "F20", "F24") else base.get("what", "")
-    if fid not in by_id or fid in ("F19", "F20", "F24"):  # rewritten features get their new description
+    base["what"] = renumber2(renumber(base["what"])) if fid in by_id and fid not in ("F19", "F20", "F22", "F24", "F28") else base.get("what", "")
+    if fid not in by_id or fid in ("F19", "F20", "F22", "F24", "F28"):  # rewritten features get their new description
         text = d["build"]
         base["what"] = text.split(" Done when:")[0]
         base["done_when"] = [x.strip(" .") for x in text.split("Done when:")[1].split(". ")[0].split(";")]
@@ -335,20 +489,18 @@ for f in new_features:  # same cross-reference fix as Day 21; F15 is otherwise u
     f["what"] = f["what"].replace("and the dashboard shows them from Day 33", "and the demo UI shows the latest score from Day 35")
 features["features"] = new_features
 features["releases"] = [
-    {"version": "v0.1.0", "title": "Project skeleton and chunking", "due": "2026-12-06",
-     "summary": "A uv package with tests and CI that splits documents into overlapping chunks."},
-    {"version": "v0.2.0", "title": "Talks to a real LLM, reliably", "due": "2026-12-13",
-     "summary": "Loads a folder of Markdown documents, makes a first Gemini call with a fake provider for tests, validates JSON with Pydantic, retries with a Groq fallback, logs cost, and embeds the chunks into an index."},
-    {"version": "v0.3.0", "title": "Cited answers, live on the internet", "due": "2026-12-20",
-     "summary": "Top-k retrieval in plain Python and a FastAPI service that answers with citations or says 'I don't know', ingests from Notion, has rate and cost limits, and runs on a public URL. Start applying with this link."},
-    {"version": "v0.4.0", "title": "Evals and the ship-readiness report", "due": "2026-12-27",
-     "summary": "A golden set with hit@k, an LLM judge checked against human labels, an engineer report and a one-page go-live brief, and a customer pilot demo."},
-    {"version": "v0.5.0", "title": "Injection tests, an agent and MCP", "due": "2027-01-03",
-     "summary": "A prompt-injection test pack, an agent that triages failed eval cases, and an MCP server so any AI client can run ShipReady."},
-    {"version": "v1.0.0", "title": "Launch", "due": "2027-01-10",
-     "summary": "Postgres + pgvector on Neon, the agent rebuilt in LangGraph with human approval, a TypeScript customer demo UI, nightly evals on AWS, and one-command docker compose with CI."},
-    {"version": "v1.1.0", "title": "Production hardening", "due": "2027-01-17",
-     "summary": "First fixes requested by real users, every request traced with an ops panel, PII redaction, hybrid search with a reranker proven by evals, and a Slack app."},
+    {"version": "v0.1.0", "title": "Loads, chunks and talks to a real LLM", "due": "2026-12-13",
+     "summary": "A tested uv package that loads and chunks Markdown documents, makes Gemini calls with JSON validated by Pydantic, retries with a Groq fallback and logs the cost of every call."},
+    {"version": "v0.2.0", "title": "Retrieval and a cited-answer API", "due": "2026-12-20",
+     "summary": "Embeddings and top-k retrieval in plain Python, and a FastAPI service that answers with citations or says 'I don't know', ingests from Notion and has rate and cost limits."},
+    {"version": "v0.3.0", "title": "Live, and measured", "due": "2026-12-27",
+     "summary": "The API live on a public URL, a golden set with hit@k, an LLM judge checked against human labels, and an engineer report plus a one-page go-live brief. Start applying with the live link."},
+    {"version": "v0.4.0", "title": "Pilot-ready, with an agent and MCP", "due": "2027-01-03",
+     "summary": "A customer pilot demo, a prompt-injection test pack, a triage agent on a hand-built harness, and an MCP server."},
+    {"version": "v0.5.0", "title": "Orchestrated agents, a customer UI and the cloud", "due": "2027-01-10",
+     "summary": "Postgres + pgvector on Neon, multi-agent orchestration in LangGraph with human approval, a TypeScript customer UI, and nightly evals on AWS."},
+    {"version": "v1.0.0", "title": "Launch", "due": "2027-01-17",
+     "summary": "One-command docker compose with CI, every request traced with an ops panel, PII redaction, hybrid search with a reranker, a Slack app, and the top fixes asked for by real users."},
 ]
 
 DST.mkdir(parents=True, exist_ok=True)

@@ -213,16 +213,31 @@ def plan_day(day, learn, gym):
         build_label = f"BUILD - {label(build)} (buffer 2h + release 2h)"
         work_minutes = 240 + 60 + 60
     elif kind == "setup":
-        build = 240
+        # Day 2 (Sun 6 Dec): a lighter Sunday that finishes setup; no gym on Sundays
+        build = 180
         tasks = [(learn, "LEARN: the setup guides for today, in order"),
-                 (build, "SETUP: tools, Exercism (hello-world), free accounts and keys, Docker, Claude Code, workspace"),
+                 (build, "SETUP: free accounts and API keys (into a password manager), Docker Desktop + hello-world"),
                  (45, "JOB HUNT: create the application tracker and add 10 target companies"),
-                 (30, "Write learning-log/day-00.md; answer the 'Explain it' questions")]
-        schedule = weekday_timetable(tasks, "LINKEDIN / X: announce your 45-day public build (20 min), then connection messages (40 min)",
-                                     "Check every tool runs (uv, git, gh, docker, exercism, claude); finish anything left from setup",
-                                     gym, "SETUP (continued) or extra learning: anything left from today's setup")
+                 (30, "Write learning-log/day-02.md; answer the 'Explain it' questions")]
+        work = fill_work_blocks([t for t in tasks if t[0] > 0], [(10 * 60, 13 * 60), (14 * 60, 16 * 60)])
+        rows = ([(9 * 60, 10 * 60, "Breakfast + fresh-up")] + work[10 * 60] + [(13 * 60, 14 * 60, "Lunch + break")] + work[14 * 60]
+                + [(16 * 60, 18 * 60, "Free (no gym on Sundays)"),
+                   (18 * 60, 19 * 60, "LINKEDIN / X: announce your 45-day public build (20 min), then connection messages (40 min)"),
+                   (19 * 60, 23 * 60 + 30, "Free evening (dinner at 21:00): Sunday is lighter"),
+                   (23 * 60 + 30, 26 * 60, OWN_TIME)])
+        schedule = [[span(a, b), t] for a, b, t in rows]
         build_label = f"BUILD (setup) - {label(build)}"
         work_minutes = learn + build + 75 + 60
+    elif kind == "launch":
+        # Day 45 (Mon 18 Jan): launch day after the v1.0.0 release
+        build = 285
+        tasks = [(150, "FDE SIMULATION: record it; a 30-min discovery call with a friend as the customer, then adapt ShipReady to their 10 documents and write a one-page pilot plan"),
+                 (135, "MOCK LOOP: 45-min Python live-coding (no AI), 45-min system design, 30-min project deep-dive, 15-min behavioural")]
+        schedule = weekday_timetable(tasks, "LINKEDIN / X: launch post with the v1.0.0 demo",
+                                     "JOB HUNT (45 min): weekly pipeline review + follow-ups. Then resume + LinkedIn updated with real numbers (30 min); learning log",
+                                     gym)
+        build_label = f"BUILD - {label(build)} (FDE simulation 2h 30m + mock loop 2h 15m)"
+        work_minutes = 285 + 60 + 75 + (0 if gym else 90)
     elif kind == "light":
         build = 75
         blocks = [(15, "Optional: today's tiny Exercism exercise, no AI"),
@@ -291,15 +306,12 @@ TEMPLATES = {
               ["10:00-12:00", "About 2 hours: optional Exercism, a short reading, one small task, 5 lines in the log"],
               ["12:00-23:30", "The rest of the day is yours"]],
     "setup": [["09:00-10:00", "Breakfast + fresh-up"],
-              ["10:00-13:00", "LEARN: the setup guides, then SETUP: tools, accounts, keys"],
+              ["10:00-13:00", "LEARN: the setup guides, then SETUP: free accounts, API keys, Docker"],
               ["13:00-14:00", "Lunch + break"],
-              ["14:00-16:00", "SETUP (continued): Docker, Exercism, Claude Code, workspace"],
-              ["16:00-17:30", "Gym + meals"], ["17:30-18:00", "Rest"],
+              ["14:00-16:00", "SETUP (finish), JOB HUNT: application tracker, learning log"],
+              ["16:00-18:00", "Free (Day 2 is a Sunday)"],
               ["18:00-19:00", "LINKEDIN / X: announce your public build, then connection messages"],
-              ["19:00-21:00", "SETUP (finish), JOB HUNT: application tracker, learning log"],
-              ["21:00-21:45", "Dinner + break"],
-              ["21:45-23:15", "Check every tool runs; finish anything left"],
-              ["23:15-23:30", "Break"], ["23:30-02:00", OWN_TIME]],
+              ["19:00-23:30", "Free evening"], ["23:30-02:00", OWN_TIME]],
 }
 
 

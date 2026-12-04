@@ -5,7 +5,7 @@
 // ("target pool" = India-open, early-career AI posts; FDE = Forward Deployed Engineer posts).
 const CORE_SKILLS = [
   ["Python", "66% of target pool"], ["LLM APIs & prompting", "55%"],
-  ["AI agents / tool use / MCP", "40% · 58% of AI Engineer posts"], ["APIs / backend (FastAPI)", "34% · 67% of FDE posts"],
+  ["AI agents / tool use / MCP", "40% · 58% of AI Engineer posts"], ["Agent orchestration + harness engineering", "multi-agent in 15% of AI posts"], ["APIs / backend (FastAPI)", "34% · 67% of FDE posts"],
   ["RAG / retrieval / hybrid search", "32%"], ["Cloud (AWS / GCP / Azure)", "29% · 36% of FDE posts"],
   ["Databases + SQL", "24% / 18%"], ["Evals / testing of AI systems", "19% · 43% of FDE posts"],
   ["System design", "19% · 38% of FDE posts"], ["LLMOps / observability", "18%"],
@@ -47,10 +47,10 @@ const SCHEDULE_NAMES = {
   depth: "Depth day (no new feature: learn, live drill, explain)",
   sunday: "Sunday (lighter, release day)",
   light: "Holiday (light: about 2 hours in total)",
-  setup: "Day 0: setup day",
+  setup: "Day 2: setup Sunday",
 };
 
-const DAY_TAGS = { review: " · lighter", depth: " · depth day", light: " · light day", setup: " · setup day" };
+const DAY_TAGS = { review: " · lighter", depth: " · depth day", light: " · light day", setup: " · setup day", launch: " · launch day" };
 
 function dateForDay(startDate, day) {
   const date = new Date(startDate + "T00:00:00");

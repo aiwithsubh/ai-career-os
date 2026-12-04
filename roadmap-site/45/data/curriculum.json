@@ -1531,19 +1531,19 @@
    "day": 15,
    "week": 3,
    "type": "build",
-   "goal": "Validation, errors and cost guards",
+   "goal": "LLM gateway: one door for every model call, with fallback routing and cost guards",
    "topics": [
-    "Pydantic models",
-    "HTTP error codes",
-    "Fixed-window rate limiting per client IP",
-    "Daily cost cap"
+    "LLM gateway: provider registry and one entry point",
+    "Fallback chain by error type + circuit breaker",
+    "Task-based model routing (cheap vs strong model)",
+    "Per-IP rate limiting (HTTP 429) + daily cost cap"
    ],
-   "build": "Per-IP rate limit (HTTP 429) and a DAILY_COST_LIMIT_USD guard, so a public demo can't run up a bill. Done when: Over-limit requests get 429 (tested); Calls are refused once today's estimated spend reaches the cap (tested).",
+   "build": "Build gateway.py: the one place every model call goes through (answers and embeddings now; the judge and the agents later). It keeps a registry of providers (Gemini, Groq) and routes by task: simple tasks to a cheap, fast model and hard ones (judging, agents) to a stronger one. On a timeout or rate limit it retries with backoff; on an outage it falls back to the next provider; on a bad request it fails fast. A circuit breaker skips a provider for 60 seconds after 3 failures in a row. Every call logs provider, model, latency, tokens and cost, and the API keeps its per-IP rate limit (429) and DAILY_COST_LIMIT_USD guard, now counted across all calls. Done when: generate_json(), the embedding code and /ask call only the gateway; tests with fake providers cover the fallback chain, the open circuit breaker and routing by task; over-limit requests get 429 and calls stop at the daily cost cap (tested).",
    "deliverable": "PR merged that closes #11 (F11); CHANGELOG line added; learning-log/day-15.md",
    "job_hunt": "2 applications + 3 outreach",
    "ship": {
     "id": "F11",
-    "title": "Rate limit and daily cost cap",
+    "title": "LLM gateway: fallback routing, circuit breaker, rate limit and cost cap",
     "issue": 11,
     "release": "v0.2.0"
    },
@@ -1553,17 +1553,17 @@
     "url": "https://exercism.org/tracks/python/exercises/mecha-munch-management"
    },
    "explain": [
-    "Explain fixed-window vs token-bucket rate limiting.",
-    "Where does the per-IP count live, and what happens on a restart or with two server copies?",
-    "Why 429 and not 403?"
+    "Draw your gateway: what happens to a call when Gemini times out, and when Gemini is down?",
+    "What is a circuit breaker, and why not just keep retrying?",
+    "Explain fixed-window vs token-bucket rate limiting, and why 429 and not 403."
    ],
    "times": {
-    "learn_minutes": 60,
-    "build_minutes": 330,
-    "learn_label": "LEARN (IN THIS ORDER) - 1h",
-    "build_label": "BUILD - 5h 30m",
+    "learn_minutes": 90,
+    "build_minutes": 300,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
+    "build_label": "BUILD - 5h",
     "total_label": "11h",
-    "learn_exact_label": "46 min"
+    "learn_exact_label": "1h 23m"
    },
    "schedule": [
     [
@@ -1575,19 +1575,23 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, today's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-11:30",
+     "10:30-12:00",
      "LEARN: today's resources, in order; notes in your own words"
     ],
     [
-     "11:30-13:00",
-     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
+     "12:00-13:00",
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 1 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-17:30",
+     "14:00-14:30",
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 2 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
+    ],
+    [
+     "14:30-17:30",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -2501,7 +2505,7 @@
     "Function calling and tool design",
     "Agent harness: step budget, errors, context budget"
    ],
-   "build": "Build the agent harness yourself, with no framework: two tools (search docs, inspect chunk) whose names, JSON schemas and error messages follow 'Writing effective tools for agents'; a loop with a step budget (at most 6 steps), clear stop conditions and recovery from tool errors; a context budget that trims old tool results; every step logged. The agent proposes a fix for each failed eval case. Done when: it uses Gemini function calling; it suggests fixes for at least 3 failed cases; tests cover the step budget and a failing tool.",
+   "build": "Build the agent harness yourself, with no framework: two tools (search docs, inspect chunk) whose names, JSON schemas and error messages follow 'Writing effective tools for agents'; a loop with a step budget (at most 6 steps), clear stop conditions and recovery from tool errors; a context budget that trims old tool results; every step logged; every model call goes through your Day 15 gateway. The agent proposes a fix for each failed eval case. Done when: it uses Gemini function calling; it suggests fixes for at least 3 failed cases; tests cover the step budget and a failing tool.",
    "deliverable": "PR merged that closes #22 (F22); CHANGELOG line added; learning-log/day-26.md",
    "job_hunt": "2 applications + 3 outreach",
    "ship": {
@@ -3144,7 +3148,7 @@
     "LangGraph: state, nodes, edges, parallel branches",
     "Human-in-the-loop approval and checkpoints"
    ],
-   "build": "Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a batch has both kinds; a checkpointer lets a paused run resume; a human approves before any change. Done when: 5 failed cases are routed and handled; a test checks the routing for each case (a trajectory check); the approval step pauses the run; docs/agents.md compares single-agent and multi-agent on quality, tokens and time.",
+   "build": "Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a batch has both kinds; a checkpointer lets a paused run resume; a human approves before any change; every agent calls models through your gateway, so routing sends the supervisor to a cheap model and the specialists to a strong one. Done when: 5 failed cases are routed and handled; a test checks the routing for each case (a trajectory check); the approval step pauses the run; docs/agents.md compares single-agent and multi-agent on quality, tokens and time.",
    "deliverable": "PR merged that adds F28; CHANGELOG line added; learning-log/day-34.md",
    "job_hunt": "3 applications + 4 outreach",
    "ship": {

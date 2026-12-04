@@ -173,11 +173,12 @@
       "id": "F11",
       "day": 15,
       "release": "v0.2.0",
-      "title": "Rate limit and daily cost cap",
-      "what": "Per-IP rate limit (HTTP 429) and a DAILY_COST_LIMIT_USD guard, so a public demo can't run up a bill.",
+      "title": "LLM gateway: fallback routing, circuit breaker, rate limit and cost cap",
+      "what": "Build gateway.py: the one place every model call goes through (answers and embeddings now; the judge and the agents later). It keeps a registry of providers (Gemini, Groq) and routes by task: simple tasks to a cheap, fast model and hard ones (judging, agents) to a stronger one. On a timeout or rate limit it retries with backoff; on an outage it falls back to the next provider; on a bad request it fails fast. A circuit breaker skips a provider for 60 seconds after 3 failures in a row. Every call logs provider, model, latency, tokens and cost, and the API keeps its per-IP rate limit (429) and DAILY_COST_LIMIT_USD guard, now counted across all calls.",
       "done_when": [
-        "Over-limit requests get 429 (tested)",
-        "Calls are refused once today's estimated spend reaches the cap (tested)"
+        "generate_json(), the embedding code and /ask call only the gateway",
+        "tests with fake providers cover the fallback chain, the open circuit breaker and routing by task",
+        "over-limit requests get 429 and calls stop at the daily cost cap (tested)"
       ],
       "issue": 11
     },
@@ -262,7 +263,7 @@
       "day": 26,
       "release": "v0.4.0",
       "title": "Triage agent on a hand-built harness",
-      "what": "Build the agent harness yourself, with no framework: two tools (search docs, inspect chunk) whose names, JSON schemas and error messages follow 'Writing effective tools for agents'; a loop with a step budget (at most 6 steps), clear stop conditions and recovery from tool errors; a context budget that trims old tool results; every step logged. The agent proposes a fix for each failed eval case.",
+      "what": "Build the agent harness yourself, with no framework: two tools (search docs, inspect chunk) whose names, JSON schemas and error messages follow 'Writing effective tools for agents'; a loop with a step budget (at most 6 steps), clear stop conditions and recovery from tool errors; a context budget that trims old tool results; every step logged; every model call goes through your Day 15 gateway. The agent proposes a fix for each failed eval case.",
       "done_when": [
         "it uses Gemini function calling",
         "it suggests fixes for at least 3 failed cases",
@@ -300,7 +301,7 @@
       "day": 34,
       "release": "v0.5.0",
       "title": "Multi-agent orchestration in LangGraph (supervisor + specialists)",
-      "what": "Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a batch has both kinds; a checkpointer lets a paused run resume; a human approves before any change.",
+      "what": "Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a batch has both kinds; a checkpointer lets a paused run resume; a human approves before any change; every agent calls models through your gateway, so routing sends the supervisor to a cheap model and the specialists to a strong one.",
       "done_when": [
         "5 failed cases are routed and handled",
         "a test checks the routing for each case (a trajectory check)",

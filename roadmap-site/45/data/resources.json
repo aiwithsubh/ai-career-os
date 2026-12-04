@@ -952,6 +952,36 @@
   "order": 65
  },
  {
+  "day": 15,
+  "url": "https://martinfowler.com/bliki/CircuitBreaker.html",
+  "why": "Martin Fowler's classic explanation of the circuit-breaker pattern: stop calling a failing service for a while instead of retrying it on every request.",
+  "after_this_you_can": "Add a circuit breaker that skips a failing LLM provider and tries it again later.",
+  "type": "article",
+  "title": "Circuit Breaker",
+  "channel": "martinfowler.com",
+  "duration": "~6 min read",
+  "http_status": 200,
+  "plan_minutes": 6,
+  "verified_on": "2026-12-05",
+  "id": "R066",
+  "order": 66
+ },
+ {
+  "day": 15,
+  "url": "https://docs.litellm.ai/docs/proxy/reliability",
+  "why": "How a production LLM gateway (LiteLLM) handles provider failover, retries and fallbacks by error type. Read it to compare with the gateway you build yourself.",
+  "after_this_you_can": "Design a fallback chain that treats timeouts, rate limits and bad requests differently.",
+  "type": "article",
+  "title": "Fallbacks (Provider Failover) | LiteLLM",
+  "channel": "docs.litellm.ai",
+  "duration": "~31 min read",
+  "http_status": 200,
+  "plan_minutes": 31,
+  "verified_on": "2026-12-05",
+  "id": "R067",
+  "order": 67
+ },
+ {
   "day": 17,
   "url": "https://www.youtube.com/watch?v=Gjnup-PuquQ",
   "why": "Fireship 'Docker in 100 seconds': the concept fast.",
@@ -962,8 +992,8 @@
   "duration": "2 min",
   "plan_minutes": 2,
   "verified_on": "2026-12-05",
-  "id": "R066",
-  "order": 66
+  "id": "R068",
+  "order": 68
  },
  {
   "day": 17,
@@ -977,8 +1007,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R067",
-  "order": 67
+  "id": "R069",
+  "order": 69
  },
  {
   "day": 17,
@@ -992,8 +1022,8 @@
   "http_status": 200,
   "plan_minutes": 25,
   "verified_on": "2026-12-05",
-  "id": "R068",
-  "order": 68
+  "id": "R070",
+  "order": 70
  },
  {
   "day": 17,
@@ -1007,8 +1037,8 @@
   "http_status": 200,
   "plan_minutes": 7,
   "verified_on": "2026-12-05",
-  "id": "R069",
-  "order": 69
+  "id": "R071",
+  "order": 71
  },
  {
   "day": 17,
@@ -1022,8 +1052,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R070",
-  "order": 70
+  "id": "R072",
+  "order": 72
  },
  {
   "day": 18,
@@ -1036,8 +1066,8 @@
   "duration": "1h 52m",
   "plan_minutes": 112,
   "verified_on": "2026-12-05",
-  "id": "R071",
-  "order": 71
+  "id": "R073",
+  "order": 73
  },
  {
   "day": 18,
@@ -1051,8 +1081,8 @@
   "http_status": 200,
   "plan_minutes": 26,
   "verified_on": "2026-12-05",
-  "id": "R072",
-  "order": 72
+  "id": "R074",
+  "order": 74
  },
  {
   "day": 19,
@@ -1066,8 +1096,8 @@
   "http_status": 200,
   "plan_minutes": 21,
   "verified_on": "2026-12-05",
-  "id": "R073",
-  "order": 73
+  "id": "R075",
+  "order": 75
  },
  {
   "day": 19,
@@ -1081,8 +1111,8 @@
   "http_status": 200,
   "plan_minutes": 125,
   "verified_on": "2026-12-05",
-  "id": "R074",
-  "order": 74
+  "id": "R076",
+  "order": 76
  },
  {
   "day": 20,
@@ -1096,8 +1126,8 @@
   "http_status": 200,
   "plan_minutes": 41,
   "verified_on": "2026-12-05",
-  "id": "R075",
-  "order": 75
+  "id": "R077",
+  "order": 77
  },
  {
   "day": 20,
@@ -1110,8 +1140,8 @@
   "duration": "part 1 of 2: 0:00:00 to 2:08:37 = 2h 9m",
   "plan_minutes": 129,
   "verified_on": "2026-12-05",
-  "id": "R076",
-  "order": 76
+  "id": "R078",
+  "order": 78
  },
  {
   "day": 21,
@@ -1125,8 +1155,8 @@
   "http_status": 200,
   "plan_minutes": 30,
   "verified_on": "2026-12-05",
-  "id": "R077",
-  "order": 77
+  "id": "R079",
+  "order": 79
  },
  {
   "day": 22,
@@ -1140,8 +1170,8 @@
   "http_status": 200,
   "plan_minutes": 67,
   "verified_on": "2026-12-05",
-  "id": "R078",
-  "order": 78
+  "id": "R080",
+  "order": 80
  },
  {
   "day": 22,
@@ -1155,8 +1185,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R079",
-  "order": 79
+  "id": "R081",
+  "order": 81
  },
  {
   "day": 25,
@@ -1170,8 +1200,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R080",
-  "order": 80
+  "id": "R082",
+  "order": 82
  },
  {
   "day": 25,
@@ -1184,8 +1214,8 @@
   "duration": "9 min",
   "plan_minutes": 9,
   "verified_on": "2026-12-05",
-  "id": "R081",
-  "order": 81
+  "id": "R083",
+  "order": 83
  },
  {
   "day": 25,
@@ -1199,8 +1229,8 @@
   "http_status": 200,
   "plan_minutes": 9,
   "verified_on": "2026-12-05",
-  "id": "R082",
-  "order": 82
+  "id": "R084",
+  "order": 84
  },
  {
   "day": 25,
@@ -1214,8 +1244,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R083",
-  "order": 83
+  "id": "R085",
+  "order": 85
  },
  {
   "day": 25,
@@ -1228,8 +1258,8 @@
   "duration": "part 2 of 2: 2:08:37 to end = 2h 12m",
   "plan_minutes": 132,
   "verified_on": "2026-12-05",
-  "id": "R084",
-  "order": 84
+  "id": "R086",
+  "order": 86
  },
  {
   "day": 26,
@@ -1243,8 +1273,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R085",
-  "order": 85
+  "id": "R087",
+  "order": 87
  },
  {
   "day": 26,
@@ -1258,8 +1288,8 @@
   "http_status": 200,
   "plan_minutes": 60,
   "verified_on": "2026-12-05",
-  "id": "R086",
-  "order": 86
+  "id": "R088",
+  "order": 88
  },
  {
   "day": 26,
@@ -1273,8 +1303,8 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-05",
-  "id": "R087",
-  "order": 87
+  "id": "R089",
+  "order": 89
  },
  {
   "day": 26,
@@ -1288,8 +1318,8 @@
   "http_status": 200,
   "plan_minutes": 16,
   "verified_on": "2026-12-05",
-  "id": "R088",
-  "order": 88
+  "id": "R090",
+  "order": 90
  },
  {
   "day": 27,
@@ -1303,8 +1333,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R089",
-  "order": 89
+  "id": "R091",
+  "order": 91
  },
  {
   "day": 28,
@@ -1318,8 +1348,8 @@
   "http_status": 200,
   "plan_minutes": 4,
   "verified_on": "2026-12-05",
-  "id": "R090",
-  "order": 90
+  "id": "R092",
+  "order": 92
  },
  {
   "day": 28,
@@ -1333,8 +1363,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R091",
-  "order": 91
+  "id": "R093",
+  "order": 93
  },
  {
   "day": 28,
@@ -1348,8 +1378,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R092",
-  "order": 92
+  "id": "R094",
+  "order": 94
  },
  {
   "day": 29,
@@ -1363,8 +1393,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-05",
-  "id": "R093",
-  "order": 93
+  "id": "R095",
+  "order": 95
  },
  {
   "day": 29,
@@ -1378,8 +1408,8 @@
   "http_status": 200,
   "plan_minutes": 118,
   "verified_on": "2026-12-05",
-  "id": "R094",
-  "order": 94
+  "id": "R096",
+  "order": 96
  },
  {
   "day": 29,
@@ -1393,8 +1423,8 @@
   "http_status": 200,
   "plan_minutes": 46,
   "verified_on": "2026-12-05",
-  "id": "R095",
-  "order": 95
+  "id": "R097",
+  "order": 97
  },
  {
   "day": 31,
@@ -1408,8 +1438,8 @@
   "http_status": 200,
   "plan_minutes": 21,
   "verified_on": "2026-12-05",
-  "id": "R096",
-  "order": 96
+  "id": "R098",
+  "order": 98
  },
  {
   "day": 31,
@@ -1423,8 +1453,8 @@
   "http_status": 200,
   "plan_minutes": 35,
   "verified_on": "2026-12-05",
-  "id": "R097",
-  "order": 97
+  "id": "R099",
+  "order": 99
  },
  {
   "day": 31,
@@ -1438,8 +1468,8 @@
   "http_status": 200,
   "plan_minutes": 28,
   "verified_on": "2026-12-05",
-  "id": "R098",
-  "order": 98
+  "id": "R100",
+  "order": 100
  },
  {
   "day": 31,
@@ -1453,8 +1483,8 @@
   "http_status": 200,
   "plan_minutes": 16,
   "verified_on": "2026-12-05",
-  "id": "R099",
-  "order": 99
+  "id": "R101",
+  "order": 101
  },
  {
   "day": 31,
@@ -1468,8 +1498,8 @@
   "http_status": 200,
   "plan_minutes": 9,
   "verified_on": "2026-12-05",
-  "id": "R100",
-  "order": 100
+  "id": "R102",
+  "order": 102
  },
  {
   "day": 31,
@@ -1482,8 +1512,8 @@
   "duration": "23 min",
   "plan_minutes": 23,
   "verified_on": "2026-12-05",
-  "id": "R101",
-  "order": 101
+  "id": "R103",
+  "order": 103
  },
  {
   "day": 31,
@@ -1497,8 +1527,8 @@
   "http_status": 200,
   "plan_minutes": 29,
   "verified_on": "2026-12-05",
-  "id": "R102",
-  "order": 102
+  "id": "R104",
+  "order": 104
  },
  {
   "day": 32,
@@ -1512,8 +1542,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-05",
-  "id": "R103",
-  "order": 103
+  "id": "R105",
+  "order": 105
  },
  {
   "day": 33,
@@ -1527,8 +1557,8 @@
   "http_status": 200,
   "plan_minutes": 22,
   "verified_on": "2026-12-05",
-  "id": "R104",
-  "order": 104
+  "id": "R106",
+  "order": 106
  },
  {
   "day": 33,
@@ -1542,8 +1572,8 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-05",
-  "id": "R105",
-  "order": 105
+  "id": "R107",
+  "order": 107
  },
  {
   "day": 34,
@@ -1557,8 +1587,8 @@
   "http_status": 200,
   "plan_minutes": 107,
   "verified_on": "2026-12-05",
-  "id": "R106",
-  "order": 106
+  "id": "R108",
+  "order": 108
  },
  {
   "day": 34,
@@ -1572,8 +1602,8 @@
   "http_status": 200,
   "plan_minutes": 18,
   "verified_on": "2026-12-05",
-  "id": "R107",
-  "order": 107
+  "id": "R109",
+  "order": 109
  },
  {
   "day": 34,
@@ -1587,8 +1617,8 @@
   "http_status": 200,
   "plan_minutes": 20,
   "verified_on": "2026-12-05",
-  "id": "R108",
-  "order": 108
+  "id": "R110",
+  "order": 110
  },
  {
   "day": 34,
@@ -1602,8 +1632,8 @@
   "http_status": 200,
   "plan_minutes": 25,
   "verified_on": "2026-12-05",
-  "id": "R109",
-  "order": 109
+  "id": "R111",
+  "order": 111
  },
  {
   "day": 35,
@@ -1617,8 +1647,8 @@
   "http_status": 200,
   "plan_minutes": 27,
   "verified_on": "2026-12-05",
-  "id": "R110",
-  "order": 110
+  "id": "R112",
+  "order": 112
  },
  {
   "day": 35,
@@ -1632,8 +1662,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R111",
-  "order": 111
+  "id": "R113",
+  "order": 113
  },
  {
   "day": 35,
@@ -1647,8 +1677,8 @@
   "http_status": 200,
   "plan_minutes": 15,
   "verified_on": "2026-12-05",
-  "id": "R112",
-  "order": 112
+  "id": "R114",
+  "order": 114
  },
  {
   "day": 36,
@@ -1662,8 +1692,8 @@
   "http_status": 200,
   "plan_minutes": 19,
   "verified_on": "2026-12-05",
-  "id": "R113",
-  "order": 113
+  "id": "R115",
+  "order": 115
  },
  {
   "day": 36,
@@ -1676,8 +1706,8 @@
   "duration": "part 1 of 2: 0:00:00 to 1:06:39 = 1h 7m",
   "plan_minutes": 67,
   "verified_on": "2026-12-05",
-  "id": "R114",
-  "order": 114
+  "id": "R116",
+  "order": 116
  },
  {
   "day": 38,
@@ -1690,8 +1720,8 @@
   "duration": "part 2 of 2: 1:06:39 to end = 1h 40m",
   "plan_minutes": 100,
   "verified_on": "2026-12-05",
-  "id": "R115",
-  "order": 115
+  "id": "R117",
+  "order": 117
  },
  {
   "day": 38,
@@ -1704,8 +1734,8 @@
   "duration": "32 min",
   "plan_minutes": 32,
   "verified_on": "2026-12-05",
-  "id": "R116",
-  "order": 116
+  "id": "R118",
+  "order": 118
  },
  {
   "day": 38,
@@ -1719,8 +1749,8 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-05",
-  "id": "R117",
-  "order": 117
+  "id": "R119",
+  "order": 119
  },
  {
   "day": 38,
@@ -1734,8 +1764,8 @@
   "http_status": 200,
   "plan_minutes": 10,
   "verified_on": "2026-12-05",
-  "id": "R118",
-  "order": 118
+  "id": "R120",
+  "order": 120
  },
  {
   "day": 39,
@@ -1749,8 +1779,8 @@
   "http_status": 200,
   "plan_minutes": 41,
   "verified_on": "2026-12-05",
-  "id": "R119",
-  "order": 119
+  "id": "R121",
+  "order": 121
  },
  {
   "day": 39,
@@ -1763,8 +1793,8 @@
   "duration": "3h 31m",
   "plan_minutes": 211,
   "verified_on": "2026-12-05",
-  "id": "R120",
-  "order": 120
+  "id": "R122",
+  "order": 122
  },
  {
   "day": 39,
@@ -1778,8 +1808,8 @@
   "http_status": 200,
   "plan_minutes": 5,
   "verified_on": "2026-12-05",
-  "id": "R121",
-  "order": 121
+  "id": "R123",
+  "order": 123
  },
  {
   "day": 39,
@@ -1793,8 +1823,8 @@
   "http_status": 200,
   "plan_minutes": 3,
   "verified_on": "2026-12-05",
-  "id": "R122",
-  "order": 122
+  "id": "R124",
+  "order": 124
  },
  {
   "day": 39,
@@ -1808,8 +1838,8 @@
   "http_status": 200,
   "plan_minutes": 17,
   "verified_on": "2026-12-05",
-  "id": "R123",
-  "order": 123
+  "id": "R125",
+  "order": 125
  },
  {
   "day": 39,
@@ -1823,8 +1853,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-05",
-  "id": "R124",
-  "order": 124
+  "id": "R126",
+  "order": 126
  },
  {
   "day": 39,
@@ -1838,8 +1868,8 @@
   "http_status": 200,
   "plan_minutes": 37,
   "verified_on": "2026-12-05",
-  "id": "R125",
-  "order": 125
+  "id": "R127",
+  "order": 127
  },
  {
   "day": 40,
@@ -1852,8 +1882,8 @@
   "duration": "30 min",
   "plan_minutes": 30,
   "verified_on": "2026-12-05",
-  "id": "R126",
-  "order": 126
+  "id": "R128",
+  "order": 128
  },
  {
   "day": 40,
@@ -1867,8 +1897,8 @@
   "http_status": 200,
   "plan_minutes": 74,
   "verified_on": "2026-12-05",
-  "id": "R127",
-  "order": 127
+  "id": "R129",
+  "order": 129
  },
  {
   "day": 41,
@@ -1882,8 +1912,8 @@
   "http_status": 200,
   "plan_minutes": 4,
   "verified_on": "2026-12-05",
-  "id": "R128",
-  "order": 128
+  "id": "R130",
+  "order": 130
  },
  {
   "day": 41,
@@ -1896,8 +1926,8 @@
   "duration": "2h 5m",
   "plan_minutes": 125,
   "verified_on": "2026-12-05",
-  "id": "R129",
-  "order": 129
+  "id": "R131",
+  "order": 131
  },
  {
   "day": 42,
@@ -1911,8 +1941,8 @@
   "http_status": 200,
   "plan_minutes": 13,
   "verified_on": "2026-12-05",
-  "id": "R130",
-  "order": 130
+  "id": "R132",
+  "order": 132
  },
  {
   "day": 42,
@@ -1926,8 +1956,8 @@
   "http_status": 200,
   "plan_minutes": 14,
   "verified_on": "2026-12-05",
-  "id": "R131",
-  "order": 131
+  "id": "R133",
+  "order": 133
  },
  {
   "day": 42,
@@ -1941,8 +1971,8 @@
   "http_status": 200,
   "plan_minutes": 11,
   "verified_on": "2026-12-05",
-  "id": "R132",
-  "order": 132
+  "id": "R134",
+  "order": 134
  },
  {
   "day": 43,
@@ -1956,8 +1986,8 @@
   "http_status": 200,
   "plan_minutes": 18,
   "verified_on": "2026-12-05",
-  "id": "R133",
-  "order": 133
+  "id": "R135",
+  "order": 135
  },
  {
   "day": 43,
@@ -1971,7 +2001,7 @@
   "http_status": 200,
   "plan_minutes": 8,
   "verified_on": "2026-12-05",
-  "id": "R134",
-  "order": 134
+  "id": "R136",
+  "order": 136
  }
 ]

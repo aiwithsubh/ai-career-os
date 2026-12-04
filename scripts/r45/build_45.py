@@ -380,7 +380,7 @@ days[26]["topics"] = ["Workflows vs agents", "Function calling and tool design",
 days[26]["build"] = ("Build the agent harness yourself, with no framework: two tools (search docs, inspect chunk) whose names, "
                      "JSON schemas and error messages follow 'Writing effective tools for agents'; a loop with a step budget "
                      "(at most 6 steps), clear stop conditions and recovery from tool errors; a context budget that trims old "
-                     "tool results; every step logged. The agent proposes a fix for each failed eval case. Done when: it uses "
+                     "tool results; every step logged; every model call goes through your Day 15 gateway. The agent proposes a fix for each failed eval case. Done when: it uses "
                      "Gemini function calling; it suggests fixes for at least 3 failed cases; tests cover the step budget and a "
                      "failing tool.")
 days[26]["ship"]["title"] = "Triage agent on a hand-built harness"
@@ -392,7 +392,8 @@ days[34]["topics"] = ["Orchestrator-worker (supervisor) pattern", "LangGraph: st
                       "Human-in-the-loop approval and checkpoints"]
 days[34]["build"] = ("Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it "
                      "to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a "
-                     "batch has both kinds; a checkpointer lets a paused run resume; a human approves before any change. Done "
+                     "batch has both kinds; a checkpointer lets a paused run resume; a human approves before any change; every agent calls models "
+                     "through your gateway, so routing sends the supervisor to a cheap model and the specialists to a strong one. Done "
                      "when: 5 failed cases are routed and handled; a test checks the routing for each case (a trajectory check); "
                      "the approval step pauses the run; docs/agents.md compares single-agent and multi-agent on quality, tokens "
                      "and time.")
@@ -409,6 +410,25 @@ days[39]["build"] = days[39]["build"].rstrip() + (
 days[39]["explain"] = days[39]["explain"] + ["What is an agent harness? Name 5 parts of yours.",
                                              "Whiteboard ShipReady at 100 customers: what breaks first?"]
 days[39]["build"] = days[39]["build"].replace("Days 1–38", "Days 1–38")
+
+# LLM gateway (user's request, 2026-12-05): Day 15 (F11) grows from rate limit + cost cap into a gateway that
+# every model call goes through. Job data: LLM gateway 1.9%, model routing 2.1%, failover 2.0% of 5,052 AI posts.
+days[15]["goal"] = "LLM gateway: one door for every model call, with fallback routing and cost guards"
+days[15]["topics"] = ["LLM gateway: provider registry and one entry point", "Fallback chain by error type + circuit breaker",
+                      "Task-based model routing (cheap vs strong model)", "Per-IP rate limiting (HTTP 429) + daily cost cap"]
+days[15]["build"] = ("Build gateway.py: the one place every model call goes through (answers and embeddings now; the judge and "
+                     "the agents later). It keeps a registry of providers (Gemini, Groq) and routes by task: simple tasks to a "
+                     "cheap, fast model and hard ones (judging, agents) to a stronger one. On a timeout or rate limit it retries "
+                     "with backoff; on an outage it falls back to the next provider; on a bad request it fails fast. A circuit "
+                     "breaker skips a provider for 60 seconds after 3 failures in a row. Every call logs provider, model, "
+                     "latency, tokens and cost, and the API keeps its per-IP rate limit (429) and DAILY_COST_LIMIT_USD guard, "
+                     "now counted across all calls. Done when: generate_json(), the embedding code and /ask call only the gateway; tests with fake "
+                     "providers cover the fallback chain, the open circuit breaker and routing by task; over-limit requests get "
+                     "429 and calls stop at the daily cost cap (tested).")
+days[15]["ship"]["title"] = "LLM gateway: fallback routing, circuit breaker, rate limit and cost cap"
+days[15]["explain"] = ["Draw your gateway: what happens to a call when Gemini times out, and when Gemini is down?",
+                       "What is a circuit breaker, and why not just keep retrying?",
+                       "Explain fixed-window vs token-bucket rate limiting, and why 429 and not 403."]
 
 # Wording that depends on the new weekdays
 days[21]["build"] = days[21]["build"].replace("Monday's injection tests", "Tuesday's injection tests")
@@ -478,8 +498,8 @@ RELEASE_OF = {fid: RELEASE_BY_SUNDAY[min(x for x in SUNDAYS if x > d["day"])] fo
 for fid, d in sorted(ship_day.items(), key=lambda kv: kv[1]["day"]):
     base = copy.deepcopy(by_id.get(fid, {"id": fid, "issue": None}))
     base.update(day=d["day"], release=RELEASE_OF[fid], title=d["ship"]["title"])
-    base["what"] = renumber2(renumber(base["what"])) if fid in by_id and fid not in ("F19", "F20", "F22", "F24", "F28") else base.get("what", "")
-    if fid not in by_id or fid in ("F19", "F20", "F22", "F24", "F28"):  # rewritten features get their new description
+    base["what"] = renumber2(renumber(base["what"])) if fid in by_id and fid not in ("F11", "F19", "F20", "F22", "F24", "F28") else base.get("what", "")
+    if fid not in by_id or fid in ("F11", "F19", "F20", "F22", "F24", "F28"):  # rewritten features get their new description
         text = d["build"]
         base["what"] = text.split(" Done when:")[0]
         base["done_when"] = [x.strip(" .") for x in text.split("Done when:")[1].split(". ")[0].split(";")]

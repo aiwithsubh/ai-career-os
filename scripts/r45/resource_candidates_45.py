@@ -420,6 +420,14 @@ CANDIDATES = [
      "How Claude Code itself works: the agent loop, tools, context and permissions. A real harness to compare yours with.",
      "Compare your agent harness with a production coding agent's."),
 
+    # ---- LLM gateway (added 2026-12-05) ----
+    (15, "https://martinfowler.com/bliki/CircuitBreaker.html",
+     "Martin Fowler's classic explanation of the circuit-breaker pattern: stop calling a failing service for a while instead of retrying it on every request.",
+     "Add a circuit breaker that skips a failing LLM provider and tries it again later."),
+    (15, "https://docs.litellm.ai/docs/proxy/reliability",
+     "How a production LLM gateway (LiteLLM) handles provider failover, retries and fallbacks by error type. Read it to compare with the gateway you build yourself.",
+     "Design a fallback chain that treats timeouts, rate limits and bad requests differently."),
+
 ]
 
 # ---- Added 2026-12-01: lengths for resources whose page states none (shown and counted as given) ----

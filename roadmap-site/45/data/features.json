@@ -42,13 +42,13 @@
   "features": [
     {
       "id": "F01",
-      "day": 1,
+      "day": 2,
       "release": "v0.1.0",
       "title": "Project setup: a uv package with tests and a clean lint",
       "what": "Create the project yourself with uv: a `shipready` package with a version number and a small text helper (word and character counts) with tests. Every later feature plugs into this structure, and CI checks it on every pull request.",
       "done_when": [
         "`uv init --package` project with `src/shipready/__init__.py` holding __version__",
-        "text_stats(text) returns word and character counts; 2 tests pass with `uv run pytest`",
+        "text_stats(text) returns a dict of word and character counts; 2 tests pass with `uv run pytest`",
         "`uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop)"
       ],
       "issue": 1
@@ -201,7 +201,7 @@
       "day": 19,
       "release": "v0.3.0",
       "title": "Golden set and retrieval eval (hit@k)",
-      "what": "`shipready eval` measures how often the right source is in the top 3 / top 5.",
+      "what": "`uv run python scripts/eval.py` measures how often the right source is in the top 3 / top 5.",
       "done_when": [
         "evals/golden.jsonl with 20 questions + expected sources",
         "Prints hit@3 and hit@5 for your own bot"

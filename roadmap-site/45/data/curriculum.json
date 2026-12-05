@@ -164,7 +164,7 @@
    ],
    [
     "10:00-13:00",
-    "LEARN: the setup guides, then SETUP: free accounts, API keys, Docker"
+    "LEARN: CS50P Lecture 0, then Day 1's Exercism, then Lecture 2 to 57:02"
    ],
    [
     "13:00-14:00",
@@ -172,19 +172,31 @@
    ],
    [
     "14:00-16:00",
-    "SETUP (finish), JOB HUNT: application tracker, learning log"
+    "LEARN (finish), then BUILD: F01"
    ],
    [
     "16:00-18:00",
-    "Free (Day 2 is a Sunday)"
+    "Rest (no gym on Sundays)"
    ],
    [
     "18:00-19:00",
     "LINKEDIN / X: announce your public build, then connection messages"
    ],
    [
-    "19:00-23:30",
-    "Free evening"
+    "19:00-21:00",
+    "BUILD: F01 (finish), then the Gemini and Groq API keys"
+   ],
+   [
+    "21:00-21:45",
+    "Dinner + break"
+   ],
+   [
+    "21:45-23:15",
+    "SHIP: PR 'Closes #1', then the application tracker"
+   ],
+   [
+    "23:15-23:30",
+    "Break"
    ],
    [
     "23:30-02:00",
@@ -196,7 +208,7 @@
   {
    "week": 1,
    "title": "Setup and the project skeleton (Sat 5 – Sun 6 Dec)",
-   "milestone": "Every tool, account and key ready; F01 shipped"
+   "milestone": "Every tool and both API keys ready; F01 shipped"
   },
   {
    "week": 2,
@@ -234,32 +246,26 @@
    "day": 1,
    "week": 1,
    "type": "build",
-   "goal": "Python reactivated, Git, and your project created",
+   "goal": "Python reactivated, Git, and every tool set up",
    "topics": [
     "Setup: uv + Python 3.12, git + gh, Exercism CLI, Claude Code",
-    "Python basics: variables, if/else, loops, functions",
+    "Python basics: variables, input, strings, if/else, while and for loops, lists, tuples",
     "Git: commit, push, branch, pull request",
     "uv projects, pytest, ruff"
    ],
-   "build": "SETUP (1 h 30 min, in the 15:30 slot after the lessons): check uv, Python 3.12, git and gh; install the Exercism CLI, join the Python track and submit hello-world; install Claude Code, sign in with Claude Pro and add {\"attribution\": {\"commit\": \"\"}} to ~/.claude/settings.json (you write and commit the code). THEN F01: Create the project yourself with uv: a `shipready` package with a version number and a small text helper (word and character counts) with tests. Every later feature plugs into this structure, and CI checks it on every pull request. Done when: `uv init --package` project with `src/shipready/__init__.py` holding __version__; text_stats(text) returns word and character counts; 2 tests pass with `uv run pytest`; `uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop).",
-   "deliverable": "First commit of the starter files, then a PR that closes #1 (F01); learning-log/day-01.md",
+   "build": "SETUP (1 h 30 min, in the 15:30 slot after the lessons): check uv, Python 3.12, git and gh; install the Exercism CLI, join the Python track and submit hello-world; install Claude Code, sign in with Claude Pro and add {\"attribution\": {\"commit\": \"\"}} to ~/.claude/settings.json (you write and commit the code). THEN PRACTICE (no feature today: F01 needs functions, which CS50P Lecture 0 teaches tomorrow): in ~/practice, re-type Mosh's examples and his exercise from memory, then make a scratch GitHub repo and do the Git course's loop yourself: commit, push, branch, pull request, merge.",
+   "deliverable": "Every tool installed; a scratch repo with one merged pull request; learning-log/day-01.md",
    "job_hunt": "Apply to Celonis Galaxy Graduate Program (Bangalore).",
-   "ship": {
-    "id": "F01",
-    "title": "Project setup: a uv package with tests and a clean lint",
-    "issue": 1,
-    "release": "v0.1.0"
-   },
    "explain": [
     "What does `uv run` do that plain `python` doesn't?",
-    "How does `from shipready import text_stats` find your code in src/shipready?",
+    "What is the difference between git commit and git push?",
     "Why open a pull request when you are the only developer?"
    ],
    "times": {
     "learn_minutes": 240,
     "build_minutes": 150,
     "learn_label": "LEARN (IN THIS ORDER) - 4h",
-    "build_label": "BUILD - 2h 30m (+ 1h 30m setup at 15:30)",
+    "build_label": "PRACTICE - 2h 30m (+ 1h 30m setup at 15:30; F01 is tomorrow)",
     "total_label": "9h 45m",
     "learn_exact_label": "3h 50m"
    },
@@ -270,7 +276,7 @@
     ],
     [
      "10:00-10:15",
-     "PLAN: read today's goal and issue #1 (no Exercism today: Day 1's exercise is tomorrow morning)"
+     "PLAN: read today's goal (no Exercism today: Day 1's exercise is tomorrow, after Lecture 0)"
     ],
     [
      "10:15-13:00",
@@ -298,7 +304,7 @@
     ],
     [
      "18:00-19:00",
-     "BUILD (part 1 of 2): F01 on a branch; no post today (posting starts tomorrow). If setup ran over, finish it here first"
+     "PRACTICE (part 1 of 2): in ~/practice, re-type Mosh's examples and his exercise from memory; no post today (posting starts tomorrow). If setup ran over, finish it here first"
     ],
     [
      "19:00-19:15",
@@ -306,7 +312,7 @@
     ],
     [
      "19:15-20:45",
-     "BUILD (part 2 of 2): F01 with a test. Type it yourself; use AI only to explain errors"
+     "PRACTICE (part 2 of 2): a scratch GitHub repo: commit, push, branch, pull request, merge, as in the Git course. No feature today: F01 needs functions (tomorrow)"
     ],
     [
      "20:45-21:00",
@@ -318,7 +324,7 @@
     ],
     [
      "21:45-23:15",
-     "SHIP (60 min): lint + tests, a Claude Code review of your diff (it reviews, you fix), CHANGELOG line, PR 'Closes #1', merge on green CI; learning log. Then JOB APPLICATIONS (30 min)"
+     "LEARNING LOG (30 min): learning-log/day-01.md and today's 'Explain it' answers; a first Claude Code session in your scratch repo (it explains, you type). Then JOB APPLICATIONS (30 min)"
     ],
     [
      "23:15-23:30",
@@ -326,7 +332,7 @@
     ],
     [
      "23:30-01:00",
-     "BUFFER, only if setup or F01 ran over; otherwise rest (no new work)"
+     "BUFFER, only if setup or practice ran over; otherwise rest (no new work)"
     ],
     [
      "01:00-02:00",
@@ -338,31 +344,39 @@
    "day": 2,
    "week": 1,
    "type": "setup",
-   "goal": "Lighter Sunday: finish setup (accounts, keys, Docker) and start the job tracker",
+   "goal": "Functions, then F01: your project created (and the two API keys)",
    "topics": [
-    "Free accounts and API keys",
-    "Docker Desktop",
-    "Application tracker"
+    "CS50P: defining functions, return values, split()",
+    "CS50P: loops, lists, len(), dictionaries",
+    "F01: a uv package with pytest and ruff",
+    "Gemini and Groq API keys"
    ],
-   "build": "No feature today. 1) FREE ACCOUNTS (sign in with GitHub where offered): Google AI Studio (create a Gemini API key), Groq (API key), Notion, Render, Neon, Streamlit Community Cloud, UptimeRobot, DeepLearning.AI (for the 4 short courses) and a free Slack workspace (Day 43). AWS needs a card, so create it only on Day 36. Save every key in a password manager only; on Day 5 they go into a git-ignored .env, never into code, commits, chats or logs. 2) DOCKER: install Docker Desktop and run `docker run hello-world`. 3) JOB HUNT: create the application tracker and add 10 target companies. 4) Write learning-log/day-02.md. Then rest.",
-   "deliverable": "Every account and key ready (in a password manager); Docker runs hello-world; tracker with 10 companies; learning-log/day-02.md",
-   "job_hunt": "Create the tracker + add 10 target companies",
+   "build": "LEARN FIRST: CS50P Lecture 0 (def, return, split) and Lecture 2 up to 57:02 (loops, lists, len, dictionaries): exactly what text_stats needs. Then Day 1's Exercism exercise, which needs functions. THEN F01: Create the project yourself with uv: a `shipready` package with a version number and a small text helper (word and character counts) with tests. The import line in your test is the one the pytest video showed; Lecture 4 tomorrow explains imports fully. Done when: `uv init --package` project with `src/shipready/__init__.py` holding __version__; text_stats(text) returns a dict of word and character counts; 2 tests pass with `uv run pytest`; `uv run ruff check .` is clean and CI goes green on your first pull request. SETUP (20 min): create a Gemini API key and a Groq API key (password manager only; they go into a git-ignored .env on Day 4) and a DeepLearning.AI account for Day 5. Every other account is created on the Sunday before you need it.",
+   "deliverable": "PR merged that closes #1 (F01); CHANGELOG line added; Gemini + Groq keys in a password manager; tracker with 10 companies; learning-log/day-02.md",
+   "job_hunt": "Create the application tracker + add 10 target companies",
+   "ship": {
+    "id": "F01",
+    "title": "Project setup: a uv package with tests and a clean lint",
+    "issue": 1,
+    "release": "v0.1.0"
+   },
    "exercism": {
     "slug": "guidos-gorgeous-lasagna",
-    "why": "Yesterday's concepts, from memory: variables, functions and docstrings: today's Python basics.",
+    "why": "Day 1's exercise, done right after CS50P Lecture 0 today because it needs functions (def, return).",
     "url": "https://exercism.org/tracks/python/exercises/guidos-gorgeous-lasagna"
    },
    "explain": [
-    "Why must an API key never appear in code, a commit or a chat?",
-    "What is Docker, in one sentence, and why will ShipReady need it?"
+    "Walk through text_stats(\"hi there\"): what do split() and len() return at each step?",
+    "How does `from shipready import text_stats` find your code in src/shipready?",
+    "Why must an API key never appear in code, a commit or a chat?"
    ],
    "times": {
-    "learn_minutes": 30,
-    "build_minutes": 170,
-    "learn_label": "LEARN (IN THIS ORDER) - 30 min",
-    "build_label": "BUILD (setup) - 2h 50m",
-    "total_label": "5h 35m",
-    "learn_exact_label": "26 min"
+    "learn_minutes": 180,
+    "build_minutes": 150,
+    "learn_label": "LEARN (IN THIS ORDER) - 3h",
+    "build_label": "BUILD - 2h 30m (F01) + 20 min setup",
+    "total_label": "8h 55m",
+    "learn_exact_label": "2h 55m"
    },
    "schedule": [
     [
@@ -370,48 +384,68 @@
      "Breakfast + fresh-up"
     ],
     [
-     "10:00-10:20",
-     "EXERCISM: yesterday's exercise, from memory (no AI)"
+     "10:00-10:15",
+     "PLAN: read today's goal and issue #1"
     ],
     [
-     "10:20-10:50",
-     "LEARN: the setup guides for today, in order"
+     "10:15-12:05",
+     "LEARN: CS50P Lecture 0 (functions, return values, split); type every example"
     ],
     [
-     "10:50-13:00",
-     "SETUP (part 1 of 2): free accounts and API keys (into a password manager), Docker Desktop + hello-world"
+     "12:05-12:25",
+     "EXERCISM: Day 1's exercise, now that you know functions (no AI)"
+    ],
+    [
+     "12:25-13:00",
+     "LEARN (part 1 of 2): CS50P Lecture 2 up to 57:02 (loops, lists, len, dictionaries), then the Gemini API-key page"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-14:40",
-     "SETUP (part 2 of 2): free accounts and API keys (into a password manager), Docker Desktop + hello-world"
+     "14:00-14:35",
+     "LEARN (part 2 of 2): CS50P Lecture 2 up to 57:02 (loops, lists, len, dictionaries), then the Gemini API-key page"
     ],
     [
-     "14:40-15:25",
-     "JOB HUNT: create the application tracker and add 10 target companies"
+     "14:35-16:00",
+     "BUILD (part 1 of 2): F01 on a branch, with 2 tests. Type it yourself; use AI only to explain errors"
     ],
     [
-     "15:25-15:55",
-     "Write learning-log/day-02.md; answer the 'Explain it' questions"
+     "16:00-17:30",
+     "Rest (no gym on Sundays): away from the screen"
     ],
     [
-     "15:55-16:00",
-     "BUFFER: catch up on anything unfinished, or stop early"
-    ],
-    [
-     "16:00-18:00",
-     "Free (no gym on Sundays)"
+     "17:30-18:00",
+     "Rest + a snack"
     ],
     [
      "18:00-19:00",
      "LINKEDIN / X: announce your 45-day public build (20 min), then connection messages (40 min)"
     ],
     [
-     "19:00-23:30",
-     "Free evening (dinner at 21:00): Sunday is lighter"
+     "19:00-20:05",
+     "BUILD (part 2 of 2): F01 on a branch, with 2 tests. Type it yourself; use AI only to explain errors"
+    ],
+    [
+     "20:05-20:25",
+     "SETUP: Gemini and Groq API keys into a password manager; a DeepLearning.AI account"
+    ],
+    [
+     "20:25-21:00",
+     "BUFFER: catch up on anything unfinished, or stop early"
+    ],
+    [
+     "21:00-21:45",
+     "Dinner + break"
+    ],
+    [
+     "21:45-23:15",
+     "SHIP (60 min): lint + tests, a Claude Code review of your diff (it reviews, you fix), CHANGELOG line, PR 'Closes #1', merge on green CI; learning log. Then JOB HUNT (30 min): create the application tracker with 10 target companies"
+    ],
+    [
+     "23:15-23:30",
+     "Break"
     ],
     [
      "23:30-02:00",
@@ -423,12 +457,12 @@
    "day": 3,
    "week": 2,
    "type": "build",
-   "goal": "Functions, loops, lists and dicts with confidence",
+   "goal": "Slicing, imports and errors, then chunking",
    "topics": [
-    "Functions and return values",
-    "Loops over lists/dicts",
-    "Reading problem statements",
-    "Slicing strings and lists"
+    "CS50P: exceptions (try/except)",
+    "CS50P: libraries: import, slices, sys.argv, sys.exit, your own modules",
+    "Slicing strings and lists",
+    "Lists of dicts and nested loops"
    ],
    "build": "chunk_text(text, size, overlap) splits long text into chunks that overlap, so no answer is cut in half. Done when: chunk_text() in src/shipready/chunking.py; 3 tests: short text, long text, overlap is correct.",
    "deliverable": "PR merged that closes #2 (F02); CHANGELOG line added; learning-log/day-03.md",
@@ -445,12 +479,12 @@
     "What does text[i:i+size] return when i+size is past the end of the text?"
    ],
    "times": {
-    "learn_minutes": 210,
-    "build_minutes": 180,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
-    "build_label": "BUILD - 3h",
+    "learn_minutes": 165,
+    "build_minutes": 225,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 45m",
+    "build_label": "BUILD - 3h 45m",
     "total_label": "9h 30m",
-    "learn_exact_label": "3h 25m"
+    "learn_exact_label": "2h 44m"
    },
    "schedule": [
     [
@@ -470,11 +504,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-15:00",
+     "14:00-14:15",
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:00-16:00",
+     "14:15-16:00",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -520,7 +554,8 @@
     "Exceptions: try/except, raise",
     "Reading files and listing folders (pathlib)",
     "Secrets in .env",
-    "Tests with temporary folders"
+    "Tests with temporary folders",
+    "Unit tests: assert, pytest, what to test"
    ],
    "build": "load_documents(folder) reads .md/.txt files into {path, text} records; settings come from .env with a clear error when a key is missing. Done when: load_documents() returns one record per file and skips other file types; Missing GEMINI_API_KEY gives a readable error, not a stack trace; Tests use a temporary folder.",
    "deliverable": "PR merged that closes #3 (F03); CHANGELOG line added; learning-log/day-04.md",
@@ -542,12 +577,12 @@
     "Why do the tests use tmp_path instead of a real folder?"
    ],
    "times": {
-    "learn_minutes": 240,
-    "build_minutes": 150,
-    "learn_label": "LEARN (IN THIS ORDER) - 4h",
-    "build_label": "BUILD - 2h 30m",
+    "learn_minutes": 255,
+    "build_minutes": 135,
+    "learn_label": "LEARN (IN THIS ORDER) - 4h 15m",
+    "build_label": "BUILD - 2h 15m",
     "total_label": "9h 30m",
-    "learn_exact_label": "3h 55m"
+    "learn_exact_label": "4h 1m"
    },
    "schedule": [
     [
@@ -567,11 +602,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-15:30",
+     "14:00-15:45",
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:30-16:00",
+     "15:45-16:00",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -817,12 +852,12 @@
     "When is falling back to another provider a bad idea?"
    ],
    "times": {
-    "learn_minutes": 210,
-    "build_minutes": 180,
-    "learn_label": "LEARN (IN THIS ORDER) - 3h 30m",
-    "build_label": "BUILD - 3h",
+    "learn_minutes": 240,
+    "build_minutes": 150,
+    "learn_label": "LEARN (IN THIS ORDER) - 4h",
+    "build_label": "BUILD - 2h 30m",
     "total_label": "9h 30m",
-    "learn_exact_label": "3h 28m"
+    "learn_exact_label": "3h 54m"
    },
    "schedule": [
     [
@@ -842,11 +877,11 @@
      "Lunch + break"
     ],
     [
-     "14:00-15:00",
+     "14:00-15:30",
      "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
     ],
     [
-     "15:00-16:00",
+     "15:30-16:00",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -887,12 +922,11 @@
    "day": 8,
    "week": 2,
    "type": "build",
-   "goal": "Tests, logging, cost and libraries",
+   "goal": "Logging, latency and cost",
    "topics": [
-    "pytest",
-    "Python logging",
-    "Cost per call from token prices",
-    "Modules and sys.argv"
+    "Logging",
+    "Latency with time.perf_counter()",
+    "Token pricing and cost estimates"
    ],
    "build": "Every LLM call logs provider, model, tokens, latency and an estimated cost in USD, using Gemini's published prices. Done when: The result dictionary includes cost_usd and latency_ms; estimate_cost(input_tokens, output_tokens) is tested against hand-calculated values; ≥6 tests for the LLM code pass with the fake provider; CI green.",
    "deliverable": "PR merged that closes #6 (F06); CHANGELOG line added; learning-log/day-08.md",
@@ -914,12 +948,12 @@
     "Why measure latency with time.perf_counter() rather than time.time()?"
    ],
    "times": {
-    "learn_minutes": 255,
-    "build_minutes": 135,
-    "learn_label": "LEARN (IN THIS ORDER) - 4h 15m",
-    "build_label": "BUILD - 2h 15m",
+    "learn_minutes": 105,
+    "build_minutes": 285,
+    "learn_label": "LEARN (IN THIS ORDER) - 1h 45m",
+    "build_label": "BUILD - 4h 45m",
     "total_label": "11h",
-    "learn_exact_label": "4h 11m"
+    "learn_exact_label": "1h 37m"
    },
    "schedule": [
     [
@@ -931,23 +965,23 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-13:00",
-     "LEARN (part 1 of 2): today's resources, in order; notes in your own words"
+     "10:30-12:15",
+     "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "12:15-13:00",
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 1 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-15:45",
-     "LEARN (part 2 of 2): today's resources, in order; notes in your own words"
+     "14:00-14:45",
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 2 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
-     "15:45-17:15",
-     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
-    ],
-    [
-     "17:15-17:30",
+     "14:45-17:30",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -988,7 +1022,7 @@
    "topics": [
     "Review Python + LLM client"
    ],
-   "build": "Draw the architecture diagram for the README. Live drill (no AI, 25 min): rebuild load_documents and your retry-with-fallback wrapper with a test from a blank file. Release v0.1.0 with a 60-second demo: load a folder, chunk it, ask Gemini for JSON, and show the cost of the call.",
+   "build": "Draw the architecture diagram for the README. Live drill (no AI, 25 min): rebuild load_documents and your retry-with-fallback wrapper with a test from a blank file. Release v0.1.0 with a 60-second demo: load a folder, chunk it, ask Gemini for JSON, and show the cost of the call. SETUP (10 min, for Day 14): create a free Notion account.",
    "deliverable": "GitHub release v0.1.0 published with notes + demo; milestone closed; LinkedIn post",
    "job_hunt": "Weekly pipeline review",
    "release": {
@@ -1477,7 +1511,7 @@
     "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
     "build_label": "BUILD - 5h",
     "total_label": "9h 30m",
-    "learn_exact_label": "1h 24m"
+    "learn_exact_label": "1h 23m"
    },
    "schedule": [
     [
@@ -1643,7 +1677,7 @@
    "topics": [
     "Review"
    ],
-   "build": "Live drill (no AI, 25 min): rebuild cosine_similarity and search() with a test from a blank file. Release v0.2.0 with a 60-second demo of cited answers from your API running locally, including a page pulled from Notion.",
+   "build": "Live drill (no AI, 25 min): rebuild cosine_similarity and search() with a test from a blank file. Release v0.2.0 with a 60-second demo of cited answers from your API running locally, including a page pulled from Notion. SETUP (30 min, for tomorrow's deploy): install Docker Desktop and run `docker run hello-world`; create free Render and UptimeRobot accounts.",
    "deliverable": "GitHub release v0.2.0 published with notes + demo; milestone closed; LinkedIn post",
    "job_hunt": "Weekly pipeline review",
    "release": {
@@ -1656,15 +1690,16 @@
     "url": "https://exercism.org/tracks/python/exercises/mecha-munch-management"
    },
    "explain": [
-    "Draw ShipReady's architecture from memory and explain each box."
+    "Draw ShipReady's architecture from memory and explain each box.",
+    "What is Docker, in one sentence, and why will ShipReady need it?"
    ],
    "times": {
-    "learn_minutes": 0,
+    "learn_minutes": 15,
     "build_minutes": 240,
-    "learn_label": "LEARN - no new lessons today",
+    "learn_label": "LEARN (IN THIS ORDER) - 15 min",
     "build_label": "BUILD - 4h (buffer 2h + release 2h)",
     "total_label": "6h",
-    "learn_exact_label": ""
+    "learn_exact_label": "14 min"
    },
    "schedule": [
     [
@@ -1905,7 +1940,7 @@
     "Golden datasets",
     "hit@k / recall@k"
    ],
-   "build": "`shipready eval` measures how often the right source is in the top 3 / top 5. Done when: evals/golden.jsonl with 20 questions + expected sources; Prints hit@3 and hit@5 for your own bot.",
+   "build": "`uv run python scripts/eval.py` measures how often the right source is in the top 3 / top 5. Done when: evals/golden.jsonl with 20 questions + expected sources; Prints hit@3 and hit@5 for your own bot.",
    "deliverable": "PR merged that closes #13 (F13); CHANGELOG line added; learning-log/day-19.md",
    "job_hunt": "3 applications + 4 outreach",
    "ship": {
@@ -2548,12 +2583,12 @@
     "What did you leave out of the context window, and why?"
    ],
    "times": {
-    "learn_minutes": 150,
-    "build_minutes": 240,
-    "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
-    "build_label": "BUILD - 4h",
+    "learn_minutes": 135,
+    "build_minutes": 255,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 15m",
+    "build_label": "BUILD - 4h 15m",
     "total_label": "11h",
-    "learn_exact_label": "2h 16m"
+    "learn_exact_label": "2h 13m"
    },
    "schedule": [
     [
@@ -2565,19 +2600,23 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-13:00",
+     "10:30-12:45",
      "LEARN: today's resources, in order; notes in your own words"
+    ],
+    [
+     "12:45-13:00",
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 1 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
      "13:00-14:00",
      "Lunch + break"
     ],
     [
-     "14:00-15:30",
-     "EXTRA LEARNING (no gym today, this replaces the 16:00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
+     "14:00-15:15",
+     "EXTRA LEARNING (no gym today, this replaces the 16 (part 2 of 2):00 slot): go deeper on today's topics: re-type the examples, answer one extra 'Explain it' question, or read ahead for tomorrow"
     ],
     [
-     "15:30-17:30",
+     "15:15-17:30",
      "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
@@ -2843,7 +2882,7 @@
     "Demo storytelling",
     "Mock interview"
    ],
-   "build": "Rehearse the customer pilot demo (docs/pilot-scenario.md) three times; record the best take; fix 3 things. Release v0.4.0 with the go-live brief, the demo recording, the triage agent and the MCP server. Mock technical interview #1 (a friend, or record yourself): explain RAG, evals and your trade-offs.",
+   "build": "Rehearse the customer pilot demo (docs/pilot-scenario.md) three times; record the best take; fix 3 things. Release v0.4.0 with the go-live brief, the demo recording, the triage agent and the MCP server. Mock technical interview #1 (a friend, or record yourself): explain RAG, evals and your trade-offs. SETUP (10 min, for Days 33–34): create free Neon and Streamlit Community Cloud accounts.",
    "deliverable": "GitHub release v0.4.0 published with notes + demo; milestone closed; LinkedIn post",
    "job_hunt": "Weekly pipeline review",
    "release": {
@@ -3265,6 +3304,7 @@
    "type": "build",
    "goal": "TypeScript for FDEs: a customer-facing demo UI",
    "topics": [
+    "React basics: components, props, state",
     "TypeScript: everyday types, async/await",
     "Next.js: pages and data fetching",
     "Calling your API from a web UI (CORS, where keys live)"
@@ -3289,12 +3329,12 @@
     "Where must an API key live: in the browser or on the server? Why?"
    ],
    "times": {
-    "learn_minutes": 90,
-    "build_minutes": 300,
-    "learn_label": "LEARN (IN THIS ORDER) - 1h 30m",
-    "build_label": "BUILD - 5h",
+    "learn_minutes": 150,
+    "build_minutes": 240,
+    "learn_label": "LEARN (IN THIS ORDER) - 2h 30m",
+    "build_label": "BUILD - 4h",
     "total_label": "9h 30m",
-    "learn_exact_label": "1h 29m"
+    "learn_exact_label": "2h 29m"
    },
    "schedule": [
     [
@@ -3306,12 +3346,8 @@
      "PLAN + EXERCISM: open today's issue, re-read yesterday's learning log, then yesterday's Exercism exercise (15–20 min, no AI)"
     ],
     [
-     "10:30-12:00",
+     "10:30-13:00",
      "LEARN: today's resources, in order; notes in your own words"
-    ],
-    [
-     "12:00-13:00",
-     "BUILD (part 1 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "13:00-14:00",
@@ -3319,7 +3355,7 @@
     ],
     [
      "14:00-16:00",
-     "BUILD (part 2 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "BUILD (part 1 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "16:00-17:30",
@@ -3335,7 +3371,7 @@
     ],
     [
      "19:00-21:00",
-     "BUILD (part 3 of 3): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
+     "BUILD (part 2 of 2): today's feature on a branch, with a test. Type it yourself; use AI only to explain errors"
     ],
     [
      "21:00-21:45",
@@ -3460,7 +3496,7 @@
     "Docs that let a company self-deploy",
     "Launch"
    ],
-   "build": "Finish the README (hook, GIF, quick start, market-gap table, deploy guide). Release v0.5.0 (Postgres, multi-agent orchestration, the TypeScript customer UI, nightly evals on AWS) with the UI as the demo. Mock interview #2: a 45-minute technical round (RAG, evals, agents, production trade-offs).",
+   "build": "Finish the README (hook, GIF, quick start, market-gap table, deploy guide). Release v0.5.0 (Postgres, multi-agent orchestration, the TypeScript customer UI, nightly evals on AWS) with the UI as the demo. Mock interview #2: a 45-minute technical round (RAG, evals, agents, production trade-offs). SETUP (10 min, for Day 43): create a free Slack workspace.",
    "deliverable": "GitHub release v0.5.0 published with notes + demo; milestone closed; LinkedIn post",
    "job_hunt": "Weekly pipeline review",
    "release": {

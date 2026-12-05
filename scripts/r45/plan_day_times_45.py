@@ -12,7 +12,7 @@ The three learn + build blocks give 7 hours a day:
   build  (feature day): 30 min plan + Exercism, then LEARN, then BUILD = the rest of the 7 hours (at least 2 h)
   depth  (depth day):   30 min plan + Exercism, LEARN, then a live drill with no AI (up to 2 h)
   review (Sunday):      buffer 2 h + release 2 h, then the afternoon and evening are lighter
-  setup  (Day 0):       LEARN + 4 h of setup
+  setup  (Day 2):       CS50P lessons, Day 1's Exercism, F01 (2 h 30 min) and 20 min of setup
   light  (holiday):     a short reading + a 1h 15m task from 10:00, at most 3 hours, then the day is yours
 A task that does not fit in one block continues in the next one ("part 1 of 2").
 
@@ -153,24 +153,24 @@ def plan_day(day, learn, gym):
         build = 150
         assert learn == 240, f"Day 1 lessons changed to {learn} min: re-check the Day 1 timetable"
         rows = [(9 * 60, 10 * 60, "Breakfast + fresh-up"),
-                (10 * 60, 10 * 60 + 15, "PLAN: read today's goal and issue #1 (no Exercism today: Day 1's exercise is tomorrow morning)"),
+                (10 * 60, 10 * 60 + 15, "PLAN: read today's goal (no Exercism today: Day 1's exercise is tomorrow, after Lecture 0)"),
                 (10 * 60 + 15, 13 * 60, "LEARN (part 1 of 2): today's resources, in order; notes in your own words; a 10-minute break every hour"),
                 (13 * 60, 14 * 60, "Lunch + break"),
                 (14 * 60, 15 * 60 + 15, "LEARN (part 2 of 2): finish today's resources"),
                 (15 * 60 + 15, 15 * 60 + 30, "Break"),
                 (15 * 60 + 30, 17 * 60, "SETUP (the gym slot; no gym on Saturdays): check uv, Python 3.12, git, gh; Exercism CLI + hello-world; Claude Code with co-author lines off"),
                 (17 * 60, 18 * 60, "Rest + a snack (a real break: away from the screen)"),
-                (18 * 60, 19 * 60, "BUILD (part 1 of 2): F01 on a branch; no post today (posting starts tomorrow). If setup ran over, finish it here first"),
+                (18 * 60, 19 * 60, "PRACTICE (part 1 of 2): in ~/practice, re-type Mosh's examples and his exercise from memory; no post today (posting starts tomorrow). If setup ran over, finish it here first"),
                 (19 * 60, 19 * 60 + 15, "Break"),
-                (19 * 60 + 15, 20 * 60 + 45, "BUILD (part 2 of 2): F01 with a test. Type it yourself; use AI only to explain errors"),
+                (19 * 60 + 15, 20 * 60 + 45, "PRACTICE (part 2 of 2): a scratch GitHub repo: commit, push, branch, pull request, merge, as in the Git course. No feature today: F01 needs functions (tomorrow)"),
                 (20 * 60 + 45, 21 * 60, "Stretch / buffer"),
                 (21 * 60, 21 * 60 + 45, "Dinner + break"),
-                (21 * 60 + 45, 23 * 60 + 15, "SHIP (60 min): lint + tests, a Claude Code review of your diff (it reviews, you fix), CHANGELOG line, PR 'Closes #1', merge on green CI; learning log. Then JOB APPLICATIONS (30 min)"),
+                (21 * 60 + 45, 23 * 60 + 15, "LEARNING LOG (30 min): learning-log/day-01.md and today's 'Explain it' answers; a first Claude Code session in your scratch repo (it explains, you type). Then JOB APPLICATIONS (30 min)"),
                 (23 * 60 + 15, 23 * 60 + 30, "Break"),
-                (23 * 60 + 30, 25 * 60, "BUFFER, only if setup or F01 ran over; otherwise rest (no new work)"),
+                (23 * 60 + 30, 25 * 60, "BUFFER, only if setup or practice ran over; otherwise rest (no new work)"),
                 (25 * 60, 26 * 60, "Wind down; sleep by 02:00")]
         schedule = [[span(a, b), t] for a, b, t in rows]
-        build_label = f"BUILD - {label(build)} (+ 1h 30m setup at 15:30)"
+        build_label = f"PRACTICE - {label(build)} (+ 1h 30m setup at 15:30; F01 is tomorrow)"
         work_minutes = 15 + learn + 90 + build + 90
     elif kind == "build":
         build = WORK_MINUTES - 30 - learn
@@ -242,22 +242,29 @@ def plan_day(day, learn, gym):
         build_label = f"BUILD - {label(build)} (buffer 2h + release 2h)"
         work_minutes = 240 + 60 + 60
     elif kind == "setup":
-        # Day 2 (Sun 6 Dec): a lighter Sunday that finishes setup; no gym on Sundays
-        build = 170
-        tasks = [(20, "EXERCISM: yesterday's exercise, from memory (no AI)") if day.get("exercism") else (0, ""),
-                 (learn, "LEARN: the setup guides for today, in order"),
-                 (build, "SETUP: free accounts and API keys (into a password manager), Docker Desktop + hello-world"),
-                 (45, "JOB HUNT: create the application tracker and add 10 target companies"),
-                 (30, "Write learning-log/day-02.md; answer the 'Explain it' questions")]
-        work = fill_work_blocks([t for t in tasks if t[0] > 0], [(10 * 60, 13 * 60), (14 * 60, 16 * 60)])
+        # Day 2 (Sun 6 Dec): CS50P Lecture 0 + Lecture 2 to 57:02, Day 1's Exercism (it needs functions), then F01 and
+        # the two API keys. Not a lighter Sunday: F01 moved here because Day 1 taught no functions. No gym on Sundays.
+        build = 150
+        first = 110  # CS50P Lecture 0 (1h 46m) + a short break
+        tasks = [(15, "PLAN: read today's goal and issue #1"),
+                 (first, "LEARN: CS50P Lecture 0 (functions, return values, split); type every example"),
+                 (20, "EXERCISM: Day 1's exercise, now that you know functions (no AI)") if day.get("exercism") else (0, ""),
+                 (learn - first, "LEARN: CS50P Lecture 2 up to 57:02 (loops, lists, len, dictionaries), then the Gemini API-key page"),
+                 (build, "BUILD: F01 on a branch, with 2 tests. Type it yourself; use AI only to explain errors"),
+                 (20, "SETUP: Gemini and Groq API keys into a password manager; a DeepLearning.AI account")]
+        work = fill_work_blocks([t for t in tasks if t[0] > 0])
         rows = ([(9 * 60, 10 * 60, "Breakfast + fresh-up")] + work[10 * 60] + [(13 * 60, 14 * 60, "Lunch + break")] + work[14 * 60]
-                + [(16 * 60, 18 * 60, "Free (no gym on Sundays)"),
-                   (18 * 60, 19 * 60, "LINKEDIN / X: announce your 45-day public build (20 min), then connection messages (40 min)"),
-                   (19 * 60, 23 * 60 + 30, "Free evening (dinner at 21:00): Sunday is lighter"),
-                   (23 * 60 + 30, 26 * 60, OWN_TIME)])
+                + [(16 * 60, 17 * 60 + 30, "Rest (no gym on Sundays): away from the screen"), (17 * 60 + 30, 18 * 60, "Rest + a snack"),
+                   (18 * 60, 19 * 60, "LINKEDIN / X: announce your 45-day public build (20 min), then connection messages (40 min)")]
+                + work[19 * 60]
+                + [(21 * 60, 21 * 60 + 45, "Dinner + break"),
+                   (21 * 60 + 45, 23 * 60 + 15, "SHIP (60 min): lint + tests, a Claude Code review of your diff (it reviews, you fix), "
+                                                "CHANGELOG line, PR 'Closes #1', merge on green CI; learning log. Then JOB HUNT (30 min): "
+                                                "create the application tracker with 10 target companies"),
+                   (23 * 60 + 15, 23 * 60 + 30, "Break"), (23 * 60 + 30, 26 * 60, OWN_TIME)])
         schedule = [[span(a, b), t] for a, b, t in rows]
-        build_label = f"BUILD (setup) - {label(build)}"
-        work_minutes = learn + build + 75 + 60
+        build_label = f"BUILD - {label(build)} (F01) + 20 min setup"
+        work_minutes = sum(m for m, _ in tasks) + 60 + 90
     elif kind == "launch":
         # Day 45 (Mon 18 Jan): launch day after the v1.0.0 release
         build = 285
@@ -336,12 +343,15 @@ TEMPLATES = {
               ["10:00-12:00", "About 2 hours: optional Exercism, a short reading, one small task, 5 lines in the log"],
               ["12:00-23:30", "The rest of the day is yours"]],
     "setup": [["09:00-10:00", "Breakfast + fresh-up"],
-              ["10:00-13:00", "LEARN: the setup guides, then SETUP: free accounts, API keys, Docker"],
+              ["10:00-13:00", "LEARN: CS50P Lecture 0, then Day 1's Exercism, then Lecture 2 to 57:02"],
               ["13:00-14:00", "Lunch + break"],
-              ["14:00-16:00", "SETUP (finish), JOB HUNT: application tracker, learning log"],
-              ["16:00-18:00", "Free (Day 2 is a Sunday)"],
+              ["14:00-16:00", "LEARN (finish), then BUILD: F01"],
+              ["16:00-18:00", "Rest (no gym on Sundays)"],
               ["18:00-19:00", "LINKEDIN / X: announce your public build, then connection messages"],
-              ["19:00-23:30", "Free evening"], ["23:30-02:00", OWN_TIME]],
+              ["19:00-21:00", "BUILD: F01 (finish), then the Gemini and Groq API keys"],
+              ["21:00-21:45", "Dinner + break"],
+              ["21:45-23:15", "SHIP: PR 'Closes #1', then the application tracker"],
+              ["23:15-23:30", "Break"], ["23:30-02:00", OWN_TIME]],
 }
 
 

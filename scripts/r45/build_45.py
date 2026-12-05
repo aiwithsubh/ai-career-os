@@ -514,10 +514,69 @@ days[45] = {"day": 45, "week": 7, "type": "launch",
             "job_hunt": "Weekly pipeline review; follow up on every open application",
             "explain": ["Full mock: recap the customer's problem, defend your pilot plan, and answer 'why this architecture?'."]}
 
+# ---------------- Concept order checked against each video's own chapter list (user's catch, 2026-12-06) ----------------
+# Mosh's 1-hour video (Day 1) teaches no functions, split() or len(), but F01 needs all three plus a dict. So F01 moves
+# to Day 2, after CS50P Lecture 0 (def, return, split) and Lecture 2 up to 57:02 (loops, lists, len, dicts). Day 1 keeps
+# its lessons and setup, then practises what it taught. Accounts other than the Gemini and Groq keys move to the Sunday
+# before they are first needed. Lectures 3-5 move earlier (exceptions + libraries Day 3, unit tests Day 4), the time
+# module to Day 7 (retries sleep), and Day 35 gets React Foundations (there was no JavaScript or React lesson).
+f01_ship = days[1].pop("ship")
+days[1]["goal"] = "Python reactivated, Git, and every tool set up"
+days[1]["topics"] = ["Setup: uv + Python 3.12, git + gh, Exercism CLI, Claude Code",
+                     "Python basics: variables, input, strings, if/else, while and for loops, lists, tuples",
+                     "Git: commit, push, branch, pull request", "uv projects, pytest, ruff"]
+days[1]["build"] = ("SETUP (1 h 30 min, in the 15:30 slot after the lessons): check uv, Python 3.12, git and gh; install the "
+                    "Exercism CLI, join the Python track and submit hello-world; install Claude Code, sign in with Claude Pro and "
+                    "add {\"attribution\": {\"commit\": \"\"}} to ~/.claude/settings.json (you write and commit the code). THEN "
+                    "PRACTICE (no feature today: F01 needs functions, which CS50P Lecture 0 teaches tomorrow): in ~/practice, "
+                    "re-type Mosh's examples and his exercise from memory, then make a scratch GitHub repo and do the Git "
+                    "course's loop yourself: commit, push, branch, pull request, merge.")
+days[1]["deliverable"] = "Every tool installed; a scratch repo with one merged pull request; learning-log/day-01.md"
+days[1]["explain"] = ["What does `uv run` do that plain `python` doesn't?",
+                      "What is the difference between git commit and git push?",
+                      "Why open a pull request when you are the only developer?"]
+days[2] = {"day": 2, "week": 1, "type": "setup",
+           "goal": "Functions, then F01: your project created (and the two API keys)",
+           "topics": ["CS50P: defining functions, return values, split()",
+                      "CS50P: loops, lists, len(), dictionaries",
+                      "F01: a uv package with pytest and ruff", "Gemini and Groq API keys"],
+           "build": ("LEARN FIRST: CS50P Lecture 0 (def, return, split) and Lecture 2 up to 57:02 (loops, lists, len, "
+                     "dictionaries): exactly what text_stats needs. Then Day 1's Exercism exercise, which needs functions. "
+                     "THEN F01: Create the project yourself with uv: a `shipready` package with a version number and a small "
+                     "text helper (word and character counts) with tests. The import line in your test is the one the pytest "
+                     "video showed; Lecture 4 tomorrow explains imports fully. Done when: `uv init --package` project with "
+                     "`src/shipready/__init__.py` holding __version__; text_stats(text) returns a dict of word and character "
+                     "counts; 2 tests pass with `uv run pytest`; `uv run ruff check .` is clean and CI goes green on your first "
+                     "pull request. SETUP (20 min): create a Gemini API key and a Groq API key (password manager only; they go "
+                     "into a git-ignored .env on Day 4) and a DeepLearning.AI account for Day 5. Every other account is created "
+                     "on the Sunday before you need it."),
+           "deliverable": "PR merged that closes #1 (F01); CHANGELOG line added; Gemini + Groq keys in a password manager; tracker with 10 companies; learning-log/day-02.md",
+           "job_hunt": "Create the application tracker + add 10 target companies",
+           "ship": f01_ship,
+           "explain": ["Walk through text_stats(\"hi there\"): what do split() and len() return at each step?",
+                       "How does `from shipready import text_stats` find your code in src/shipready?",
+                       "Why must an API key never appear in code, a commit or a chat?"],
+           **({"exercism": days[2]["exercism"]} if days[2].get("exercism") else {})}
+days[2]["exercism"]["why"] = "Day 1's exercise, done right after CS50P Lecture 0 today because it needs functions (def, return)."
+days[3]["goal"] = "Slicing, imports and errors, then chunking"
+days[3]["topics"] = ["CS50P: exceptions (try/except)", "CS50P: libraries: import, slices, sys.argv, sys.exit, your own modules",
+                     "Slicing strings and lists", "Lists of dicts and nested loops"]
+days[4]["topics"] = days[4]["topics"] + ["Unit tests: assert, pytest, what to test"]
+days[8]["goal"] = "Logging, latency and cost"
+days[8]["topics"] = ["Logging", "Latency with time.perf_counter()", "Token pricing and cost estimates"]
+days[9]["build"] += " SETUP (10 min, for Day 14): create a free Notion account."
+days[16]["build"] += (" SETUP (30 min, for tomorrow's deploy): install Docker Desktop and run `docker run hello-world`; "
+                      "create free Render and UptimeRobot accounts.")
+days[16]["explain"] = days[16].get("explain", []) + ["What is Docker, in one sentence, and why will ShipReady need it?"]
+days[30]["build"] += " SETUP (10 min, for Days 33–34): create free Neon and Streamlit Community Cloud accounts."
+days[37]["build"] += " SETUP (10 min, for Day 43): create a free Slack workspace."
+days[19]["build"] = days[19]["build"].replace("`shipready eval`", "`uv run python scripts/eval.py`")
+days[35]["topics"] = ["React basics: components, props, state"] + days[35]["topics"]
+
 ORDER = ["day", "week", "type", "goal", "topics", "build", "deliverable", "job_hunt", "ship", "release", "exercism", "explain"]
 curriculum["days"] = [{k: days[n][k] for k in ORDER if k in days[n]} for n in range(1, 46)]  # Day 1 = Sat 5 Dec
 curriculum["weeks"] = [
-    {"week": 1, "title": "Setup and the project skeleton (Sat 5 – Sun 6 Dec)", "milestone": "Every tool, account and key ready; F01 shipped"},
+    {"week": 1, "title": "Setup and the project skeleton (Sat 5 – Sun 6 Dec)", "milestone": "Every tool and both API keys ready; F01 shipped"},
     {"week": 2, "title": "Files, a first LLM call, a depth day and reliable calls", "milestone": "Release v0.1.0: Loads, chunks and talks to a real LLM"},
     {"week": 3, "title": "Embeddings, retrieval, a depth day, your API and real customer data", "milestone": "Release v0.2.0: Retrieval and a cited-answer API"},
     {"week": 4, "title": "Live on the internet, a depth day and evals (with a light Christmas)", "milestone": "Release v0.3.0: Live, and measured"},
@@ -544,6 +603,10 @@ for fid, d in sorted(ship_day.items(), key=lambda kv: kv[1]["day"]):
     new_features.append(base)
 for f in new_features:  # same cross-reference fix as Day 21; F15 is otherwise unchanged
     f["what"] = f["what"].replace("and the dashboard shows them from Day 33", "and the demo UI shows the latest score from Day 35")
+    f["what"] = f["what"].replace("`shipready eval`", "`uv run python scripts/eval.py`")  # entry points are never taught
+    if f["id"] == "F01":
+        f["done_when"] = [x.replace("text_stats(text) returns word and character counts",
+                                    "text_stats(text) returns a dict of word and character counts") for x in f["done_when"]]
 features["features"] = new_features
 features["later"] = [x for x in features["later"] if x.get("issue") not in [n for n in ISSUE_OF.values() if n]]
 features["releases"] = [

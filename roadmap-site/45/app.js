@@ -47,10 +47,10 @@ const SCHEDULE_NAMES = {
   depth: "Depth day (no new feature: learn, live drill, explain)",
   sunday: "Sunday (lighter, release day)",
   light: "Holiday (light: about 2 hours in total)",
-  setup: "Day 2: setup Sunday",
+  setup: "Day 2: functions + F01 (a full Sunday)",
 };
 
-const DAY_TAGS = { review: " · lighter", depth: " · depth day", light: " · light day", setup: " · setup day", launch: " · launch day" };
+const DAY_TAGS = { review: " · lighter", depth: " · depth day", light: " · light day", setup: " · F01 day", launch: " · launch day" };
 
 function dateForDay(startDate, day) {
   const date = new Date(startDate + "T00:00:00");

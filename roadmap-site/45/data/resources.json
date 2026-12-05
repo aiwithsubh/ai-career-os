@@ -10,7 +10,7 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R001",
   "order": 1
  },
@@ -25,7 +25,7 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R002",
   "order": 2
  },
@@ -40,7 +40,7 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R003",
   "order": 3
  },
@@ -55,7 +55,7 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R004",
   "order": 4
  },
@@ -63,13 +63,13 @@
   "day": 1,
   "url": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
   "why": "Fastest well-regarded Python refresher (Programming with Mosh); you once knew this, so 1 hour reactivates it.",
-  "after_this_you_can": "Write and run a .py file with variables, if/else, loops and functions.",
+  "after_this_you_can": "Write and run a .py file with variables, input, strings, if/else, while and for loops, lists and tuples (no functions yet: those come in CS50P Lecture 0 tomorrow).",
   "type": "video",
   "title": "Python for Beginners - Learn Coding with Python in 1 Hour",
   "channel": "Programming with Mosh",
   "duration": "1h 0m",
   "plan_minutes": 60,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R005",
   "order": 5
  },
@@ -83,7 +83,7 @@
   "channel": "freeCodeCamp.org",
   "duration": "1h 8m",
   "plan_minutes": 68,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R006",
   "order": 6
  },
@@ -98,7 +98,7 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R007",
   "order": 7
  },
@@ -112,7 +112,7 @@
   "channel": "Easy AI & Python",
   "duration": "5 min",
   "plan_minutes": 5,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R008",
   "order": 8
  },
@@ -127,7 +127,7 @@
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R009",
   "order": 9
  },
@@ -142,7 +142,7 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R010",
   "order": 10
  },
@@ -157,7 +157,7 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R011",
   "order": 11
  },
@@ -171,7 +171,7 @@
   "channel": "Anthropic",
   "duration": "28 min",
   "plan_minutes": 28,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R012",
   "order": 12
  },
@@ -186,9 +186,37 @@
   "duration": "~27 min read",
   "http_status": 200,
   "plan_minutes": 27,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R013",
   "order": 13
+ },
+ {
+  "day": 2,
+  "url": "https://www.youtube.com/watch?v=JP7ITIXGpHk",
+  "why": "Harvard CS50P Lecture 0: defining functions, return values, string methods and split(): exactly what F01's text_stats needs today.",
+  "after_this_you_can": "Write small functions that take input and return values; solve CS50P Problem Set 0.",
+  "type": "video",
+  "title": "CS50P - Lecture 0 - Functions, Variables",
+  "channel": "CS50",
+  "duration": "1h 46m",
+  "plan_minutes": 106,
+  "verified_on": "2026-12-06",
+  "id": "R014",
+  "order": 14
+ },
+ {
+  "day": 2,
+  "url": "https://www.youtube.com/watch?v=-7xg8pGcP6w",
+  "why": "CS50P Lecture 2 (loops): today up to 57:02 (while, for, lists, len, dictionaries), which F01 uses; the rest (lists of dicts, nested loops) tomorrow.",
+  "after_this_you_can": "Loop over lists and dicts; solve 2 problems from CS50P Problem Set 2.",
+  "type": "video",
+  "title": "CS50P - Lecture 2 - Loops (part 1 of 2)",
+  "channel": "CS50",
+  "duration": "part 1 of 2: 0:00:00 to 0:57:02 = 57 min",
+  "plan_minutes": 57,
+  "verified_on": "2026-12-06",
+  "id": "R015",
+  "order": 15
  },
  {
   "day": 2,
@@ -201,52 +229,37 @@
   "duration": "~12 min read",
   "http_status": 200,
   "plan_minutes": 12,
-  "verified_on": "2026-12-05",
-  "id": "R014",
-  "order": 14
- },
- {
-  "day": 2,
-  "url": "https://docs.docker.com/desktop/setup/install/mac-install/",
-  "why": "Docker Desktop install guide for Mac: a big download, so do it on setup day, not on deploy day.",
-  "after_this_you_can": "Install Docker Desktop and run a first container.",
-  "type": "article",
-  "title": "Install Docker Desktop on Mac | Docker Docs",
-  "channel": "docs.docker.com",
-  "duration": "~14 min read",
-  "http_status": 200,
-  "plan_minutes": 14,
-  "verified_on": "2026-12-05",
-  "id": "R015",
-  "order": 15
- },
- {
-  "day": 3,
-  "url": "https://www.youtube.com/watch?v=JP7ITIXGpHk",
-  "why": "Harvard CS50P Lecture 0: the clearest explanation of functions and variables, with exercises (problem sets) you actually do.",
-  "after_this_you_can": "Write small functions that take input and return values; solve CS50P Problem Set 0.",
-  "type": "video",
-  "title": "CS50P - Lecture 0 - Functions, Variables",
-  "channel": "CS50",
-  "duration": "1h 46m",
-  "plan_minutes": 106,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R016",
   "order": 16
  },
  {
   "day": 3,
-  "url": "https://www.youtube.com/watch?v=-7xg8pGcP6w",
-  "why": "CS50P Lecture 2 (loops): iterating over lists and dicts, which you will do with every batch of documents and test questions.",
-  "after_this_you_can": "Loop over lists and dicts; solve 2 problems from CS50P Problem Set 2.",
+  "url": "https://www.youtube.com/watch?v=LW7g1169v7w",
+  "why": "CS50P Lecture 3 (Exceptions): try/except/else and reprompting, which you need for clear errors tomorrow and for retries on Day 7.",
+  "after_this_you_can": "Catch an error, raise your own with a helpful message, and keep a program from crashing.",
   "type": "video",
-  "title": "CS50P - Lecture 2 - Loops",
+  "title": "CS50P - Lecture 3 - Exceptions",
   "channel": "CS50",
-  "duration": "1h 21m",
-  "plan_minutes": 81,
-  "verified_on": "2026-12-05",
+  "duration": "45 min",
+  "plan_minutes": 45,
+  "verified_on": "2026-12-06",
   "id": "R017",
   "order": 17
+ },
+ {
+  "day": 3,
+  "url": "https://www.youtube.com/watch?v=MztLZWibctI",
+  "why": "CS50P Lecture 4 (Libraries): import and from, slices, sys.argv, sys.exit, packages and your own modules. Your tests already import your code, and Days 3-5 use slices, sys.exit and installed packages.",
+  "after_this_you_can": "Read command-line arguments with sys.argv and organise code into importable modules.",
+  "type": "video",
+  "title": "CS50P - Lecture 4 - Libraries",
+  "channel": "CS50",
+  "duration": "1h 17m",
+  "plan_minutes": 77,
+  "verified_on": "2026-12-06",
+  "id": "R018",
+  "order": 18
  },
  {
   "day": 3,
@@ -259,23 +272,23 @@
   "duration": "~18 min read",
   "http_status": 200,
   "plan_minutes": 18,
-  "verified_on": "2026-12-05",
-  "id": "R018",
-  "order": 18
- },
- {
-  "day": 4,
-  "url": "https://www.youtube.com/watch?v=LW7g1169v7w",
-  "why": "CS50P Lecture 3 (Exceptions): try/except and raise, which you need for clear errors today and for retries on Day 7.",
-  "after_this_you_can": "Catch an error, raise your own with a helpful message, and keep a program from crashing.",
-  "type": "video",
-  "title": "CS50P - Lecture 3 - Exceptions",
-  "channel": "CS50",
-  "duration": "45 min",
-  "plan_minutes": 45,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R019",
   "order": 19
+ },
+ {
+  "day": 3,
+  "url": "https://www.youtube.com/watch?v=-7xg8pGcP6w",
+  "why": "CS50P Lecture 2 (loops): today up to 57:02 (while, for, lists, len, dictionaries), which F01 uses; the rest (lists of dicts, nested loops) tomorrow.",
+  "after_this_you_can": "Loop over lists and dicts; solve 2 problems from CS50P Problem Set 2.",
+  "type": "video",
+  "title": "CS50P - Lecture 2 - Loops (part 2 of 2)",
+  "channel": "CS50",
+  "duration": "part 2 of 2: 0:57:02 to end = 24 min",
+  "plan_minutes": 24,
+  "verified_on": "2026-12-06",
+  "id": "R020",
+  "order": 20
  },
  {
   "day": 4,
@@ -287,9 +300,9 @@
   "channel": "CS50",
   "duration": "1h 32m",
   "plan_minutes": 92,
-  "verified_on": "2026-12-05",
-  "id": "R020",
-  "order": 20
+  "verified_on": "2026-12-06",
+  "id": "R021",
+  "order": 21
  },
  {
   "day": 4,
@@ -302,9 +315,23 @@
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-05",
-  "id": "R021",
-  "order": 21
+  "verified_on": "2026-12-06",
+  "id": "R022",
+  "order": 22
+ },
+ {
+  "day": 4,
+  "url": "https://www.youtube.com/watch?v=tIrcxwLqzjQ",
+  "why": "CS50P Lecture 5 (Unit Tests): assert, pytest, testing for exceptions and what to test, on the day your tests start using temporary folders. Interviewers ask how you tested your code.",
+  "after_this_you_can": "Decide what a function's tests should cover and write them before you're told to.",
+  "type": "video",
+  "title": "CS50P - Lecture 5 - Unit Tests",
+  "channel": "CS50",
+  "duration": "51 min",
+  "plan_minutes": 51,
+  "verified_on": "2026-12-06",
+  "id": "R023",
+  "order": 23
  },
  {
   "day": 4,
@@ -317,9 +344,9 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-05",
-  "id": "R022",
-  "order": 22
+  "verified_on": "2026-12-06",
+  "id": "R024",
+  "order": 24
  },
  {
   "day": 4,
@@ -331,9 +358,9 @@
   "channel": "Corey Schafer",
   "duration": "35 min",
   "plan_minutes": 35,
-  "verified_on": "2026-12-05",
-  "id": "R023",
-  "order": 23
+  "verified_on": "2026-12-06",
+  "id": "R025",
+  "order": 25
  },
  {
   "day": 4,
@@ -346,9 +373,9 @@
   "duration": "~50 min read",
   "http_status": 200,
   "plan_minutes": 50,
-  "verified_on": "2026-12-05",
-  "id": "R024",
-  "order": 24
+  "verified_on": "2026-12-06",
+  "id": "R026",
+  "order": 26
  },
  {
   "day": 5,
@@ -360,9 +387,9 @@
   "channel": "Andrej Karpathy",
   "duration": "1h 0m",
   "plan_minutes": 60,
-  "verified_on": "2026-12-05",
-  "id": "R025",
-  "order": 25
+  "verified_on": "2026-12-06",
+  "id": "R027",
+  "order": 27
  },
  {
   "day": 5,
@@ -374,9 +401,9 @@
   "channel": "3Blue1Brown",
   "duration": "27 min",
   "plan_minutes": 27,
-  "verified_on": "2026-12-05",
-  "id": "R026",
-  "order": 26
+  "verified_on": "2026-12-06",
+  "id": "R028",
+  "order": 28
  },
  {
   "day": 5,
@@ -389,9 +416,9 @@
   "duration": "~42 min read",
   "http_status": 200,
   "plan_minutes": 42,
-  "verified_on": "2026-12-05",
-  "id": "R027",
-  "order": 27
+  "verified_on": "2026-12-06",
+  "id": "R029",
+  "order": 29
  },
  {
   "day": 5,
@@ -404,9 +431,9 @@
   "duration": "self-paced course, 1h 40m",
   "http_status": 200,
   "plan_minutes": 100,
-  "verified_on": "2026-12-05",
-  "id": "R028",
-  "order": 28
+  "verified_on": "2026-12-06",
+  "id": "R030",
+  "order": 30
  },
  {
   "day": 6,
@@ -418,9 +445,9 @@
   "channel": "CS50",
   "duration": "2h 48m",
   "plan_minutes": 168,
-  "verified_on": "2026-12-05",
-  "id": "R029",
-  "order": 29
+  "verified_on": "2026-12-06",
+  "id": "R031",
+  "order": 31
  },
  {
   "day": 6,
@@ -432,9 +459,9 @@
   "channel": "CS50",
   "duration": "2h 29m",
   "plan_minutes": 149,
-  "verified_on": "2026-12-05",
-  "id": "R030",
-  "order": 30
+  "verified_on": "2026-12-06",
+  "id": "R032",
+  "order": 32
  },
  {
   "day": 6,
@@ -446,9 +473,9 @@
   "channel": "Corey Schafer",
   "duration": "22 min",
   "plan_minutes": 22,
-  "verified_on": "2026-12-05",
-  "id": "R031",
-  "order": 31
+  "verified_on": "2026-12-06",
+  "id": "R033",
+  "order": 33
  },
  {
   "day": 6,
@@ -461,9 +488,9 @@
   "duration": "~20 min read",
   "http_status": 200,
   "plan_minutes": 20,
-  "verified_on": "2026-12-05",
-  "id": "R032",
-  "order": 32
+  "verified_on": "2026-12-06",
+  "id": "R034",
+  "order": 34
  },
  {
   "day": 7,
@@ -475,9 +502,9 @@
   "channel": "Corey Schafer",
   "duration": "21 min",
   "plan_minutes": 21,
-  "verified_on": "2026-12-05",
-  "id": "R033",
-  "order": 33
+  "verified_on": "2026-12-06",
+  "id": "R035",
+  "order": 35
  },
  {
   "day": 7,
@@ -490,9 +517,9 @@
   "duration": "chapters 1–4: ~1h 30m (UNVERIFIED estimate; the course states no length)",
   "http_status": 200,
   "plan_minutes": 90,
-  "verified_on": "2026-12-05",
-  "id": "R034",
-  "order": 34
+  "verified_on": "2026-12-06",
+  "id": "R036",
+  "order": 36
  },
  {
   "day": 7,
@@ -505,9 +532,9 @@
   "duration": "~28 min read",
   "http_status": 200,
   "plan_minutes": 28,
-  "verified_on": "2026-12-05",
-  "id": "R035",
-  "order": 35
+  "verified_on": "2026-12-06",
+  "id": "R037",
+  "order": 37
  },
  {
   "day": 7,
@@ -520,9 +547,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
-  "id": "R036",
-  "order": 36
+  "verified_on": "2026-12-06",
+  "id": "R038",
+  "order": 38
  },
  {
   "day": 7,
@@ -534,9 +561,9 @@
   "channel": "AI Engineer",
   "duration": "18 min",
   "plan_minutes": 18,
-  "verified_on": "2026-12-05",
-  "id": "R037",
-  "order": 37
+  "verified_on": "2026-12-06",
+  "id": "R039",
+  "order": 39
  },
  {
   "day": 7,
@@ -549,9 +576,9 @@
   "duration": "~38 min read",
   "http_status": 200,
   "plan_minutes": 38,
-  "verified_on": "2026-12-05",
-  "id": "R038",
-  "order": 38
+  "verified_on": "2026-12-06",
+  "id": "R040",
+  "order": 40
  },
  {
   "day": 7,
@@ -564,9 +591,24 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
-  "id": "R039",
-  "order": 39
+  "verified_on": "2026-12-06",
+  "id": "R041",
+  "order": 41
+ },
+ {
+  "day": 7,
+  "url": "https://docs.python.org/3/library/time.html",
+  "why": "Python's time module: time.sleep() for today's retry waits, and time.perf_counter() for tomorrow's latency_ms.",
+  "after_this_you_can": "Measure how long a call takes in milliseconds, correctly.",
+  "type": "article",
+  "title": "time — Time access and conversions — Python 3.15.2 documentation",
+  "channel": "docs.python.org",
+  "duration": "~26 min read",
+  "http_status": 200,
+  "plan_minutes": 26,
+  "verified_on": "2026-12-06",
+  "id": "R042",
+  "order": 42
  },
  {
   "day": 8,
@@ -578,23 +620,9 @@
   "channel": "Corey Schafer",
   "duration": "14 min",
   "plan_minutes": 14,
-  "verified_on": "2026-12-05",
-  "id": "R040",
-  "order": 40
- },
- {
-  "day": 8,
-  "url": "https://www.youtube.com/watch?v=MztLZWibctI",
-  "why": "CS50P Lecture 4 (Libraries): packages, sys.argv and calling an API with requests, which you need for command-line tools from Day 9.",
-  "after_this_you_can": "Read command-line arguments with sys.argv and organise code into importable modules.",
-  "type": "video",
-  "title": "CS50P - Lecture 4 - Libraries",
-  "channel": "CS50",
-  "duration": "1h 17m",
-  "plan_minutes": 77,
-  "verified_on": "2026-12-05",
-  "id": "R041",
-  "order": 41
+  "verified_on": "2026-12-06",
+  "id": "R043",
+  "order": 43
  },
  {
   "day": 8,
@@ -607,36 +635,7 @@
   "duration": "~83 min read",
   "http_status": 200,
   "plan_minutes": 83,
-  "verified_on": "2026-12-05",
-  "id": "R042",
-  "order": 42
- },
- {
-  "day": 8,
-  "url": "https://www.youtube.com/watch?v=tIrcxwLqzjQ",
-  "why": "CS50P Lecture 5 (Unit Tests): why and what to test, with pytest, on the day you reach 6+ tests. Interviewers ask how you tested your code.",
-  "after_this_you_can": "Decide what a function's tests should cover and write them before you're told to.",
-  "type": "video",
-  "title": "CS50P - Lecture 5 - Unit Tests",
-  "channel": "CS50",
-  "duration": "51 min",
-  "plan_minutes": 51,
-  "verified_on": "2026-12-05",
-  "id": "R043",
-  "order": 43
- },
- {
-  "day": 8,
-  "url": "https://docs.python.org/3/library/time.html",
-  "why": "Python's time module: use time.perf_counter() for measuring latency_ms and time.sleep() for retry waits.",
-  "after_this_you_can": "Measure how long a call takes in milliseconds, correctly.",
-  "type": "article",
-  "title": "time — Time access and conversions — Python 3.15.2 documentation",
-  "channel": "docs.python.org",
-  "duration": "~26 min read",
-  "http_status": 200,
-  "plan_minutes": 26,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R044",
   "order": 44
  },
@@ -650,7 +649,7 @@
   "channel": "Fireship",
   "duration": "3 min",
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R045",
   "order": 45
  },
@@ -665,7 +664,7 @@
   "duration": "~29 min read",
   "http_status": 200,
   "plan_minutes": 29,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R046",
   "order": 46
  },
@@ -680,7 +679,7 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R047",
   "order": 47
  },
@@ -695,7 +694,7 @@
   "duration": "~35 min read",
   "http_status": 200,
   "plan_minutes": 35,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R048",
   "order": 48
  },
@@ -710,7 +709,7 @@
   "duration": "~46 min read",
   "http_status": 200,
   "plan_minutes": 46,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R049",
   "order": 49
  },
@@ -724,7 +723,7 @@
   "channel": "IBM Technology",
   "duration": "7 min",
   "plan_minutes": 7,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R050",
   "order": 50
  },
@@ -738,7 +737,7 @@
   "channel": "freeCodeCamp.org",
   "duration": "2h 33m",
   "plan_minutes": 153,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R051",
   "order": 51
  },
@@ -752,7 +751,7 @@
   "channel": "StatQuest with Josh Starmer",
   "duration": "10 min",
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R052",
   "order": 52
  },
@@ -766,7 +765,7 @@
   "channel": "3Blue1Brown",
   "duration": "14 min",
   "plan_minutes": 14,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R053",
   "order": 53
  },
@@ -780,7 +779,7 @@
   "channel": "freeCodeCamp.org",
   "duration": "2h 20m",
   "plan_minutes": 140,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R054",
   "order": 54
  },
@@ -795,7 +794,7 @@
   "duration": "~14 min read",
   "http_status": 200,
   "plan_minutes": 14,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R055",
   "order": 55
  },
@@ -809,7 +808,7 @@
   "channel": "Tech With Tim",
   "duration": "25 min",
   "plan_minutes": 25,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R056",
   "order": 56
  },
@@ -824,7 +823,7 @@
   "duration": "~22 min read",
   "http_status": 200,
   "plan_minutes": 22,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R057",
   "order": 57
  },
@@ -839,7 +838,7 @@
   "duration": "~14 min read",
   "http_status": 200,
   "plan_minutes": 14,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R058",
   "order": 58
  },
@@ -854,7 +853,7 @@
   "duration": "~12 min read",
   "http_status": 200,
   "plan_minutes": 12,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R059",
   "order": 59
  },
@@ -869,7 +868,7 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R060",
   "order": 60
  },
@@ -883,7 +882,7 @@
   "channel": "freeCodeCamp.org",
   "duration": "1h 5m",
   "plan_minutes": 65,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R061",
   "order": 61
  },
@@ -898,7 +897,7 @@
   "duration": "~13 min read",
   "http_status": 200,
   "plan_minutes": 13,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R062",
   "order": 62
  },
@@ -912,7 +911,7 @@
   "channel": "Corey Schafer",
   "duration": "25 min",
   "plan_minutes": 25,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R063",
   "order": 63
  },
@@ -927,7 +926,7 @@
   "duration": "~16 min read",
   "http_status": 200,
   "plan_minutes": 16,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R064",
   "order": 64
  },
@@ -942,7 +941,7 @@
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R065",
   "order": 65
  },
@@ -954,10 +953,10 @@
   "type": "article",
   "title": "Working with page content - Notion Docs",
   "channel": "developers.notion.com",
-  "duration": "~35 min read",
+  "duration": "~34 min read",
   "http_status": 200,
-  "plan_minutes": 35,
-  "verified_on": "2026-12-05",
+  "plan_minutes": 34,
+  "verified_on": "2026-12-06",
   "id": "R066",
   "order": 66
  },
@@ -972,7 +971,7 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R067",
   "order": 67
  },
@@ -987,7 +986,7 @@
   "duration": "~14 min read",
   "http_status": 200,
   "plan_minutes": 14,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R068",
   "order": 68
  },
@@ -1002,7 +1001,7 @@
   "duration": "~17 min read",
   "http_status": 200,
   "plan_minutes": 17,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R069",
   "order": 69
  },
@@ -1017,7 +1016,7 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R070",
   "order": 70
  },
@@ -1032,7 +1031,7 @@
   "duration": "~6 min read",
   "http_status": 200,
   "plan_minutes": 6,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R071",
   "order": 71
  },
@@ -1047,9 +1046,24 @@
   "duration": "~31 min read",
   "http_status": 200,
   "plan_minutes": 31,
-  "verified_on": "2026-12-05",
+  "verified_on": "2026-12-06",
   "id": "R072",
   "order": 72
+ },
+ {
+  "day": 16,
+  "url": "https://docs.docker.com/desktop/setup/install/mac-install/",
+  "why": "Docker Desktop install guide for Mac: a big download, so do it on setup day, not on deploy day.",
+  "after_this_you_can": "Install Docker Desktop and run a first container.",
+  "type": "article",
+  "title": "Install Docker Desktop on Mac | Docker Docs",
+  "channel": "docs.docker.com",
+  "duration": "~14 min read",
+  "http_status": 200,
+  "plan_minutes": 14,
+  "verified_on": "2026-12-06",
+  "id": "R073",
+  "order": 73
  },
  {
   "day": 17,
@@ -1061,9 +1075,9 @@
   "channel": "Fireship",
   "duration": "2 min",
   "plan_minutes": 2,
-  "verified_on": "2026-12-05",
-  "id": "R073",
-  "order": 73
+  "verified_on": "2026-12-06",
+  "id": "R074",
+  "order": 74
  },
  {
   "day": 17,
@@ -1076,9 +1090,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
-  "id": "R074",
-  "order": 74
+  "verified_on": "2026-12-06",
+  "id": "R075",
+  "order": 75
  },
  {
   "day": 17,
@@ -1090,9 +1104,9 @@
   "channel": "CampusX",
   "duration": "19 min",
   "plan_minutes": 19,
-  "verified_on": "2026-12-05",
-  "id": "R075",
-  "order": 75
+  "verified_on": "2026-12-06",
+  "id": "R076",
+  "order": 76
  },
  {
   "day": 17,
@@ -1105,9 +1119,9 @@
   "duration": "~25 min read",
   "http_status": 200,
   "plan_minutes": 25,
-  "verified_on": "2026-12-05",
-  "id": "R076",
-  "order": 76
+  "verified_on": "2026-12-06",
+  "id": "R077",
+  "order": 77
  },
  {
   "day": 17,
@@ -1120,9 +1134,9 @@
   "duration": "~7 min read",
   "http_status": 200,
   "plan_minutes": 7,
-  "verified_on": "2026-12-05",
-  "id": "R077",
-  "order": 77
+  "verified_on": "2026-12-06",
+  "id": "R078",
+  "order": 78
  },
  {
   "day": 17,
@@ -1135,9 +1149,9 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
-  "id": "R078",
-  "order": 78
+  "verified_on": "2026-12-06",
+  "id": "R079",
+  "order": 79
  },
  {
   "day": 18,
@@ -1149,9 +1163,9 @@
   "channel": "freeCodeCamp.org",
   "duration": "1h 52m",
   "plan_minutes": 112,
-  "verified_on": "2026-12-05",
-  "id": "R079",
-  "order": 79
+  "verified_on": "2026-12-06",
+  "id": "R080",
+  "order": 80
  },
  {
   "day": 18,
@@ -1163,9 +1177,9 @@
   "channel": "ritvikmath",
   "duration": "11 min",
   "plan_minutes": 11,
-  "verified_on": "2026-12-05",
-  "id": "R080",
-  "order": 80
+  "verified_on": "2026-12-06",
+  "id": "R081",
+  "order": 81
  },
  {
   "day": 18,
@@ -1178,9 +1192,9 @@
   "duration": "~26 min read",
   "http_status": 200,
   "plan_minutes": 26,
-  "verified_on": "2026-12-05",
-  "id": "R081",
-  "order": 81
+  "verified_on": "2026-12-06",
+  "id": "R082",
+  "order": 82
  },
  {
   "day": 19,
@@ -1192,9 +1206,9 @@
   "channel": "Hamel Husain",
   "duration": "14 min",
   "plan_minutes": 14,
-  "verified_on": "2026-12-05",
-  "id": "R082",
-  "order": 82
+  "verified_on": "2026-12-06",
+  "id": "R083",
+  "order": 83
  },
  {
   "day": 19,
@@ -1207,9 +1221,9 @@
   "duration": "~21 min read",
   "http_status": 200,
   "plan_minutes": 21,
-  "verified_on": "2026-12-05",
-  "id": "R083",
-  "order": 83
+  "verified_on": "2026-12-06",
+  "id": "R084",
+  "order": 84
  },
  {
   "day": 19,
@@ -1222,9 +1236,9 @@
   "duration": "self-paced course, 2h 5m",
   "http_status": 200,
   "plan_minutes": 125,
-  "verified_on": "2026-12-05",
-  "id": "R084",
-  "order": 84
+  "verified_on": "2026-12-06",
+  "id": "R085",
+  "order": 85
  },
  {
   "day": 20,
@@ -1236,9 +1250,9 @@
   "channel": "Hamel Husain",
   "duration": "28 min",
   "plan_minutes": 28,
-  "verified_on": "2026-12-05",
-  "id": "R085",
-  "order": 85
+  "verified_on": "2026-12-06",
+  "id": "R086",
+  "order": 86
  },
  {
   "day": 20,
@@ -1251,9 +1265,9 @@
   "duration": "~41 min read",
   "http_status": 200,
   "plan_minutes": 41,
-  "verified_on": "2026-12-05",
-  "id": "R086",
-  "order": 86
+  "verified_on": "2026-12-06",
+  "id": "R087",
+  "order": 87
  },
  {
   "day": 20,
@@ -1265,9 +1279,9 @@
   "channel": "Evidently AI",
   "duration": "24 min",
   "plan_minutes": 24,
-  "verified_on": "2026-12-05",
-  "id": "R087",
-  "order": 87
+  "verified_on": "2026-12-06",
+  "id": "R088",
+  "order": 88
  },
  {
   "day": 20,
@@ -1279,9 +1293,9 @@
   "channel": "freeCodeCamp.org",
   "duration": "part 1 of 2: 0:00:00 to 2:08:37 = 2h 9m",
   "plan_minutes": 129,
-  "verified_on": "2026-12-05",
-  "id": "R088",
-  "order": 88
+  "verified_on": "2026-12-06",
+  "id": "R089",
+  "order": 89
  },
  {
   "day": 21,
@@ -1293,9 +1307,9 @@
   "channel": "Simon Willison",
   "duration": "12 min",
   "plan_minutes": 12,
-  "verified_on": "2026-12-05",
-  "id": "R089",
-  "order": 89
+  "verified_on": "2026-12-06",
+  "id": "R090",
+  "order": 90
  },
  {
   "day": 21,
@@ -1308,9 +1322,9 @@
   "duration": "first 3–4 posts: ~30 min (UNVERIFIED estimate)",
   "http_status": 200,
   "plan_minutes": 30,
-  "verified_on": "2026-12-05",
-  "id": "R090",
-  "order": 90
+  "verified_on": "2026-12-06",
+  "id": "R091",
+  "order": 91
  },
  {
   "day": 22,
@@ -1322,9 +1336,9 @@
   "channel": "AI Engineer",
   "duration": "17 min",
   "plan_minutes": 17,
-  "verified_on": "2026-12-05",
-  "id": "R091",
-  "order": 91
+  "verified_on": "2026-12-06",
+  "id": "R092",
+  "order": 92
  },
  {
   "day": 22,
@@ -1337,9 +1351,9 @@
   "duration": "~67 min read",
   "http_status": 200,
   "plan_minutes": 67,
-  "verified_on": "2026-12-05",
-  "id": "R092",
-  "order": 92
+  "verified_on": "2026-12-06",
+  "id": "R093",
+  "order": 93
  },
  {
   "day": 22,
@@ -1352,9 +1366,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
-  "id": "R093",
-  "order": 93
+  "verified_on": "2026-12-06",
+  "id": "R094",
+  "order": 94
  },
  {
   "day": 25,
@@ -1367,9 +1381,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
-  "id": "R094",
-  "order": 94
+  "verified_on": "2026-12-06",
+  "id": "R095",
+  "order": 95
  },
  {
   "day": 25,
@@ -1381,9 +1395,9 @@
   "channel": "Security Masterclass",
   "duration": "9 min",
   "plan_minutes": 9,
-  "verified_on": "2026-12-05",
-  "id": "R095",
-  "order": 95
+  "verified_on": "2026-12-06",
+  "id": "R096",
+  "order": 96
  },
  {
   "day": 25,
@@ -1396,9 +1410,9 @@
   "duration": "~9 min read",
   "http_status": 200,
   "plan_minutes": 9,
-  "verified_on": "2026-12-05",
-  "id": "R096",
-  "order": 96
+  "verified_on": "2026-12-06",
+  "id": "R097",
+  "order": 97
  },
  {
   "day": 25,
@@ -1411,9 +1425,9 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
-  "id": "R097",
-  "order": 97
+  "verified_on": "2026-12-06",
+  "id": "R098",
+  "order": 98
  },
  {
   "day": 25,
@@ -1425,9 +1439,9 @@
   "channel": "freeCodeCamp.org",
   "duration": "part 2 of 2: 2:08:37 to end = 2h 12m",
   "plan_minutes": 132,
-  "verified_on": "2026-12-05",
-  "id": "R098",
-  "order": 98
+  "verified_on": "2026-12-06",
+  "id": "R099",
+  "order": 99
  },
  {
   "day": 26,
@@ -1440,9 +1454,9 @@
   "duration": "~14 min read",
   "http_status": 200,
   "plan_minutes": 14,
-  "verified_on": "2026-12-05",
-  "id": "R099",
-  "order": 99
+  "verified_on": "2026-12-06",
+  "id": "R100",
+  "order": 100
  },
  {
   "day": 26,
@@ -1452,12 +1466,12 @@
   "type": "article",
   "title": "Function calling with the Gemini API - Gemini API | Google AI Studio",
   "channel": "ai.google.dev",
-  "duration": "~60 min read",
+  "duration": "~57 min read",
   "http_status": 200,
-  "plan_minutes": 60,
-  "verified_on": "2026-12-05",
-  "id": "R100",
-  "order": 100
+  "plan_minutes": 57,
+  "verified_on": "2026-12-06",
+  "id": "R101",
+  "order": 101
  },
  {
   "day": 26,
@@ -1469,9 +1483,9 @@
   "channel": "Anthropic",
   "duration": "19 min",
   "plan_minutes": 19,
-  "verified_on": "2026-12-05",
-  "id": "R101",
-  "order": 101
+  "verified_on": "2026-12-06",
+  "id": "R102",
+  "order": 102
  },
  {
   "day": 26,
@@ -1484,9 +1498,9 @@
   "duration": "~17 min read",
   "http_status": 200,
   "plan_minutes": 17,
-  "verified_on": "2026-12-05",
-  "id": "R102",
-  "order": 102
+  "verified_on": "2026-12-06",
+  "id": "R103",
+  "order": 103
  },
  {
   "day": 26,
@@ -1498,9 +1512,9 @@
   "channel": "Google Cloud Tech",
   "duration": "10 min",
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
-  "id": "R103",
-  "order": 103
+  "verified_on": "2026-12-06",
+  "id": "R104",
+  "order": 104
  },
  {
   "day": 26,
@@ -1513,9 +1527,9 @@
   "duration": "~16 min read",
   "http_status": 200,
   "plan_minutes": 16,
-  "verified_on": "2026-12-05",
-  "id": "R104",
-  "order": 104
+  "verified_on": "2026-12-06",
+  "id": "R105",
+  "order": 105
  },
  {
   "day": 27,
@@ -1528,9 +1542,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
-  "id": "R105",
-  "order": 105
+  "verified_on": "2026-12-06",
+  "id": "R106",
+  "order": 106
  },
  {
   "day": 28,
@@ -1543,9 +1557,9 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-05",
-  "id": "R106",
-  "order": 106
+  "verified_on": "2026-12-06",
+  "id": "R107",
+  "order": 107
  },
  {
   "day": 28,
@@ -1558,9 +1572,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
-  "id": "R107",
-  "order": 107
+  "verified_on": "2026-12-06",
+  "id": "R108",
+  "order": 108
  },
  {
   "day": 28,
@@ -1573,9 +1587,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
-  "id": "R108",
-  "order": 108
+  "verified_on": "2026-12-06",
+  "id": "R109",
+  "order": 109
  },
  {
   "day": 28,
@@ -1588,9 +1602,9 @@
   "duration": "~11 min read",
   "http_status": 200,
   "plan_minutes": 11,
-  "verified_on": "2026-12-05",
-  "id": "R109",
-  "order": 109
+  "verified_on": "2026-12-06",
+  "id": "R110",
+  "order": 110
  },
  {
   "day": 29,
@@ -1603,9 +1617,9 @@
   "duration": "~11 min read",
   "http_status": 200,
   "plan_minutes": 11,
-  "verified_on": "2026-12-05",
-  "id": "R110",
-  "order": 110
+  "verified_on": "2026-12-06",
+  "id": "R111",
+  "order": 111
  },
  {
   "day": 29,
@@ -1618,9 +1632,9 @@
   "duration": "self-paced course, 1h 58m",
   "http_status": 200,
   "plan_minutes": 118,
-  "verified_on": "2026-12-05",
-  "id": "R111",
-  "order": 111
+  "verified_on": "2026-12-06",
+  "id": "R112",
+  "order": 112
  },
  {
   "day": 29,
@@ -1633,9 +1647,9 @@
   "duration": "~46 min read",
   "http_status": 200,
   "plan_minutes": 46,
-  "verified_on": "2026-12-05",
-  "id": "R112",
-  "order": 112
+  "verified_on": "2026-12-06",
+  "id": "R113",
+  "order": 113
  },
  {
   "day": 31,
@@ -1648,9 +1662,9 @@
   "duration": "~21 min read",
   "http_status": 200,
   "plan_minutes": 21,
-  "verified_on": "2026-12-05",
-  "id": "R113",
-  "order": 113
+  "verified_on": "2026-12-06",
+  "id": "R114",
+  "order": 114
  },
  {
   "day": 31,
@@ -1663,9 +1677,9 @@
   "duration": "~35 min read",
   "http_status": 200,
   "plan_minutes": 35,
-  "verified_on": "2026-12-05",
-  "id": "R114",
-  "order": 114
+  "verified_on": "2026-12-06",
+  "id": "R115",
+  "order": 115
  },
  {
   "day": 31,
@@ -1677,9 +1691,9 @@
   "channel": "Tiger Data (creators of TimescaleDB)",
   "duration": "47 min",
   "plan_minutes": 47,
-  "verified_on": "2026-12-05",
-  "id": "R115",
-  "order": 115
+  "verified_on": "2026-12-06",
+  "id": "R116",
+  "order": 116
  },
  {
   "day": 31,
@@ -1692,9 +1706,9 @@
   "duration": "~28 min read",
   "http_status": 200,
   "plan_minutes": 28,
-  "verified_on": "2026-12-05",
-  "id": "R116",
-  "order": 116
+  "verified_on": "2026-12-06",
+  "id": "R117",
+  "order": 117
  },
  {
   "day": 31,
@@ -1707,9 +1721,9 @@
   "duration": "~16 min read",
   "http_status": 200,
   "plan_minutes": 16,
-  "verified_on": "2026-12-05",
-  "id": "R117",
-  "order": 117
+  "verified_on": "2026-12-06",
+  "id": "R118",
+  "order": 118
  },
  {
   "day": 31,
@@ -1722,9 +1736,9 @@
   "duration": "~9 min read",
   "http_status": 200,
   "plan_minutes": 9,
-  "verified_on": "2026-12-05",
-  "id": "R118",
-  "order": 118
+  "verified_on": "2026-12-06",
+  "id": "R119",
+  "order": 119
  },
  {
   "day": 31,
@@ -1736,9 +1750,9 @@
   "channel": "Corey Schafer",
   "duration": "23 min",
   "plan_minutes": 23,
-  "verified_on": "2026-12-05",
-  "id": "R119",
-  "order": 119
+  "verified_on": "2026-12-06",
+  "id": "R120",
+  "order": 120
  },
  {
   "day": 31,
@@ -1750,9 +1764,9 @@
   "channel": "Corey Schafer",
   "duration": "34 min",
   "plan_minutes": 34,
-  "verified_on": "2026-12-05",
-  "id": "R120",
-  "order": 120
+  "verified_on": "2026-12-06",
+  "id": "R121",
+  "order": 121
  },
  {
   "day": 31,
@@ -1765,9 +1779,9 @@
   "duration": "~29 min read",
   "http_status": 200,
   "plan_minutes": 29,
-  "verified_on": "2026-12-05",
-  "id": "R121",
-  "order": 121
+  "verified_on": "2026-12-06",
+  "id": "R122",
+  "order": 122
  },
  {
   "day": 32,
@@ -1780,9 +1794,9 @@
   "duration": "~11 min read",
   "http_status": 200,
   "plan_minutes": 11,
-  "verified_on": "2026-12-05",
-  "id": "R122",
-  "order": 122
+  "verified_on": "2026-12-06",
+  "id": "R123",
+  "order": 123
  },
  {
   "day": 33,
@@ -1795,9 +1809,9 @@
   "duration": "~22 min read",
   "http_status": 200,
   "plan_minutes": 22,
-  "verified_on": "2026-12-05",
-  "id": "R123",
-  "order": 123
+  "verified_on": "2026-12-06",
+  "id": "R124",
+  "order": 124
  },
  {
   "day": 33,
@@ -1810,9 +1824,9 @@
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-05",
-  "id": "R124",
-  "order": 124
+  "verified_on": "2026-12-06",
+  "id": "R125",
+  "order": 125
  },
  {
   "day": 34,
@@ -1825,9 +1839,9 @@
   "duration": "self-paced course, 1h 47m",
   "http_status": 200,
   "plan_minutes": 107,
-  "verified_on": "2026-12-05",
-  "id": "R125",
-  "order": 125
+  "verified_on": "2026-12-06",
+  "id": "R126",
+  "order": 126
  },
  {
   "day": 34,
@@ -1840,9 +1854,9 @@
   "duration": "~18 min read",
   "http_status": 200,
   "plan_minutes": 18,
-  "verified_on": "2026-12-05",
-  "id": "R126",
-  "order": 126
+  "verified_on": "2026-12-06",
+  "id": "R127",
+  "order": 127
  },
  {
   "day": 34,
@@ -1854,9 +1868,9 @@
   "channel": "AI Engineer",
   "duration": "15 min",
   "plan_minutes": 15,
-  "verified_on": "2026-12-05",
-  "id": "R127",
-  "order": 127
+  "verified_on": "2026-12-06",
+  "id": "R128",
+  "order": 128
  },
  {
   "day": 34,
@@ -1869,9 +1883,9 @@
   "duration": "~20 min read",
   "http_status": 200,
   "plan_minutes": 20,
-  "verified_on": "2026-12-05",
-  "id": "R128",
-  "order": 128
+  "verified_on": "2026-12-06",
+  "id": "R129",
+  "order": 129
  },
  {
   "day": 34,
@@ -1884,9 +1898,9 @@
   "duration": "~25 min read",
   "http_status": 200,
   "plan_minutes": 25,
-  "verified_on": "2026-12-05",
-  "id": "R129",
-  "order": 129
+  "verified_on": "2026-12-06",
+  "id": "R130",
+  "order": 130
  },
  {
   "day": 35,
@@ -1898,9 +1912,9 @@
   "channel": "Traversy Media",
   "duration": "22 min",
   "plan_minutes": 22,
-  "verified_on": "2026-12-05",
-  "id": "R130",
-  "order": 130
+  "verified_on": "2026-12-06",
+  "id": "R131",
+  "order": 131
  },
  {
   "day": 35,
@@ -1913,9 +1927,24 @@
   "duration": "~27 min read",
   "http_status": 200,
   "plan_minutes": 27,
-  "verified_on": "2026-12-05",
-  "id": "R131",
-  "order": 131
+  "verified_on": "2026-12-06",
+  "id": "R132",
+  "order": 132
+ },
+ {
+  "day": 35,
+  "url": "https://nextjs.org/learn/react-foundations",
+  "why": "Next.js's free official React Foundations course (11 short chapters): JavaScript in the browser, components, props and state, then how Next.js builds on React. The plan had no JavaScript or React lesson before this UI, so do this first and type along.",
+  "after_this_you_can": "Build a small React component with props and state, and explain what Next.js adds.",
+  "type": "article",
+  "title": "React Foundations | Next.js",
+  "channel": "nextjs.org",
+  "duration": "11 chapters, ~8,100 words (measured 2026-12-06): ~41 min reading + typing along = ~1h",
+  "http_status": 200,
+  "plan_minutes": 60,
+  "verified_on": "2026-12-06",
+  "id": "R133",
+  "order": 133
  },
  {
   "day": 35,
@@ -1928,9 +1957,9 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
-  "id": "R132",
-  "order": 132
+  "verified_on": "2026-12-06",
+  "id": "R134",
+  "order": 134
  },
  {
   "day": 35,
@@ -1942,9 +1971,9 @@
   "channel": "Vercel",
   "duration": "15 min",
   "plan_minutes": 15,
-  "verified_on": "2026-12-05",
-  "id": "R133",
-  "order": 133
+  "verified_on": "2026-12-06",
+  "id": "R135",
+  "order": 135
  },
  {
   "day": 35,
@@ -1957,9 +1986,9 @@
   "duration": "~15 min read",
   "http_status": 200,
   "plan_minutes": 15,
-  "verified_on": "2026-12-05",
-  "id": "R134",
-  "order": 134
+  "verified_on": "2026-12-06",
+  "id": "R136",
+  "order": 136
  },
  {
   "day": 36,
@@ -1971,9 +2000,9 @@
   "channel": "Srce Cde",
   "duration": "24 min",
   "plan_minutes": 24,
-  "verified_on": "2026-12-05",
-  "id": "R135",
-  "order": 135
+  "verified_on": "2026-12-06",
+  "id": "R137",
+  "order": 137
  },
  {
   "day": 36,
@@ -1986,9 +2015,9 @@
   "duration": "~19 min read",
   "http_status": 200,
   "plan_minutes": 19,
-  "verified_on": "2026-12-05",
-  "id": "R136",
-  "order": 136
+  "verified_on": "2026-12-06",
+  "id": "R138",
+  "order": 138
  },
  {
   "day": 36,
@@ -2000,9 +2029,9 @@
   "channel": "TechWorld with Nana",
   "duration": "part 1 of 2: 0:00:00 to 1:06:39 = 1h 7m",
   "plan_minutes": 67,
-  "verified_on": "2026-12-05",
-  "id": "R137",
-  "order": 137
+  "verified_on": "2026-12-06",
+  "id": "R139",
+  "order": 139
  },
  {
   "day": 38,
@@ -2014,9 +2043,9 @@
   "channel": "TechWorld with Nana",
   "duration": "part 2 of 2: 1:06:39 to end = 1h 40m",
   "plan_minutes": 100,
-  "verified_on": "2026-12-05",
-  "id": "R138",
-  "order": 138
+  "verified_on": "2026-12-06",
+  "id": "R140",
+  "order": 140
  },
  {
   "day": 38,
@@ -2028,9 +2057,9 @@
   "channel": "TechWorld with Nana",
   "duration": "32 min",
   "plan_minutes": 32,
-  "verified_on": "2026-12-05",
-  "id": "R139",
-  "order": 139
+  "verified_on": "2026-12-06",
+  "id": "R141",
+  "order": 141
  },
  {
   "day": 38,
@@ -2043,9 +2072,9 @@
   "duration": "~17 min read",
   "http_status": 200,
   "plan_minutes": 17,
-  "verified_on": "2026-12-05",
-  "id": "R140",
-  "order": 140
+  "verified_on": "2026-12-06",
+  "id": "R142",
+  "order": 142
  },
  {
   "day": 38,
@@ -2058,9 +2087,9 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-05",
-  "id": "R141",
-  "order": 141
+  "verified_on": "2026-12-06",
+  "id": "R143",
+  "order": 143
  },
  {
   "day": 39,
@@ -2073,9 +2102,9 @@
   "duration": "~41 min read",
   "http_status": 200,
   "plan_minutes": 41,
-  "verified_on": "2026-12-05",
-  "id": "R142",
-  "order": 142
+  "verified_on": "2026-12-06",
+  "id": "R144",
+  "order": 144
  },
  {
   "day": 39,
@@ -2087,9 +2116,9 @@
   "channel": "Andrej Karpathy",
   "duration": "3h 31m",
   "plan_minutes": 211,
-  "verified_on": "2026-12-05",
-  "id": "R143",
-  "order": 143
+  "verified_on": "2026-12-06",
+  "id": "R145",
+  "order": 145
  },
  {
   "day": 39,
@@ -2102,9 +2131,9 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-05",
-  "id": "R144",
-  "order": 144
+  "verified_on": "2026-12-06",
+  "id": "R146",
+  "order": 146
  },
  {
   "day": 39,
@@ -2117,9 +2146,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
-  "id": "R145",
-  "order": 145
+  "verified_on": "2026-12-06",
+  "id": "R147",
+  "order": 147
  },
  {
   "day": 39,
@@ -2131,9 +2160,9 @@
   "channel": "AI Engineer",
   "duration": "20 min",
   "plan_minutes": 20,
-  "verified_on": "2026-12-05",
-  "id": "R146",
-  "order": 146
+  "verified_on": "2026-12-06",
+  "id": "R148",
+  "order": 148
  },
  {
   "day": 39,
@@ -2146,9 +2175,9 @@
   "duration": "~17 min read",
   "http_status": 200,
   "plan_minutes": 17,
-  "verified_on": "2026-12-05",
-  "id": "R147",
-  "order": 147
+  "verified_on": "2026-12-06",
+  "id": "R149",
+  "order": 149
  },
  {
   "day": 39,
@@ -2161,9 +2190,9 @@
   "duration": "~11 min read",
   "http_status": 200,
   "plan_minutes": 11,
-  "verified_on": "2026-12-05",
-  "id": "R148",
-  "order": 148
+  "verified_on": "2026-12-06",
+  "id": "R150",
+  "order": 150
  },
  {
   "day": 39,
@@ -2176,9 +2205,9 @@
   "duration": "~37 min read",
   "http_status": 200,
   "plan_minutes": 37,
-  "verified_on": "2026-12-05",
-  "id": "R149",
-  "order": 149
+  "verified_on": "2026-12-06",
+  "id": "R151",
+  "order": 151
  },
  {
   "day": 40,
@@ -2190,9 +2219,9 @@
   "channel": "Corey Schafer",
   "duration": "30 min",
   "plan_minutes": 30,
-  "verified_on": "2026-12-05",
-  "id": "R150",
-  "order": 150
+  "verified_on": "2026-12-06",
+  "id": "R152",
+  "order": 152
  },
  {
   "day": 40,
@@ -2204,9 +2233,9 @@
   "channel": "AI Engineer",
   "duration": "35 min",
   "plan_minutes": 35,
-  "verified_on": "2026-12-05",
-  "id": "R151",
-  "order": 151
+  "verified_on": "2026-12-06",
+  "id": "R153",
+  "order": 153
  },
  {
   "day": 40,
@@ -2219,9 +2248,9 @@
   "duration": "~74 min read",
   "http_status": 200,
   "plan_minutes": 74,
-  "verified_on": "2026-12-05",
-  "id": "R152",
-  "order": 152
+  "verified_on": "2026-12-06",
+  "id": "R154",
+  "order": 154
  },
  {
   "day": 40,
@@ -2234,9 +2263,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-05",
-  "id": "R153",
-  "order": 153
+  "verified_on": "2026-12-06",
+  "id": "R155",
+  "order": 155
  },
  {
   "day": 41,
@@ -2249,9 +2278,9 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-05",
-  "id": "R154",
-  "order": 154
+  "verified_on": "2026-12-06",
+  "id": "R156",
+  "order": 156
  },
  {
   "day": 41,
@@ -2263,9 +2292,9 @@
   "channel": "CS50",
   "duration": "2h 5m",
   "plan_minutes": 125,
-  "verified_on": "2026-12-05",
-  "id": "R155",
-  "order": 155
+  "verified_on": "2026-12-06",
+  "id": "R157",
+  "order": 157
  },
  {
   "day": 42,
@@ -2278,9 +2307,9 @@
   "duration": "~13 min read",
   "http_status": 200,
   "plan_minutes": 13,
-  "verified_on": "2026-12-05",
-  "id": "R156",
-  "order": 156
+  "verified_on": "2026-12-06",
+  "id": "R158",
+  "order": 158
  },
  {
   "day": 42,
@@ -2293,9 +2322,9 @@
   "duration": "~14 min read",
   "http_status": 200,
   "plan_minutes": 14,
-  "verified_on": "2026-12-05",
-  "id": "R157",
-  "order": 157
+  "verified_on": "2026-12-06",
+  "id": "R159",
+  "order": 159
  },
  {
   "day": 42,
@@ -2308,9 +2337,9 @@
   "duration": "~11 min read",
   "http_status": 200,
   "plan_minutes": 11,
-  "verified_on": "2026-12-05",
-  "id": "R158",
-  "order": 158
+  "verified_on": "2026-12-06",
+  "id": "R160",
+  "order": 160
  },
  {
   "day": 43,
@@ -2323,9 +2352,9 @@
   "duration": "~18 min read",
   "http_status": 200,
   "plan_minutes": 18,
-  "verified_on": "2026-12-05",
-  "id": "R159",
-  "order": 159
+  "verified_on": "2026-12-06",
+  "id": "R161",
+  "order": 161
  },
  {
   "day": 43,
@@ -2338,8 +2367,8 @@
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-05",
-  "id": "R160",
-  "order": 160
+  "verified_on": "2026-12-06",
+  "id": "R162",
+  "order": 162
  }
 ]

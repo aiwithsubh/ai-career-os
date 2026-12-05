@@ -50,17 +50,19 @@ Inputs: `research/market-problems.md` (P1–P6), `research/jd-analysis.md` (the 
 ## 5. Progressive build: one feature a day, one release a week
 *(Restructured 2026-11-29. Earlier this section listed eight modules, M0–M7; the same scope is now split into 25 daily features and five weekly releases.)*
 
-Every feature is a GitHub issue in a release milestone on aiwithsubh/shipready. Merging its pull request closes the issue, and `ROADMAP.md` regenerates itself (shipped / shipping now / next / later). The full list with "done when" checklists is in `roadmap-site/data/features.json`; the daily loop and release checklist are in the repo's `docs/RELEASING.md`.
+Every feature is a GitHub issue in a release milestone on aiwithsubh/shipready. Merging its pull request closes the issue, and `ROADMAP.md` regenerates itself (shipped / shipping now / next / later). The full list with "done when" checklists is in `roadmap-site/45/data/features.json`; the daily loop and release checklist are in the repo's `docs/RELEASING.md`.
 
 | Release | Due | Features (one per day) | Core skills practised |
 |---|---|---|---|
-| v0.1.0 Loads and chunks your documents | Day 4 (Sun 6 Dec) | F01 project setup (uv package, tests, lint, CI) · F02 chunking · F03 document loader | Python, Git, testing |
-| v0.2.0 Real LLM, reliably, and retrieval | Day 11 (Sun 13 Dec) | F04 Gemini · F05 JSON + retries + Groq fallback · F06 cost logging · F07 ingest + embeddings · F08 retrieval | LLM APIs, Pydantic, reliability, embeddings, vector maths |
-| v0.3.0 Cited answers, live | Day 18 (Sun 20 Dec) | F09 FastAPI app + cited answers · F10 Notion ingestion · F11 rate limit + cost cap · F12 deploy to Render | APIs, integrations, security, cloud |
-| v0.4.0 Evals and the ship-readiness report | Day 25 (Sun 27 Dec) | F13 hit@k · F14 LLM judge · F15 report + one-page go-live brief · F16 customer pilot demo · F17 injection pack | Evals, guardrails, customer communication |
-| v0.5.0 Guardrails and production data | Day 32 (Sun 3 Jan) | F18 PII redaction · F19 traces · F20 Postgres + pgvector | Privacy, SQL, Postgres |
-| v1.0.0 Launch | Day 39 (Sun 10 Jan) | F21 dashboard · F22 triage agent · F23 MCP server · F24 dashboard deploy + compose · F25 first fixes requested by real users + system-design notes | Dashboards, agents, MCP, Docker, CI/CD, customer feedback |
-| Later | after 11 Jan | Model-swap comparison, hybrid search + reranker, PR-check GitHub Action, more providers, versioned eval sets, multi-tenant keys, Slack bot, PDF ingestion, nightly evals | (labelled `later` on GitHub) |
+| v0.1.0 Loads, chunks and talks to a real LLM | Day 9 (Sun 13 Dec) | F01 project setup · F02 chunking · F03 document loader · F04 Gemini · F05 JSON + retries + Groq fallback · F06 cost logging | Python, Git, testing, LLM APIs, Pydantic, reliability |
+| v0.2.0 Retrieval and a cited-answer API | Day 16 (Sun 20 Dec) | F07 embeddings + index · F08 retrieval · F09 FastAPI app + cited answers · F10 Notion ingestion · F11 LLM gateway (routing, fallback, circuit breaker, rate + cost limits) | Embeddings, vector maths, APIs, integrations, reliability |
+| v0.3.0 Live, and measured | Day 23 (Sun 27 Dec) | F12 deploy to Render (live Mon 21 Dec) · F13 hit@k · F14 LLM judge · F15 report + one-page go-live brief | Cloud, evals, customer communication |
+| v0.4.0 Pilot-ready, with an agent and MCP | Day 30 (Sun 3 Jan) | F16 customer pilot demo · F17 injection pack · F22 triage agent on a hand-built harness · F23 MCP server | Guardrails, agents, harness engineering, MCP |
+| v0.5.0 Orchestrated agents, a customer UI and the cloud | Day 37 (Sun 10 Jan) | F20 Postgres + pgvector · F28 multi-agent orchestration (LangGraph + Streamlit review page) · F26 TypeScript customer UI · F29 nightly evals on AWS | SQL, Postgres, orchestration, TypeScript, AWS |
+| v1.0.0 Launch | Day 44 (Sun 17 Jan) | F24 docker compose + CI · F19 traces + Streamlit ops dashboard · F18 PII redaction · F27 hybrid search + reranker · F30 Slack app · top fixes requested by real users | Docker, CI/CD, observability, privacy, retrieval, integrations |
+| Later | after 18 Jan | Model-swap comparison, PR-check GitHub Action, more providers, versioned eval sets, multi-tenant keys, PDF ingestion, incremental ingestion | (labelled `later` on GitHub) |
+
+**Now following the 45-day plan (2026-12-05): Day 1 is Sat 5 Dec, launch day Mon 18 Jan 2027** ([roadmap](https://aiwithsubh.github.io/ai-career-os/45/)). It is built from 10,137 AI job posts (`research/market/`): agents, MCP, multi-agent orchestration, a TypeScript UI and AWS land before the January hiring push; Day 15 is an LLM gateway; Streamlit is used for internal tools; setup is spread over Days 1–2. The table above shows the 45-day releases; the notes below record the earlier 40-day versions.
 
 **Extended 2026-12-01 to 37 days (Wed 2 Dec 2026 – Thu 7 Jan 2027).** Six depth days (Days 6, 11, 17, 24, 28, 36) add no feature: they cover what the builds use in more depth (classes, type hints, HTTP, async, cosine maths, recursion, Cohen's kappa, SQL, percentiles, pgvector indexes, pandas, LLM internals, team Git), then test it with a timed live drill (no AI, no notes). Every day ends with "Explain it" interview questions answered out loud. Same 25 features and final scope; releases moved so each lands on a real Sunday.
 

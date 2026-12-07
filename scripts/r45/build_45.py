@@ -624,6 +624,37 @@ features["releases"] = [
      "summary": "One-command docker compose with CI, every request traced with an ops panel, PII redaction, hybrid search with a reranker, a Slack app, and the top fixes asked for by real users."},
 ]
 
+# ---------------- Product names (user's request, 2026-12-07): name releases and features like a real product ----------------
+# Releases keep their semver number (engineering) and get a codename (a theme, like Android desserts or macOS places).
+# ShipReady's theme is building a ship, from the keel to the maiden voyage. Each feature gets a customer-facing product
+# name; issue numbers, branches and PR titles stay technical, the way product teams split the two.
+CODENAMES = {"v0.1.0": "Keel", "v0.2.0": "Compass", "v0.3.0": "Sea Trials",
+             "v0.4.0": "Harbor Pilot", "v0.5.0": "Fleet", "v1.0.0": "Maiden Voyage"}
+CODENAME_WHY = {"Keel": "the first beam of a ship: everything else is built on it",
+                "Compass": "finds the right source for every answer",
+                "Sea Trials": "a ship is tested at sea before handover: live, and measured",
+                "Harbor Pilot": "the pilot who guides a ship into port: ready for a customer pilot",
+                "Fleet": "many agents working together, plus a console and the cloud",
+                "Maiden Voyage": "the first real trip: v1.0.0, launch"}
+FEATURE_NAMES = {"F01": "ShipReady Core", "F02": "Smart Chunking", "F03": "Folder Import", "F04": "Model Connect",
+                 "F05": "Structured Replies", "F06": "Cost Meter", "F07": "Knowledge Index", "F08": "Source Finder",
+                 "F09": "Cited Answers", "F10": "Notion Sync", "F11": "Model Gateway", "F12": "ShipReady Cloud",
+                 "F13": "Retrieval Scorecard", "F14": "AI Judge", "F15": "Go-Live Brief", "F16": "Pilot Playbook",
+                 "F17": "Injection Shield", "F22": "Triage Agent", "F23": "ShipReady MCP", "F20": "Vector Vault",
+                 "F28": "Agent Crew", "F26": "Customer Console", "F29": "Night Watch", "F24": "Quickstart",
+                 "F19": "Ops Radar", "F18": "PII Guard", "F27": "Precision Search", "F30": "ShipReady for Slack"}
+assert set(FEATURE_NAMES) == {f["id"] for f in features["features"]}
+for f in features["features"]:
+    f["name"] = FEATURE_NAMES[f["id"]]
+for r in features["releases"]:
+    r["codename"] = CODENAMES[r["version"]]
+    r["codename_why"] = CODENAME_WHY[r["codename"]]
+for d in curriculum["days"]:
+    if d.get("ship"):
+        d["ship"]["name"] = FEATURE_NAMES[d["ship"]["id"]]
+    if d.get("release"):
+        d["release"]["codename"] = CODENAMES[d["release"]["version"]]
+
 DST.mkdir(parents=True, exist_ok=True)
 (DST / "curriculum.json").write_text(json.dumps(curriculum, indent=1, ensure_ascii=False) + "\n")
 (DST / "features.json").write_text(json.dumps(features, indent=2, ensure_ascii=False) + "\n")

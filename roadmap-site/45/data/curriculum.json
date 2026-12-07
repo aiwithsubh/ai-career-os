@@ -358,7 +358,8 @@
     "id": "F01",
     "title": "Project setup: a uv package with tests and a clean lint",
     "issue": 1,
-    "release": "v0.1.0"
+    "release": "v0.1.0",
+    "name": "ShipReady Core"
    },
    "exercism": {
     "slug": "guidos-gorgeous-lasagna",
@@ -471,7 +472,8 @@
     "id": "F02",
     "title": "Split documents into overlapping chunks",
     "issue": 2,
-    "release": "v0.1.0"
+    "release": "v0.1.0",
+    "name": "Smart Chunking"
    },
    "explain": [
     "Walk through chunk_text on a 25-character text with size 10 and overlap 3: what are the chunks?",
@@ -564,7 +566,8 @@
     "id": "F03",
     "title": "Load a folder of Markdown documents",
     "issue": 3,
-    "release": "v0.1.0"
+    "release": "v0.1.0",
+    "name": "Folder Import"
    },
    "exercism": {
     "slug": "ghost-gobble-arcade-game",
@@ -660,7 +663,8 @@
     "id": "F04",
     "title": "First real LLM call with Gemini",
     "issue": 4,
-    "release": "v0.1.0"
+    "release": "v0.1.0",
+    "name": "Model Connect"
    },
    "exercism": {
     "slug": "currency-exchange",
@@ -839,7 +843,8 @@
     "id": "F05",
     "title": "JSON output, retries and Groq fallback",
     "issue": 5,
-    "release": "v0.1.0"
+    "release": "v0.1.0",
+    "name": "Structured Replies"
    },
    "exercism": {
     "slug": "little-sisters-vocab",
@@ -935,7 +940,8 @@
     "id": "F06",
     "title": "Cost estimate and structured logs per LLM call",
     "issue": 6,
-    "release": "v0.1.0"
+    "release": "v0.1.0",
+    "name": "Cost Meter"
    },
    "exercism": {
     "slug": "little-sisters-essay",
@@ -1027,7 +1033,8 @@
    "job_hunt": "Weekly pipeline review",
    "release": {
     "version": "v0.1.0",
-    "title": "Loads, chunks and talks to a real LLM"
+    "title": "Loads, chunks and talks to a real LLM",
+    "codename": "Keel"
    },
    "exercism": {
     "slug": "card-games",
@@ -1119,7 +1126,8 @@
     "id": "F07",
     "title": "Ingest: embed chunks and save an index",
     "issue": 7,
-    "release": "v0.2.0"
+    "release": "v0.2.0",
+    "name": "Knowledge Index"
    },
    "explain": [
     "What is an embedding, in one sentence a buyer would understand?",
@@ -1211,7 +1219,8 @@
     "id": "F08",
     "title": "Retrieve the top-k relevant chunks",
     "issue": 8,
-    "release": "v0.2.0"
+    "release": "v0.2.0",
+    "name": "Source Finder"
    },
    "exercism": {
     "slug": "chaitanas-colossal-coaster",
@@ -1396,7 +1405,8 @@
     "id": "F09",
     "title": "Your API: /health, /version and grounded answers on /ask",
     "issue": 9,
-    "release": "v0.2.0"
+    "release": "v0.2.0",
+    "name": "Cited Answers"
    },
    "exercism": {
     "slug": "making-the-grade",
@@ -1493,7 +1503,8 @@
     "id": "F10",
     "title": "Ingest straight from Notion",
     "issue": 10,
-    "release": "v0.2.0"
+    "release": "v0.2.0",
+    "name": "Notion Sync"
    },
    "exercism": {
     "slug": "tisbury-treasure-hunt",
@@ -1590,7 +1601,8 @@
     "id": "F11",
     "title": "LLM gateway: fallback routing, circuit breaker, rate limit and cost cap",
     "issue": 11,
-    "release": "v0.2.0"
+    "release": "v0.2.0",
+    "name": "Model Gateway"
    },
    "exercism": {
     "slug": "inventory-management",
@@ -1682,7 +1694,8 @@
    "job_hunt": "Weekly pipeline review",
    "release": {
     "version": "v0.2.0",
-    "title": "Retrieval and a cited-answer API"
+    "title": "Retrieval and a cited-answer API",
+    "codename": "Compass"
    },
    "exercism": {
     "slug": "mecha-munch-management",
@@ -1774,7 +1787,8 @@
     "id": "F12",
     "title": "Deploy the API to Render (public URL)",
     "issue": 12,
-    "release": "v0.3.0"
+    "release": "v0.3.0",
+    "name": "ShipReady Cloud"
    },
    "explain": [
     "What's the difference between an image and a container?",
@@ -1947,7 +1961,8 @@
     "id": "F13",
     "title": "Golden set and retrieval eval (hit@k)",
     "issue": 13,
-    "release": "v0.3.0"
+    "release": "v0.3.0",
+    "name": "Retrieval Scorecard"
    },
    "exercism": {
     "slug": "flatten-array",
@@ -2045,7 +2060,8 @@
     "id": "F14",
     "title": "LLM-as-judge for faithfulness and relevance",
     "issue": 14,
-    "release": "v0.3.0"
+    "release": "v0.3.0",
+    "name": "AI Judge"
    },
    "exercism": {
     "slug": "cater-waiter",
@@ -2203,7 +2219,8 @@
     "id": "F15",
     "title": "SHIP / FIX-FIRST report + one-page go-live brief",
     "issue": 15,
-    "release": "v0.3.0"
+    "release": "v0.3.0",
+    "name": "Go-Live Brief"
    },
    "exercism": {
     "slug": "reverse-string",
@@ -2296,7 +2313,8 @@
    "job_hunt": "Weekly pipeline review; start applying with the live link",
    "release": {
     "version": "v0.3.0",
-    "title": "Live, and measured"
+    "title": "Live, and measured",
+    "codename": "Sea Trials"
    },
    "exercism": {
     "slug": "word-count",
@@ -2386,7 +2404,8 @@
     "id": "F16",
     "title": "Customer pilot demo scenario",
     "issue": 16,
-    "release": "v0.4.0"
+    "release": "v0.4.0",
+    "name": "Pilot Playbook"
    },
    "explain": [
     "Walk me through your pilot demo in 3 minutes.",
@@ -2474,7 +2493,8 @@
     "id": "F17",
     "title": "Prompt-injection test pack",
     "issue": 17,
-    "release": "v0.4.0"
+    "release": "v0.4.0",
+    "name": "Injection Shield"
    },
    "exercism": {
     "slug": "acronym",
@@ -2570,7 +2590,8 @@
     "id": "F22",
     "title": "Triage agent on a hand-built harness",
     "issue": 22,
-    "release": "v0.4.0"
+    "release": "v0.4.0",
+    "name": "Triage Agent"
    },
    "exercism": {
     "slug": "bob",
@@ -2793,7 +2814,8 @@
     "id": "F23",
     "title": "MCP server: ask and run_eval tools",
     "issue": 23,
-    "release": "v0.4.0"
+    "release": "v0.4.0",
+    "name": "ShipReady MCP"
    },
    "exercism": {
     "slug": "gigasecond",
@@ -2887,7 +2909,8 @@
    "job_hunt": "Weekly pipeline review",
    "release": {
     "version": "v0.4.0",
-    "title": "Pilot-ready, with an agent and MCP"
+    "title": "Pilot-ready, with an agent and MCP",
+    "codename": "Harbor Pilot"
    },
    "exercism": {
     "slug": "circular-buffer",
@@ -3122,7 +3145,8 @@
     "id": "F20",
     "title": "Postgres + pgvector on Neon",
     "issue": 20,
-    "release": "v0.5.0"
+    "release": "v0.5.0",
+    "name": "Vector Vault"
    },
    "exercism": {
     "slug": "isogram",
@@ -3219,7 +3243,8 @@
     "id": "F28",
     "title": "Multi-agent orchestration in LangGraph (supervisor + specialists)",
     "issue": 36,
-    "release": "v0.5.0"
+    "release": "v0.5.0",
+    "name": "Agent Crew"
    },
    "exercism": {
     "slug": "binary-search",
@@ -3316,7 +3341,8 @@
     "id": "F26",
     "title": "Customer demo UI in TypeScript (Next.js)",
     "issue": 37,
-    "release": "v0.5.0"
+    "release": "v0.5.0",
+    "name": "Customer Console"
    },
    "exercism": {
     "slug": "rest-api",
@@ -3408,7 +3434,8 @@
     "id": "F29",
     "title": "Nightly evals on AWS Lambda + EventBridge",
     "issue": 34,
-    "release": "v0.5.0"
+    "release": "v0.5.0",
+    "name": "Night Watch"
    },
    "exercism": {
     "slug": "wordy",
@@ -3501,7 +3528,8 @@
    "job_hunt": "Weekly pipeline review",
    "release": {
     "version": "v0.5.0",
-    "title": "Orchestrated agents, a customer UI and the cloud"
+    "title": "Orchestrated agents, a customer UI and the cloud",
+    "codename": "Fleet"
    },
    "exercism": {
     "slug": "grep",
@@ -3591,7 +3619,8 @@
     "id": "F24",
     "title": "docker compose (API + database + UI) and CI",
     "issue": 24,
-    "release": "v1.0.0"
+    "release": "v1.0.0",
+    "name": "Quickstart"
    },
    "explain": [
     "How does the UI container reach the API container in compose?",
@@ -3773,7 +3802,8 @@
     "id": "F19",
     "title": "Trace every request + Streamlit ops dashboard",
     "issue": 19,
-    "release": "v1.0.0"
+    "release": "v1.0.0",
+    "name": "Ops Radar"
    },
    "exercism": {
     "slug": "tournament",
@@ -3865,7 +3895,8 @@
     "id": "F18",
     "title": "PII redaction before LLM calls and logs",
     "issue": 18,
-    "release": "v1.0.0"
+    "release": "v1.0.0",
+    "name": "PII Guard"
    },
    "exercism": {
     "slug": "grade-school",
@@ -3961,7 +3992,8 @@
     "id": "F27",
     "title": "Hybrid search + reranker, measured with hit@k",
     "issue": 27,
-    "release": "v1.0.0"
+    "release": "v1.0.0",
+    "name": "Precision Search"
    },
    "exercism": {
     "slug": "phone-number",
@@ -4057,7 +4089,8 @@
     "id": "F30",
     "title": "Slack app: ask ShipReady from Slack",
     "issue": 32,
-    "release": "v1.0.0"
+    "release": "v1.0.0",
+    "name": "ShipReady for Slack"
    },
    "exercism": {
     "slug": "anagram",
@@ -4150,7 +4183,8 @@
    "job_hunt": "5 applications + 5 outreach",
    "release": {
     "version": "v1.0.0",
-    "title": "Launch"
+    "title": "Launch",
+    "codename": "Maiden Voyage"
    },
    "exercism": {
     "slug": "markdown",

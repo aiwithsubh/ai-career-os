@@ -6,37 +6,49 @@
       "version": "v0.1.0",
       "title": "Loads, chunks and talks to a real LLM",
       "due": "2026-12-13",
-      "summary": "A tested uv package that loads and chunks Markdown documents, makes Gemini calls with JSON validated by Pydantic, retries with a Groq fallback and logs the cost of every call."
+      "summary": "A tested uv package that loads and chunks Markdown documents, makes Gemini calls with JSON validated by Pydantic, retries with a Groq fallback and logs the cost of every call.",
+      "codename": "Keel",
+      "codename_why": "the first beam of a ship: everything else is built on it"
     },
     {
       "version": "v0.2.0",
       "title": "Retrieval and a cited-answer API",
       "due": "2026-12-20",
-      "summary": "Embeddings and top-k retrieval in plain Python, and a FastAPI service that answers with citations or says 'I don't know', ingests from Notion and has rate and cost limits."
+      "summary": "Embeddings and top-k retrieval in plain Python, and a FastAPI service that answers with citations or says 'I don't know', ingests from Notion and has rate and cost limits.",
+      "codename": "Compass",
+      "codename_why": "finds the right source for every answer"
     },
     {
       "version": "v0.3.0",
       "title": "Live, and measured",
       "due": "2026-12-27",
-      "summary": "The API live on a public URL, a golden set with hit@k, an LLM judge checked against human labels, and an engineer report plus a one-page go-live brief. Start applying with the live link."
+      "summary": "The API live on a public URL, a golden set with hit@k, an LLM judge checked against human labels, and an engineer report plus a one-page go-live brief. Start applying with the live link.",
+      "codename": "Sea Trials",
+      "codename_why": "a ship is tested at sea before handover: live, and measured"
     },
     {
       "version": "v0.4.0",
       "title": "Pilot-ready, with an agent and MCP",
       "due": "2027-01-03",
-      "summary": "A customer pilot demo, a prompt-injection test pack, a triage agent on a hand-built harness, and an MCP server."
+      "summary": "A customer pilot demo, a prompt-injection test pack, a triage agent on a hand-built harness, and an MCP server.",
+      "codename": "Harbor Pilot",
+      "codename_why": "the pilot who guides a ship into port: ready for a customer pilot"
     },
     {
       "version": "v0.5.0",
       "title": "Orchestrated agents, a customer UI and the cloud",
       "due": "2027-01-10",
-      "summary": "Postgres + pgvector on Neon, multi-agent orchestration in LangGraph with human approval, a TypeScript customer UI, and nightly evals on AWS."
+      "summary": "Postgres + pgvector on Neon, multi-agent orchestration in LangGraph with human approval, a TypeScript customer UI, and nightly evals on AWS.",
+      "codename": "Fleet",
+      "codename_why": "many agents working together, plus a console and the cloud"
     },
     {
       "version": "v1.0.0",
       "title": "Launch",
       "due": "2027-01-17",
-      "summary": "One-command docker compose with CI, every request traced with an ops panel, PII redaction, hybrid search with a reranker, a Slack app, and the top fixes asked for by real users."
+      "summary": "One-command docker compose with CI, every request traced with an ops panel, PII redaction, hybrid search with a reranker, a Slack app, and the top fixes asked for by real users.",
+      "codename": "Maiden Voyage",
+      "codename_why": "the first real trip: v1.0.0, launch"
     }
   ],
   "features": [
@@ -51,7 +63,8 @@
         "text_stats(text) returns a dict of word and character counts; 2 tests pass with `uv run pytest`",
         "`uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop)"
       ],
-      "issue": 1
+      "issue": 1,
+      "name": "ShipReady Core"
     },
     {
       "id": "F02",
@@ -63,7 +76,8 @@
         "chunk_text() in src/shipready/chunking.py",
         "3 tests: short text, long text, overlap is correct"
       ],
-      "issue": 2
+      "issue": 2,
+      "name": "Smart Chunking"
     },
     {
       "id": "F03",
@@ -76,7 +90,8 @@
         "Missing GEMINI_API_KEY gives a readable error, not a stack trace",
         "Tests use a temporary folder"
       ],
-      "issue": 3
+      "issue": 3,
+      "name": "Folder Import"
     },
     {
       "id": "F04",
@@ -89,7 +104,8 @@
         "Token counts are printed",
         "generate(prompt, provider=\"fake\") returns a fixed reply without calling the internet (tested)"
       ],
-      "issue": 4
+      "issue": 4,
+      "name": "Model Connect"
     },
     {
       "id": "F05",
@@ -102,7 +118,8 @@
         "Retries up to 3 times with a growing wait, then calls Groq",
         "A test uses a fake provider that always raises an error and checks that the fallback is used"
       ],
-      "issue": 5
+      "issue": 5,
+      "name": "Structured Replies"
     },
     {
       "id": "F06",
@@ -115,7 +132,8 @@
         "estimate_cost(input_tokens, output_tokens) is tested against hand-calculated values",
         "≥6 tests for the LLM code pass with the fake provider; CI green"
       ],
-      "issue": 6
+      "issue": 6,
+      "name": "Cost Meter"
     },
     {
       "id": "F07",
@@ -128,7 +146,8 @@
         "Folder path read from the command line with sys.argv",
         "Index of ≥200 chunks saved as JSON and loaded back correctly (tested)"
       ],
-      "issue": 7
+      "issue": 7,
+      "name": "Knowledge Index"
     },
     {
       "id": "F08",
@@ -141,7 +160,8 @@
         "search() returns the top k chunks with scores",
         "3 tests: a known question returns its known source"
       ],
-      "issue": 8
+      "issue": 8,
+      "name": "Source Finder"
     },
     {
       "id": "F09",
@@ -154,7 +174,8 @@
         "/ask returns answer + cited chunk ids and refuses when the best score is below a threshold",
         "Tests use FastAPI's TestClient; 30-second screen recording of 5 questions"
       ],
-      "issue": 9
+      "issue": 9,
+      "name": "Cited Answers"
     },
     {
       "id": "F10",
@@ -167,7 +188,8 @@
         "Token read from NOTION_TOKEN in .env, never committed",
         "A test turns a saved Notion API response (a JSON file in tests/) into documents, with no network"
       ],
-      "issue": 10
+      "issue": 10,
+      "name": "Notion Sync"
     },
     {
       "id": "F11",
@@ -180,7 +202,8 @@
         "tests with fake providers cover the fallback chain, the open circuit breaker and routing by task",
         "over-limit requests get 429 and calls stop at the daily cost cap (tested)"
       ],
-      "issue": 11
+      "issue": 11,
+      "name": "Model Gateway"
     },
     {
       "id": "F12",
@@ -194,7 +217,8 @@
         "Free UptimeRobot monitor pings /health every 5 minutes, so the free instance doesn't sleep during the day",
         "README links the live URL"
       ],
-      "issue": 12
+      "issue": 12,
+      "name": "ShipReady Cloud"
     },
     {
       "id": "F13",
@@ -206,7 +230,8 @@
         "evals/golden.jsonl with 20 questions + expected sources",
         "Prints hit@3 and hit@5 for your own bot"
       ],
-      "issue": 13
+      "issue": 13,
+      "name": "Retrieval Scorecard"
     },
     {
       "id": "F14",
@@ -218,7 +243,8 @@
         "judge.py returns JSON {score, reason}",
         "10 answers hand-labelled; agreement % and Cohen's kappa printed"
       ],
-      "issue": 14
+      "issue": 14,
+      "name": "AI Judge"
     },
     {
       "id": "F15",
@@ -231,7 +257,8 @@
         "One command writes report.md and go-live-brief.md",
         "The brief fits on one page and uses no jargon (have a non-engineer read it)"
       ],
-      "issue": 15
+      "issue": 15,
+      "name": "Go-Live Brief"
     },
     {
       "id": "F16",
@@ -244,7 +271,8 @@
         "The demo runs end to end on the live API",
         "3-minute recording linked from the README"
       ],
-      "issue": 16
+      "issue": 16,
+      "name": "Pilot Playbook"
     },
     {
       "id": "F17",
@@ -256,7 +284,8 @@
         "evals/injection.jsonl with ≥15 attacks",
         "% blocked shown in report.md"
       ],
-      "issue": 17
+      "issue": 17,
+      "name": "Injection Shield"
     },
     {
       "id": "F22",
@@ -269,7 +298,8 @@
         "it suggests fixes for at least 3 failed cases",
         "tests cover the step budget and a failing tool"
       ],
-      "issue": 22
+      "issue": 22,
+      "name": "Triage Agent"
     },
     {
       "id": "F23",
@@ -281,7 +311,8 @@
         "mcp_server.py exposes ask and run_eval",
         "Screenshot of an eval run through an MCP client"
       ],
-      "issue": 23
+      "issue": 23,
+      "name": "ShipReady MCP"
     },
     {
       "id": "F20",
@@ -293,7 +324,8 @@
         "App runs against Neon via DATABASE_URL",
         "Same retrieval results as the plain-Python version on the golden set"
       ],
-      "issue": 20
+      "issue": 20,
+      "name": "Vector Vault"
     },
     {
       "id": "F28",
@@ -307,7 +339,8 @@
         "a test checks the routing for each case (a trajectory check)",
         "the approval step pauses the run",
         "docs/agents.md compares single-agent and multi-agent on quality, tokens and time"
-      ]
+      ],
+      "name": "Agent Crew"
     },
     {
       "id": "F26",
@@ -321,7 +354,8 @@
         "it shows an answer + citations from the live API",
         "one typed API-client function",
         "a screenshot in the README"
-      ]
+      ],
+      "name": "Customer Console"
     },
     {
       "id": "F29",
@@ -334,7 +368,8 @@
         "a scheduled run writes a new eval row",
         "the budget alarm is active",
         "the README has a 'Running on AWS' section"
-      ]
+      ],
+      "name": "Night Watch"
     },
     {
       "id": "F24",
@@ -347,7 +382,8 @@
         "CI builds the image on every PR",
         "the README quick start is 3 commands"
       ],
-      "issue": 24
+      "issue": 24,
+      "name": "Quickstart"
     },
     {
       "id": "F19",
@@ -362,7 +398,8 @@
         "its public URL works",
         "it runs in docker compose too"
       ],
-      "issue": 19
+      "issue": 19,
+      "name": "Ops Radar"
     },
     {
       "id": "F18",
@@ -374,7 +411,8 @@
         "pii.py redacts emails, phones and ID patterns",
         "A test proves no PII reaches logs or the LLM prompt"
       ],
-      "issue": 18
+      "issue": 18,
+      "name": "PII Guard"
     },
     {
       "id": "F27",
@@ -387,7 +425,8 @@
         "hybrid + rerank switchable by a setting",
         "a before/after hit@k table in the README",
         "the added p95 latency measured"
-      ]
+      ],
+      "name": "Precision Search"
     },
     {
       "id": "F30",
@@ -401,7 +440,8 @@
         "Slack's signing secret is verified",
         "tokens live only in .env",
         "a 30-second screen recording is in the README"
-      ]
+      ],
+      "name": "ShipReady for Slack"
     }
   ],
   "later": [

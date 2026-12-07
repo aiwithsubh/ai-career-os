@@ -48,7 +48,8 @@ def main():
     # 2. Milestones, one per release
     milestones = {m["title"]: m for m in gh("api", f"repos/{repo}/milestones?state=all&per_page=100")}
     for release in plan["releases"]:
-        description = f"{release['title']}. {release['summary']}"
+        codename = f"{release['codename']}: " if release.get("codename") else ""
+        description = f"{codename}{release['title']}. {release['summary']}"
         due_on = f"{release['due']}T18:00:00Z"
         current = milestones.get(release["version"])
         if current and (current["description"] != description or (current["due_on"] or "")[:10] != release["due"]):
@@ -85,6 +86,7 @@ def main():
         print("created", issue["number"], title)
         return issue
 
+    release_names = {r["version"]: r.get("codename") for r in plan["releases"]}
     for feature in plan["features"]:
         day = feature["day"]
         when = (START + timedelta(days=day - 1)).strftime("%a %d %b %Y")
@@ -92,12 +94,14 @@ def main():
         body = (
             f"## What and why\n{feature['what']}\n\n"
             f"## Done when\n{checklist}\n"
-            "- [ ] One line in `CHANGELOG.md` under `[Unreleased]`\n\n"
-            f"**Planned for:** Day {day} ({when}) · **Release:** {feature['release']}\n\n"
+            f"- [ ] One line in `CHANGELOG.md` under `[Unreleased]`, starting with **{feature.get('name', feature['title'])}**\n\n"
+            f"**Product name:** {feature.get('name', '-')} · **Planned for:** Day {day} ({when}) · "
+            f"**Release:** {feature['release']}{' ' + chr(8220) + release_names[feature['release']] + chr(8221) if release_names.get(feature['release']) else ''}\n\n"
             f"What to learn first: [Day {day} on the roadmap site]({SITE}#day-{day}). "
             f"How to ship it: [docs/RELEASING.md](https://github.com/{repo}/blob/main/docs/RELEASING.md)."
         )
-        issue = create_issue(f"{feature['id']} {feature['title']}", body, ["feature"], feature["release"],
+        name = f"{feature['name']}: " if feature.get("name") else ""
+        issue = create_issue(f"{feature['id']} {name}{feature['title']}", body, ["feature"], feature["release"],
                              feature.get("issue"))
         feature["issue"] = issue["number"]
 

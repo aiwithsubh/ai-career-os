@@ -91,11 +91,11 @@ function renderRoadmap(plan, issueStates) {
   const next = releases.filter((r) => !r.done && r !== current);
 
   const featureLi = (f) => `<li class="${isShipped(f.issue) ? "is-done" : ""}"><span class="fid">${f.id}</span>
-    <a href="${ISSUE_URL(f.issue)}" target="_blank" rel="noopener">${escapeHtml(f.title)}</a>
+    <a href="${ISSUE_URL(f.issue)}" target="_blank" rel="noopener">${f.name ? `<b>${escapeHtml(f.name)}</b>: ` : ""}${escapeHtml(f.title)}</a>
     <span class="fday">Day ${f.day}</span></li>`;
   const releaseBlock = (r) => `<div class="rel"><div class="rel-head"><span class="rv">${r.version}</span>
-    <strong>${escapeHtml(r.title)}</strong><span class="rdue">${r.done ? "shipped" : "due " + r.due.slice(5)}</span></div>
-    <p class="muted">${escapeHtml(r.summary)}</p>${r.features.length ? `<ul class="flist">${r.features.map(featureLi).join("")}</ul>` : ""}</div>`;
+    <strong>${r.codename ? `“${escapeHtml(r.codename)}” · ` : ""}${escapeHtml(r.title)}</strong><span class="rdue">${r.done ? "shipped" : "due " + r.due.slice(5)}</span></div>
+    <p class="muted">${r.codename_why ? `<i>${escapeHtml(r.codename)}: ${escapeHtml(r.codename_why)}.</i> ` : ""}${escapeHtml(r.summary)}</p>${r.features.length ? `<ul class="flist">${r.features.map(featureLi).join("")}</ul>` : ""}</div>`;
 
   const column = (title, cls, inner) => `<div class="rm-col ${cls}"><h3>${title}</h3>${inner}</div>`;
   document.getElementById("roadmap").innerHTML =
@@ -153,8 +153,8 @@ function renderCurriculum(curriculum, resources) {
             ${d.times && d.times.learn_exact_label ? `<p class="muted learn-sum">The resources below add up to ${escapeHtml(d.times.learn_exact_label)}${d.times.learn_exact_label !== d.times.learn_label.split(" - ")[1] ? `, rounded up to ${escapeHtml(d.times.learn_label.split(" - ")[1])} for the timetable` : ""}.</p>` : ""}
             ${learn}</div>
           <div><h4>${d.times ? timedHeading(d.times.build_label) : "Build"}</h4>
-            ${d.ship ? `<div class="ship"><span class="ship-k">Ship today</span><a href="${ISSUE_URL(d.ship.issue)}" target="_blank" rel="noopener">${d.ship.id} ${escapeHtml(d.ship.title)}${d.ship.issue ? ` (#${d.ship.issue})` : ""}</a><span class="ship-r">→ ${d.ship.release}</span></div>` : ""}
-            ${d.release ? `<div class="ship release"><span class="ship-k">Release day</span><a href="https://github.com/${REPO}/releases" target="_blank" rel="noopener">${d.release.version}: ${escapeHtml(d.release.title)}</a></div>` : ""}
+            ${d.ship ? `<div class="ship"><span class="ship-k">Ship today</span><a href="${ISSUE_URL(d.ship.issue)}" target="_blank" rel="noopener">${d.ship.id} ${d.ship.name ? `<b>${escapeHtml(d.ship.name)}</b>: ` : ""}${escapeHtml(d.ship.title)}${d.ship.issue ? ` (#${d.ship.issue})` : ""}</a><span class="ship-r">→ ${d.ship.release}</span></div>` : ""}
+            ${d.release ? `<div class="ship release"><span class="ship-k">Release day</span><a href="https://github.com/${REPO}/releases" target="_blank" rel="noopener">${d.release.version}${d.release.codename ? ` “${escapeHtml(d.release.codename)}”` : ""}: ${escapeHtml(d.release.title)}</a></div>` : ""}
             ${d.exercism ? `<div class="task exercism"><b>Exercism: yesterday's exercise, the next morning (${d.type === "light" ? "optional, " : ""}15–20 min, no AI)</b><a href="${escapeHtml(d.exercism.url)}" target="_blank" rel="noopener">${escapeHtml(d.exercism.slug)}</a> · ${escapeHtml(d.exercism.why)}<code class="excmd">exercism download --track=python --exercise=${escapeHtml(d.exercism.slug)}</code></div>` : ""}
             <div class="task"><b>Topics</b>${d.topics.map(escapeHtml).join(" · ")}</div>
             <div class="task"><b>${d.ship ? "Feature" : "Tasks"}</b>${escapeHtml(d.build)}</div>

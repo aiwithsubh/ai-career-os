@@ -14,7 +14,7 @@ from pathlib import Path
 
 FEATURES_FILE = Path(__file__).resolve().parent.parent.parent / "roadmap-site" / "45" / "data" / "features.json"
 SITE = "https://aiwithsubh.github.io/ai-career-os/45/"
-START = date(2026, 12, 5)  # Day 1 (Sat 5 Dec); setup is spread over Days 1-2
+START = date(2026, 12, 8)  # Day N = 8 Dec + N - 1 (Day 1 was done on 5 Dec; restart 2026-12-08)  # Day 1 (Sat 5 Dec); setup is spread over Days 1-2
 
 LABELS = {
     "feature": ("0b6e4f", "One shippable feature (about a day of work)"),
@@ -92,10 +92,12 @@ def main():
         when = (START + timedelta(days=day - 1)).strftime("%a %d %b %Y")
         checklist = "\n".join(f"- [ ] {item}" for item in feature["done_when"])
         body = (
+            (f"## Ticket\n**From:** {feature['ticket']['from']} (simulation)\n\n> {feature['ticket']['context']}\n\n"
+             if feature.get("ticket") else "") +
             f"## What and why\n{feature['what']}\n\n"
             f"## Done when\n{checklist}\n"
-            f"- [ ] One line in `CHANGELOG.md` under `[Unreleased]`, starting with **{feature.get('name', feature['title'])}**\n\n"
-            f"**Product name:** {feature.get('name', '-')} · **Planned for:** Day {day} ({when}) · "
+            "- [ ] One line in `CHANGELOG.md` under `[Unreleased]`\n\n"
+            f"**Planned for:** Day {day} ({when}) · "
             f"**Release:** {feature['release']}{' ' + chr(8220) + release_names[feature['release']] + chr(8221) if release_names.get(feature['release']) else ''}\n\n"
             f"What to learn first: [Day {day} on the roadmap site]({SITE}#day-{day}). "
             f"How to ship it: [docs/RELEASING.md](https://github.com/{repo}/blob/main/docs/RELEASING.md)."

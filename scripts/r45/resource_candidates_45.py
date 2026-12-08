@@ -506,6 +506,22 @@ CANDIDATES = [
      "How to deploy a Streamlit app on Community Cloud, free for public repos.",
      "Put your ops dashboard on a public URL."),
 
+    # ---- Added 2026-12-08: the simulated customers' data (old day numbers; remapped below) ----
+    (10, "https://www.consumerfinance.gov/privacy/website-privacy-policy/",
+     "CFPB's website policy: 'Information created by the CFPB is in the public domain', which is why Kestrel Bank's demo documents can live in a public repo (cite CFPB; skip third-party material on the site).",
+     "Explain why a dataset is legal to use, and credit it correctly in SOURCES.md."),
+    (10, "https://www.consumerfinance.gov/ask-cfpb/",
+     "Ask CFPB: plain-language answers on bank accounts, cards, loans and disputes. Save 30–50 pages as Kestrel Bank's documents.",
+     "Build a customer document pack from public-domain pages, each with its source line."),
+    (18, "https://huggingface.co/datasets/PolyAI/banking77",
+     "banking77 (CC BY 4.0, credit PolyAI): 13,083 real-style banking customer questions in 77 topics. Your golden questions come from here, so they sound like real customers, not like you.",
+     "Pick realistic test questions from a public dataset and credit it."),
+    (22, "https://website.rbi.org.in/documents/d/rbi/rbi-free-ai-committee-report_13082025",
+     "RBI's FREE-AI report (Aug 2025): 26 recommendations for AI in Indian finance, including governance, protection and assurance. The go-live brief's 'regulatory readiness' section cites it.",
+     "Map engineering evidence (evals, PII tests, logs) to what a regulator expects."),
+    (44, "https://medlineplus.gov/about/using/usingcontent/",
+     "MedlinePlus reuse rules: Health Topic summaries are public domain; A.D.A.M. encyclopedia, drug monographs and most images are not. Larkspur Health's pack uses only the public-domain parts.",
+     "Build a second customer's pack legally, in a different industry."),
 ]
 
 # ---- Added 2026-12-01: lengths for resources whose page states none (shown and counted as given) ----
@@ -535,3 +551,19 @@ COURSE_LENGTH = {
     "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic": "1h 58m",
     "https://www.deeplearning.ai/courses/ai-agents-in-langgraph": "1h 47m",  # 45-day roadmap; checked 2026-12-03
 }
+
+
+# Sites that refuse scripts (HTTP 403) but were checked by hand in a browser: url -> (title, channel, minutes, note)
+MANUAL_CHECKED = {
+    "https://www.consumerfinance.gov/privacy/website-privacy-policy/":
+        ("Website privacy policy (see 'Copyright and trademark') | Consumer Financial Protection Bureau", "consumerfinance.gov", 5,
+         "~5 min (the 'Copyright and trademark' section; checked in a browser 2026-12-08: the site refuses scripts)"),
+    "https://www.consumerfinance.gov/ask-cfpb/":
+        ("Ask CFPB | Consumer Financial Protection Bureau", "consumerfinance.gov", 5,
+         "~5 min to browse the topics (checked in a browser 2026-12-08: the site refuses scripts)"),
+}
+
+# ---- Restart on Wed 9 Dec as Day 2 (2026-12-08): every day number above is the old one; map it to the new calendar ----
+from remap3 import REMAP3, renumber3  # noqa: E402
+CANDIDATES = [(REMAP3[day], url, renumber3(why), renumber3(outcome)) for day, url, why, outcome in CANDIDATES]
+VIDEO_PARTS = {url: [(REMAP3[day], a, b) for day, a, b in parts] for url, parts in VIDEO_PARTS.items()}

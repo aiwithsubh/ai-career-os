@@ -24,12 +24,12 @@
 <main id="top">
   <!-- 1. HERO -->
   <section class="hero wrap">
-    <p class="eyebrow">Public build log · Bengaluru · Dec 5, 2026 – Jan 18, 2027 · <a href="../">the original 40-day plan</a></p>
+    <p class="eyebrow">Public build log · Bengaluru · Dec 5, 2026 – Jan 21, 2027 · <a href="../">the original 40-day plan</a></p>
     <h1>45 days from beginner to <span class="accent">Forward Deployed / AI Engineer</span></h1>
     <p class="lede">Learn the skills that 10,137 real AI job posts (2,557 companies, 17 sources) ask for most, by building one production-grade open-source project: <strong>ShipReady</strong>, a pilot-to-production kit that answers the question every AI pilot stalls on: <em>is this assistant ready to go live for this customer?</em></p>
     <div class="hero-meta">
       <div><span class="k">Target roles</span><span class="v">Forward Deployed Engineer · AI / Applied AI Engineer · AI Solutions Engineer · Founding Engineer</span></div>
-      <div><span class="k">Cadence</span><span class="v">Setup on Days 1–2 · 1 feature a day · 1 release a week (6 releases) · 5 depth days with live drills · 4 light holidays · daily Exercism · 1 h job hunt · agents, orchestration and harness engineering before the January push · an FDE customer simulation on Day 45</span></div>
+      <div><span class="k">Cadence</span><span class="v">Setup on Days 1–2 · a simulated company with two customer pilots · 1 feature a day · 1 release a week (6 releases) · 5 depth days with live drills · 4 light holidays · daily Exercism · 1 h job hunt · agents, orchestration and harness engineering before the January push · a customer simulation and the v1.0.0 launch on Day 45</span></div>
       <div><span class="k">Budget</span><span class="v">Free tiers, ₹0 planned</span></div>
     </div>
   </section>
@@ -70,12 +70,12 @@
           <tr><td>Fallback LLM</td><td>Groq gpt-oss-20b</td><td>Free plan: 30 req/min, 1K req/day</td></tr>
           <tr><td>API</td><td>FastAPI on Render Free</td><td>Free; sleeps after 15 min idle (~1 min cold start)</td></tr>
           <tr><td>Database + vectors</td><td>Postgres + pgvector on Neon Free</td><td>Free plan</td></tr>
-          <tr><td>Internal tools</td><td>Streamlit on Community Cloud</td><td>Free for public repos: the agents' review page (Day 34) and the ops dashboard (Day 40); customers use the TypeScript UI</td></tr>
-          <tr><td>Coding agent</td><td>Claude Code</td><td>Included in Claude Pro (already paid): reviews diffs, explains errors, and is the MCP client on Day 27. I write and commit the code myself; ShipReady itself calls Gemini/Groq, not Claude</td></tr>
+          <tr><td>Internal tools</td><td>Streamlit on Community Cloud</td><td>Free for public repos: the agents' review page (Day 35) and the ops dashboard (Day 40); customers use the TypeScript UI</td></tr>
+          <tr><td>Coding agent</td><td>Claude Code</td><td>Included in Claude Pro (already paid): reviews diffs, explains errors, and is the MCP client on Day 31. I write and commit the code myself; ShipReady itself calls Gemini/Groq, not Claude</td></tr>
           <tr><td>Agents + integrations</td><td>LangGraph, MCP, Slack (Bolt for Python)</td><td>Free, open source; free Slack workspace</td></tr>
           <tr><td>CI + this site</td><td>GitHub Actions + GitHub Pages</td><td>Free for public repos</td></tr>
-          <tr><td>Customer demo UI</td><td>TypeScript + Next.js (Day 41)</td><td>Free, open source; runs locally</td></tr>
-          <tr><td>Cloud job</td><td>AWS Lambda + EventBridge Scheduler (Day 44)</td><td>Free tier (see aws.amazon.com/free); needs a card, so a $1 budget alarm comes first; GitHub Actions cron as the no-card fallback</td></tr>
+          <tr><td>Customer demo UI</td><td>TypeScript + Next.js (Day 36)</td><td>Free, open source; runs locally</td></tr>
+          <tr><td>Cloud job</td><td>AWS Lambda + EventBridge Scheduler (Day 37)</td><td>Free tier (see aws.amazon.com/free); needs a card, so a $1 budget alarm comes first; GitHub Actions cron as the no-card fallback</td></tr>
           <tr><td>Reserve</td><td>Paid Gemini credit (only if needed)</td><td>≤ ₹1,000, unused by default</td></tr>
         </tbody>
       </table>
@@ -87,7 +87,7 @@
     <div class="wrap">
       <p class="eyebrow">Day by day</p>
       <h2>The 45-day curriculum</h2>
-      <p class="muted">Every resource was link-checked on <span id="verifiedOn">2026-11-29</span>. Resources are numbered in strict order (R001 → R0NN), and every link opens in a new tab. Five <strong>depth days</strong> add no feature: they go deeper on what the builds use, then test it with a timed live drill (no AI, no notes). Every day ends with "Explain it" questions answered out loud, so each part can be explained or rebuilt live in an interview. Each day shows how long its LEARN and BUILD parts take (from the length of its videos, readings and courses) and its own timetable. Every timetable follows the same day: breakfast at 9:00, three learn-and-build blocks (10:00–13:00, 14:00–16:00, 19:00–21:00, 7 hours in all), gym at 16:00 on Monday, Tuesday, Thursday and Friday (on the other days that slot is 90 more minutes of learning; when a depth day falls on a gym day, that week's gym moves to Wednesday and the depth day's 2-hour drill gets 19:00–21:00 to itself), LinkedIn/X and job connects at 18:00, and shipping plus job applications at 21:45. Christmas, New Year's Eve, New Year's Day and 5 January are <strong>light days</strong>: about 2 hours, then the day is yours. Setup is spread over the first two days: <strong>Day 1</strong> (Sat 5 Dec) installs the tools, Exercism and Claude Code before the first feature, and <strong>Day 2</strong> (Sun 6 Dec) is a lighter Sunday for accounts, keys and Docker. From Day 26 the order follows the job data: a <strong>triage agent on a harness you build yourself</strong> (Day 26, Wed 30 Dec), an <strong>MCP server</strong> (Day 29), <strong>multi-agent orchestration</strong> in LangGraph (Day 34), a <strong>TypeScript customer UI</strong> (Day 35) and <strong>AWS</strong> (Day 36) all land before or early in the January hiring push. <strong>Harness engineering</strong> runs through the plan: a coding-agent harness for Claude Code (Day 10), the agent loop, tools and context budget (Day 26), memory, checkpoints and human approval (Day 34), and a harness deep dive (Day 39). Week 7 adds traces with a Streamlit ops dashboard, PII redaction, hybrid search and a Slack app, releases v1.0.0 on Sun 17 Jan, and ends with a recorded Forward Deployed Engineer customer simulation on Mon 18 Jan. Every day except Sundays has one <strong>Exercism</strong> Python exercise (15–20 min, no AI), picked so it only uses what you've learned so far.</p>
+      <p class="muted">Every resource was link-checked on <span id="verifiedOn">2026-11-29</span>. Resources are numbered in strict order (R001 → R0NN), and every link opens in a new tab. Five <strong>depth days</strong> add no feature: they go deeper on what the builds use, then test it with a timed live drill (no AI, no notes). Every day ends with "Explain it" questions answered out loud, so each part can be explained or rebuilt live in an interview. Each day shows how long its LEARN and BUILD parts take (from the length of its videos, readings and courses) and its own timetable. Every timetable follows the same day: breakfast at 9:00, three learn-and-build blocks (10:00–13:00, 14:00–16:00, 19:00–21:00, 7 hours in all), gym at 16:00 on Monday, Tuesday, Thursday and Friday (on the other days that slot is 90 more minutes of learning; when a depth day falls on a gym day, that week's gym moves to Wednesday and the depth day's 2-hour drill gets 19:00–21:00 to itself), LinkedIn/X and job connects at 18:00, and shipping plus job applications at 21:45. Christmas, New Year's Eve, New Year's Day and 5 January are <strong>light days</strong>: about 2 hours, then the day is yours. <strong>Day 1</strong> (done on Sat 5 Dec) installed the tools; the plan restarts with <strong>Day 2 on Wed 9 Dec</strong>, so each later Day N falls on 8 Dec + N − 1. The plan runs as a <strong>simulated company</strong>: you work as a Forward Deployed Engineer, every feature arrives as a <strong>ticket</strong> from your manager or the customer, and the days follow real company rituals: a written standup, sprint planning on Mondays, RFCs before big features, weekly <strong>customer calls</strong> (roleplayed), Friday stakeholder updates, three <strong>incident drills</strong> with blameless postmortems, retros on Sundays and quarterly OKRs. The first customer is <strong>Kestrel Bank</strong> (fictional), built on public-domain CFPB banking pages and banking77's customer questions; the second, <strong>Larkspur Health</strong> (fictional), starts on Sun 17 Jan with public-domain MedlinePlus summaries. Releases: v0.1.0 AI Document Pipeline (13 Dec), v0.2.0 Reliable LLM Core (20 Dec), v0.3.0 Grounded RAG Engine (27 Dec, live API from Thu 24 Dec), v0.4.0 Go-Live Evaluation Suite (3 Jan), v0.5.0 Pilot-Ready Agent Toolkit (10 Jan) and v1.0.0 Production AI Deployment Kit on launch day, Thu 21 Jan. Every day except Sundays has one <strong>Exercism</strong> Python exercise (15–20 min, no AI), picked so it only uses what you've learned so far.</p>
     </div>
     <nav class="week-tabs" id="weekTabs" aria-label="Weeks"></nav>
     <div class="wrap" id="weeks"></div>
@@ -129,8 +129,8 @@
       <h2>Final demo and links</h2>
       <div class="proof-grid">
         <a class="proof-card" href="https://github.com/aiwithsubh/shipready" target="_blank" rel="noopener"><span class="pk">GitHub</span><span class="pv">aiwithsubh/shipready</span></a>
-        <div class="proof-card pending"><span class="pk">Live API demo</span><span class="pv">Goes live on Day 17 (Mon 21 Dec), released in v0.3.0</span></div>
-        <div class="proof-card pending"><span class="pk">Customer demo UI</span><span class="pv">Ships on Day 35 (Fri 8 Jan), released in v0.5.0</span></div>
+        <div class="proof-card pending"><span class="pk">Live API demo</span><span class="pv">Goes live on Day 17 (Thu 24 Dec), released in v0.3.0 Grounded RAG Engine</span></div>
+        <div class="proof-card pending"><span class="pk">Customer demo UI</span><span class="pv">Ships on Day 36 (Tue 12 Jan), released in v1.0.0 Production AI Deployment Kit</span></div>
         <a class="proof-card" href="https://github.com/aiwithsubh/ai-career-os" target="_blank" rel="noopener"><span class="pk">Research + plan</span><span class="pv">aiwithsubh/ai-career-os</span></a>
       </div>
     </div>
@@ -147,6 +147,6 @@
 </main>
 
 <footer class="footer"><div class="wrap">AI Career OS · built in public · content © the author · resources link to their original creators</div></footer>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>

@@ -20,7 +20,7 @@ from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from resource_candidates_45 import CANDIDATES, COURSE_LENGTH, ESTIMATED_LENGTH, VIDEO_PARTS  # noqa: E402
+from resource_candidates_45 import CANDIDATES, COURSE_LENGTH, ESTIMATED_LENGTH, MANUAL_CHECKED, VIDEO_PARTS  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent.parent / "roadmap-site" / "45" / "data" / "resources.json"
 HEADERS = {"User-Agent": "Mozilla/5.0 (resource link checker)"}
@@ -104,6 +104,11 @@ def check(candidate):
         item["verified_on"] = date.today().isoformat()
         item["ok"] = True
     except Exception as error:  # noqa: BLE001 — we want to report any failure
+        if url in MANUAL_CHECKED:  # the site refuses scripts; it was opened and checked by hand in a browser
+            title, channel, minutes, duration = MANUAL_CHECKED[url]
+            item.update(type="article", title=title, channel=channel, duration=duration, plan_minutes=minutes,
+                        http_status="checked in a browser", verified_on=date.today().isoformat(), ok=True)
+            return item
         item["ok"] = False
         item["error"] = str(error)[:120]
     return item

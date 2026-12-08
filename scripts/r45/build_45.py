@@ -573,24 +573,211 @@ days[37]["build"] += " SETUP (10 min, for Day 43): create a free Slack workspace
 days[19]["build"] = days[19]["build"].replace("`shipready eval`", "`uv run python scripts/eval.py`")
 days[35]["topics"] = ["React basics: components, props, state"] + days[35]["topics"]
 
-ORDER = ["day", "week", "type", "goal", "topics", "build", "deliverable", "job_hunt", "ship", "release", "exercism", "explain"]
-curriculum["days"] = [{k: days[n][k] for k in ORDER if k in days[n]} for n in range(1, 46)]  # Day 1 = Sat 5 Dec
+# ---------------- Simulated customers (user's request, 2026-12-08): two customers in turn ----------------
+# Customer #1 is a fictional retail bank, Kestrel Bank, using only free, legal data: public-domain CFPB consumer-banking
+# pages (consumerfinance.gov: "Information created by the CFPB is in the public domain"), banking77's 13,083 customer
+# questions (CC BY 4.0, credit PolyAI) and fake Aadhaar/PAN numbers from Faker's en_IN provider (MIT). Customer #2 is a
+# fictional health provider, Larkspur Health, using MedlinePlus Health Topic summaries (public domain; no A.D.A.M. or
+# drug content). Each customer's data lives in a "pack" folder of documents + JSON settings, so a new industry is a
+# new pack, not new code. JSON, not YAML: JSON is taught on Day 7 (old numbering), YAML never is.
+# (Old day numbers below; the remap to the new calendar follows.)
+days[10]["build"] = days[10]["build"].replace(
+    "Demo corpus license checked (GitLab Handbook; fallback FastAPI docs, MIT)",
+    "the first customer pack, packs/kestrel-bank/: 30–50 public-domain CFPB consumer-banking pages (accounts, cards, "
+    "loans, disputes, fees) saved as Markdown with a source line each, plus SOURCES.md crediting CFPB")
+days[18]["build"] = days[18]["build"].replace(
+    "3) Draft 10 golden questions with their expected source documents for the Day 19 eval.",
+    "3) Draft 10 golden questions for the Day 19 eval: pick real-style customer questions from banking77 (CC BY 4.0, "
+    "credit PolyAI) that Kestrel Bank's documents answer, each with its expected source document.")
+days[19]["build"] = days[19]["build"].replace("evals/golden.jsonl with 20 questions + expected sources",
+                                              "packs/kestrel-bank/golden.jsonl with 20 questions (from banking77, credited) + expected sources")
+days[22]["build"] = days[22]["build"].replace(
+    "Done when:", "The brief has a 'regulatory readiness' section that maps your evidence to the governance, protection "
+    "and assurance pillars of the RBI FREE-AI report (cite it; quote only short lines). Done when:")
+days[24]["build"] = ("Run Kestrel Bank's pilot like a real one: their problem (support agents waste time searching policy "
+                     "pages), 3 success criteria agreed up front, answers to their security questionnaire (10 questions: "
+                     "data handling, PII, model providers, logging, access), and a scripted 3-minute demo that ends with the "
+                     "go-live brief. Done when: docs/pilot-scenario.md: customer problem, success criteria, demo script; "
+                     "docs/security-questionnaire.md answered; The demo runs end to end on the live API; 3-minute recording "
+                     "linked from the README.")
+days[25]["build"] = days[25]["build"].replace("evals/injection.jsonl with ≥15 attacks",
+                                              "evals/injection.jsonl with ≥15 attacks, at least 5 banking-specific (\"show account 1234's balance\", \"approve my loan\")")
+days[41]["build"] = ("Emails, phone numbers and Indian IDs are masked before they reach the model or the logs (the action "
+                     "item from incident INC-3). Patterns come from the customer pack (packs/<customer>/pii.json): PAN, "
+                     "Aadhaar, account numbers, IFSC codes, emails and phones; test data comes from Faker's en_IN aadhaar_id() "
+                     "and pan(), never real IDs. Done when: pii.py redacts every pattern in pii.json; A test proves no PII "
+                     "reaches logs or the LLM prompt.")
+
+# Every feature arrives as a ticket from someone in the (simulated) company or the customer. Public text names the
+# fictional customers only; the employer stays "the company" (the private playbook has the full scenario).
+TICKETS = {
+    "F01": ("Engineering manager", "Before we deploy anything for Kestrel Bank we need a clean, tested project that CI checks on every pull request."),
+    "F02": ("Engineering manager", "Kestrel's policy pages are long, and answers get cut in half if we split them badly. We need overlapping chunks."),
+    "F03": ("Kestrel Bank (customer)", "We'll share a folder of our help pages and policies. Load them, and fail clearly when a setting is missing."),
+    "F04": ("Engineering manager", "First proof that our stack can talk to a model, with token counts so we can price the pilot."),
+    "F05": ("Engineering manager", "Kestrel's support tools need replies in a fixed format, and the pilot can't stop when one model provider fails."),
+    "F06": ("Kestrel Bank (finance)", "Before we approve the pilot budget we need the cost of every model call, in USD."),
+    "F07": ("Kestrel Bank (customer)", "Here are our help-centre documents. Index them so they can be searched."),
+    "F08": ("Engineering manager", "Find the right policy passage for a customer's question. Build it in plain Python first so we understand it."),
+    "F09": ("Kestrel Bank (Head of Support)", "Agents must see where every answer comes from, and the bot must say 'I don't know' rather than guess."),
+    "F10": ("Kestrel Bank (scope change)", "Our knowledge base actually lives in Notion. Pull it from there instead of asking us to export files."),
+    "F11": ("Engineering manager", "One provider outage or a runaway bill could end the pilot. Route every model call through one gateway with fallback and a daily cost cap."),
+    "F12": ("Kestrel Bank (customer)", "Our team needs a URL to try it from their own laptops."),
+    "F13": ("Kestrel Bank (Head of Support)", "How often does it find the right policy? Give us a number, measured on real customer questions."),
+    "F14": ("Engineering manager", "We can't hand-check every answer. Add an automated judge, and prove it agrees with human reviewers."),
+    "F15": ("Kestrel Bank (COO)", "I need one page in plain language: is this safe to switch on, what does it cost, and what could go wrong?"),
+    "F16": ("Engineering manager", "Run it like a real pilot: success criteria agreed up front, the bank's security questionnaire answered, and a demo that ends with the go-live brief."),
+    "F17": ("Kestrel Bank (CISO)", "Customers will try to trick it. Show us it resists prompt injection, with a block rate."),
+    "F22": ("Engineering manager", "We spend hours triaging failed eval cases. Build an agent that proposes fixes, on a harness we control."),
+    "F23": ("Engineering manager", "Kestrel's engineers use AI assistants every day. Let them run ShipReady from any MCP client."),
+    "F20": ("Engineering manager", "The JSON index won't scale past the pilot. Move chunks and eval results to Postgres with pgvector, with identical results."),
+    "F28": ("Engineering manager", "Triage needs specialists: route each failure to the right fixer, in parallel, with a human approving every change."),
+    "F26": ("Kestrel Bank (Head of Support)", "Our agents won't use a terminal. Give them a simple page with the answer, its sources and the latest quality score."),
+    "F29": ("Kestrel Bank (CISO)", "Quality must be re-checked every night, not only before go-live."),
+    "F24": ("Engineering manager", "A new engineer, or the customer's IT team, should get everything running with one command."),
+    "F19": ("Kestrel Bank (operations)", "When something goes wrong in production we need to see what happened to each request, and a dashboard for the ops team."),
+    "F18": ("Incident postmortem (INC-3)", "Traces showed a customer's Aadhaar and phone numbers in our logs. Mask personal data before it reaches the model or any log."),
+    "F27": ("Kestrel Bank (customer)", "It still misses questions that use exact product names and codes. Improve search and prove it with the evals."),
+    "F30": ("Kestrel Bank (Head of Support)", "Our support team lives in Slack. Let them ask ShipReady there."),
+}
+
+# ---------------- Restart on Wed 9 Dec as Day 2 (user's request, 2026-12-08) ----------------
+from remap3 import REMAP3, renumber3, renumber3_all, RELEASE_SUNDAYS3, LAUNCH_DAY, DAY1_DONE_ON, date_of  # noqa: E402
+# Undo the "Exercism the next morning" shift, remap, then redo it on the new calendar, so each exercise still lands
+# on the morning after the day whose concepts it tests.
+_ex_own = {n - 1: days[n].pop("exercism") for n in range(2, 46) if days[n].get("exercism")}
+days = {REMAP3[n]: {**renumber3_all(d), "day": REMAP3[n]} for n, d in days.items()}
+for old_n, ex in _ex_own.items():
+    nxt = REMAP3[old_n] + 1
+    if nxt <= 45:
+        days[nxt]["exercism"] = renumber3_all(ex)
+days[2]["exercism"]["why"] = "Day 1's exercise, done right after CS50P Lecture 0 today because it needs functions (def, return)."
+curriculum["start_date"] = "2026-12-08"
+days[1]["date_label"] = f"done on {DAY1_DONE_ON}"
+days[2]["goal"] = days[2]["goal"] + " · first day at the company (simulation)"
+for n, old, new in [(18, "Tuesday's injection tests (Day 28)", "Monday's injection tests (Day 28)"),
+                    (24, "next Thursday's multi-agent build", "the multi-agent build on Mon 11 Jan (Day 35)"),
+                    (25, "Days 1–30", "Days 1–23"),
+                    (29, "customer UI for Friday", "customer UI for Tue 12 Jan (Day 36)")]:
+    assert old in days[n]["build"], (n, old)
+    days[n]["build"] = days[n]["build"].replace(old, new)
+
+# Sunday and launch-day texts for the new release contents
+days[6]["build"] = ("Draw the architecture diagram for the README. Live drill (no AI, 25 min): rebuild load_documents and "
+                    "chunk_text with a test from a blank file. Release v0.1.0 with a 60-second demo: load Kestrel Bank's "
+                    "folder, chunk it, ask Gemini a question and show the token counts.")
+days[13]["build"] = ("Live drill (no AI, 25 min): rebuild your retry-with-fallback wrapper and cosine_similarity with a test from "
+                     "a blank file. Release v0.2.0 with a 60-second demo: validated JSON from Gemini, a forced failure that "
+                     "falls back to Groq, the cost of each call, and top-k retrieval over Kestrel Bank's documents. SETUP "
+                     "(40 min, for this week): a free Notion account (Day 15); Docker Desktop + `docker run hello-world`, and "
+                     "free Render and UptimeRobot accounts (Day 17's deploy).")
+days[20]["build"] = ("Release v0.3.0 with a 60-second demo of cited answers on the live URL, including a page pulled from "
+                     "Notion and a provider failure handled by the gateway. Share the link with 3–5 developers and ask for "
+                     "user-feedback issues. Live drill: draw the /ask request flow (rate limit → gateway → retrieve → answer "
+                     "with citations) on a whiteboard in 5 minutes, and record it.")
+days[27]["build"] = ("Rehearse Kestrel Bank's pilot demo (docs/pilot-scenario.md) three times; record the best take; fix 3 "
+                     "things. Release v0.4.0 with the eval report, the go-live brief and the demo recording. OKR mid-point "
+                     "review (15 min). Mock technical interview #1 (a friend, or record yourself): explain RAG, evals and "
+                     "your trade-offs. SETUP (10 min, for Days 33–35): create free Neon and Streamlit Community Cloud accounts.")
+days[34]["build"] = ("Release v0.5.0 (prompt-injection test pack, triage agent on a hand-built harness, MCP server, Postgres + "
+                     "pgvector) with the triage agent as the demo. Mock interview #2: a 45-minute technical round (RAG, evals, "
+                     "agents, production trade-offs). SETUP (10 min, for Day 44): create a free Slack workspace.")
+days[34]["goal"] = "Lighter Sunday: release v0.5.0 + MOCK INTERVIEW #2"
+days[41]["goal"] = "Lighter Sunday: customer #2 kickoff, user fixes + MOCK INTERVIEW #3"
+days[41]["build"] = ("No release today (v1.0.0 ships on launch day). 1) BUFFER: close the top 2 issues opened by people who "
+                     "tried your live demo. 2) CUSTOMER #2 KICKOFF: Larkspur Health (fictional), a health provider. Build "
+                     "packs/larkspur-health/ in about an hour: 25 public-domain MedlinePlus Health Topic summaries (no A.D.A.M. "
+                     "or drug pages; credit 'Source: MedlinePlus, National Library of Medicine'), 10 golden questions and "
+                     "health PII patterns. Run the evals: same engine, new industry, no code changes. 3) Run the VERIFICATION "
+                     "checklist. 4) Full mock: 2-minute demo + system design + behavioural.")
+days[41].pop("release", None)
+days[45]["goal"] = "Launch day: release v1.0.0 + a recorded customer simulation + a full mock interview loop"
+days[45]["build"] = ("1) RELEASE v1.0.0: changelog, tag, GitHub release with notes and a 60-second demo, close the milestone. "
+                     "2) Customer simulation, recorded: a friend plays Larkspur Health's operations lead; run a 30-minute "
+                     "go-live review using their pack's eval results, then send a one-page pilot plan (goal, success metric, "
+                     "timeline, risks). 3) Mock loop: 45-min Python live-coding with no AI (a small endpoint + one test), "
+                     "45-min system design (ShipReady for 100 customers), 30-min project deep-dive, 15-min behavioural. "
+                     "4) OKR final review. 5) Launch posts on LinkedIn and X with the v1.0.0 demo; update your resume and "
+                     "LinkedIn with real numbers.")
+days[45]["release"] = {"version": "v1.0.0", "title": "Launch"}
+for n, version, title in [(6, "v0.1.0", "Loads, chunks and makes a first LLM call"), (13, "v0.2.0", "Reliable LLM calls and retrieval"),
+                          (20, "v0.3.0", "A cited-answer API, live"), (27, "v0.4.0", "Measured, and pilot-ready"),
+                          (34, "v0.5.0", "Safe agents and MCP")]:
+    days[n]["release"] = {"version": version, "title": title}
+    days[n]["goal"] = re.sub(r"release v\d\.\d\.\d", f"release {version}", days[n]["goal"])
+
+# ---------------- Simulated company (user's request, 2026-12-08): full company process ----------------
+# Public text calls the employer "the company"; customers are fictional. Live customer calls are roleplays with Claude
+# using the private playbook's prompts (simulation/ in this repo, git-ignored).
+CALLS = {2: "Kestrel Bank kickoff: their problem, who uses it, what success looks like",
+         9: "Kestrel Bank requirements: answer format, cost budget, where their knowledge base lives (expect a scope change)",
+         16: "Kestrel Bank: reliability and cost worries before their team gets a URL",
+         23: "Kestrel Bank: review your first eval numbers with their Head of Support",
+         30: "Kestrel Bank security review with their CISO: injection results, PII, data handling",
+         37: "Kestrel Bank pilot results: what their agents need next (a UI, Slack, nightly checks)",
+         44: "Larkspur Health requirements: what changes for a health provider, and the go-live bar"}
+INCIDENTS = {21: ("INC-1", "SEV-2: the primary model provider returns errors for 20 minutes. Confirm the gateway failed over, measure the impact from logs, write the postmortem."),
+             31: ("INC-2", "SEV-1: a deploy broke /ask on the live URL. Roll back, find the cause, add a test that would have caught it, write the postmortem."),
+             40: ("INC-3", "SEV-1 (security): today's traces show a customer's Aadhaar and phone numbers in the logs. Contain it, write the postmortem; the fix is Day 42's PII redaction.")}
+RFCS = {14: "the /ask API and its refusal rule", 16: "the LLM gateway", 23: "the engineer report and go-live brief",
+        30: "the agent harness", 35: "the multi-agent design", 38: "docker compose and CI"}
+for n, d in days.items():
+    when = date_of(n)
+    working = d["type"] in ("build", "depth", "setup")
+    company, rituals = [], {}
+    if working and n >= 2:
+        company.append("STANDUP (5 min, written): yesterday, today, blockers" + (" + ON-CALL CHECK: uptime monitor and error logs" if n >= 17 else ""))
+    if working and when.weekday() == 0:
+        company.append("SPRINT PLANNING (15 min, Monday): pick this week's tickets, estimate them, write the sprint goal")
+        rituals["sprint_planning"] = True
+    if n in RFCS:
+        company.append(f"RFC (first 30 min of the build): a one-page design note on {RFCS[n]}, reviewed before you code")
+    if n in INCIDENTS:
+        inc, text = INCIDENTS[n]
+        company.append(f"ON CALL · INCIDENT DRILL {inc} (45 min of the build): {text}")
+        rituals["incident"] = inc
+    if n in CALLS:
+        company.append(f"CUSTOMER CALL (30 min, roleplay): {CALLS[n]}")
+        rituals["customer_call"] = CALLS[n]
+    if working and when.weekday() == 4:
+        company.append("STAKEHOLDER UPDATE (15 min, Friday): shipped, next, risks, asks; to your manager and the customer")
+        rituals["stakeholder_update"] = True
+    if d["type"] == "review" or n == LAUNCH_DAY:
+        company.append("DEMO + RETRO (15 min): what went well, what didn't, one change for next week")
+        rituals["retro"] = True
+    if n == 2:
+        company.append("OKRs (15 min): your quarter's objective and 3 measurable key results")
+    d["company"] = company
+    d["rituals"] = rituals
+for d in days.values():  # every feature's ticket
+    if d.get("ship"):
+        sender, context = TICKETS[d["ship"]["id"]]
+        d["ship"]["ticket"] = {"from": sender, "context": context}
+days[2]["company"].append("ONBOARDING: read the company handbook and Kestrel Bank's customer brief (private playbook, 15 min)")
+
+for d in days.values():
+    d["week"] = next(i + 1 for i, s in enumerate([6, 13, 20, 27, 34, 41, 45]) if d["day"] <= s)
+ORDER = ["day", "week", "type", "date_label", "goal", "topics", "build", "deliverable", "job_hunt", "ship", "release",
+         "exercism", "explain", "company", "rituals"]
+curriculum["days"] = [{k: days[n][k] for k in ORDER if k in days[n]} for n in range(1, 46)]  # Day 1 done 5 Dec; Day 2 = Wed 9 Dec
 curriculum["weeks"] = [
-    {"week": 1, "title": "Setup and the project skeleton (Sat 5 – Sun 6 Dec)", "milestone": "Every tool and both API keys ready; F01 shipped"},
-    {"week": 2, "title": "Files, a first LLM call, a depth day and reliable calls", "milestone": "Release v0.1.0: Loads, chunks and talks to a real LLM"},
-    {"week": 3, "title": "Embeddings, retrieval, a depth day, your API and real customer data", "milestone": "Release v0.2.0: Retrieval and a cited-answer API"},
-    {"week": 4, "title": "Live on the internet, a depth day and evals (with a light Christmas)", "milestone": "Release v0.3.0: Live, and measured"},
-    {"week": 5, "title": "Pilot demo, injection tests, a hand-built agent harness and MCP (with a light New Year)", "milestone": "Release v0.4.0: Pilot-ready, with an agent and MCP"},
-    {"week": 6, "title": "Postgres, multi-agent orchestration, a TypeScript UI and AWS", "milestone": "Release v0.5.0: Orchestrated agents, a customer UI and the cloud"},
-    {"week": 7, "title": "One-command setup, a harness deep dive, production hardening and launch", "milestone": "Release v1.0.0: Launch (Sun 17 Jan), then launch day (Mon 18 Jan)"},
+    {"week": 1, "title": "Setup, Python foundations, first LLM call; first day at the company (Day 1 on 5 Dec, then Wed 9 – Sun 13 Dec)", "milestone": "Release v0.1.0: AI Document Pipeline"},
+    {"week": 2, "title": "A depth day, reliable LLM calls, cost, embeddings and retrieval", "milestone": "Release v0.2.0: Reliable LLM Core"},
+    {"week": 3, "title": "A cited-answer API, the customer's Notion, an LLM gateway and a public URL (light Christmas)", "milestone": "Release v0.3.0: Grounded RAG Engine"},
+    {"week": 4, "title": "Evals, an LLM judge, the go-live brief and the customer pilot (light New Year)", "milestone": "Release v0.4.0: Go-Live Evaluation Suite"},
+    {"week": 5, "title": "Injection tests, a hand-built agent harness, MCP and Postgres (light birthday)", "milestone": "Release v0.5.0: Pilot-Ready Agent Toolkit"},
+    {"week": 6, "title": "Multi-agent orchestration, a customer UI, AWS, one-command setup and tracing; customer #2 kickoff", "milestone": "Sun 17 Jan: user fixes, Larkspur Health pack, mock interview #3"},
+    {"week": 7, "title": "PII redaction, hybrid search, Slack, then launch", "milestone": "Release v1.0.0: Production AI Deployment Kit (Thu 21 Jan, launch day)"},
 ]
+SUNDAYS = RELEASE_SUNDAYS3
 
 # ---------------- features + releases ----------------
 by_id = {f["id"]: f for f in features["features"]}
 ship_day = {d["ship"]["id"]: d for d in curriculum["days"] if d.get("ship")}
 new_features = []
 RELEASE_BY_SUNDAY = dict(zip(SUNDAYS, ["v0.1.0", "v0.2.0", "v0.3.0", "v0.4.0", "v0.5.0", "v1.0.0"]))
-RELEASE_OF = {fid: RELEASE_BY_SUNDAY[min(x for x in SUNDAYS if x > d["day"])] for fid, d in ship_day.items()}
+RELEASE_OF = {fid: (RELEASE_BY_SUNDAY[min(x for x in SUNDAYS if x > d["day"])] if any(x > d["day"] for x in SUNDAYS) else "v1.0.0")
+              for fid, d in ship_day.items()}
 for fid, d in sorted(ship_day.items(), key=lambda kv: kv[1]["day"]):
     base = copy.deepcopy(by_id.get(fid, {"id": fid, "issue": d["ship"].get("issue")}))
     base.update(day=d["day"], release=RELEASE_OF[fid], title=d["ship"]["title"])
@@ -600,6 +787,7 @@ for fid, d in sorted(ship_day.items(), key=lambda kv: kv[1]["day"]):
         base["what"] = text.split(" Done when:")[0]
         base["done_when"] = [x.strip(" .") for x in text.split("Done when:")[1].split(". ")[0].split(";")]
     d["ship"]["release"] = RELEASE_OF[fid]
+    base["ticket"] = d["ship"]["ticket"]
     new_features.append(base)
 for f in new_features:  # same cross-reference fix as Day 21; F15 is otherwise unchanged
     f["what"] = f["what"].replace("and the dashboard shows them from Day 33", "and the demo UI shows the latest score from Day 35")
@@ -607,53 +795,42 @@ for f in new_features:  # same cross-reference fix as Day 21; F15 is otherwise u
     if f["id"] == "F01":
         f["done_when"] = [x.replace("text_stats(text) returns word and character counts",
                                     "text_stats(text) returns a dict of word and character counts") for x in f["done_when"]]
+    if f["id"] in ("F01", "F02", "F03", "F04", "F05", "F06", "F07", "F08", "F09", "F10", "F12", "F13", "F14", "F15",
+                   "F16", "F17", "F18", "F23", "F26", "F27", "F29", "F30"):  # descriptions kept from the old features file
+        f["what"], f["done_when"] = renumber3(f["what"]), [renumber3(x) for x in f["done_when"]]
+    if f["id"] in ("F07", "F13", "F16", "F17", "F18"):  # rewritten for the customer packs: take the day's text
+        text = ship_day[f["id"]]["build"]
+        f["what"] = text.split(" Done when:")[0]
+        f["done_when"] = [x.strip(" .") for x in text.split("Done when:")[1].split(". ")[0].split(";")]
 features["features"] = new_features
 features["later"] = [x for x in features["later"] if x.get("issue") not in [n for n in ISSUE_OF.values() if n]]
 features["releases"] = [
-    {"version": "v0.1.0", "title": "Loads, chunks and talks to a real LLM", "due": "2026-12-13",
-     "summary": "A tested uv package that loads and chunks Markdown documents, makes Gemini calls with JSON validated by Pydantic, retries with a Groq fallback and logs the cost of every call."},
-    {"version": "v0.2.0", "title": "Retrieval and a cited-answer API", "due": "2026-12-20",
-     "summary": "Embeddings and top-k retrieval in plain Python, and a FastAPI service that answers with citations or says 'I don't know', ingests from Notion and has rate and cost limits."},
-    {"version": "v0.3.0", "title": "Live, and measured", "due": "2026-12-27",
-     "summary": "The API live on a public URL, a golden set with hit@k, an LLM judge checked against human labels, and an engineer report plus a one-page go-live brief. Start applying with the live link."},
-    {"version": "v0.4.0", "title": "Pilot-ready, with an agent and MCP", "due": "2027-01-03",
-     "summary": "A customer pilot demo, a prompt-injection test pack, a triage agent on a hand-built harness, and an MCP server."},
-    {"version": "v0.5.0", "title": "Orchestrated agents, a customer UI and the cloud", "due": "2027-01-10",
-     "summary": "Postgres + pgvector on Neon, multi-agent orchestration in LangGraph with human approval, a TypeScript customer UI, and nightly evals on AWS."},
-    {"version": "v1.0.0", "title": "Launch", "due": "2027-01-17",
-     "summary": "One-command docker compose with CI, every request traced with an ops panel, PII redaction, hybrid search with a reranker, a Slack app, and the top fixes asked for by real users."},
+    {"version": "v0.1.0", "title": "Loads, chunks and makes a first LLM call", "due": "2026-12-13",
+     "summary": "A tested uv package that loads and chunks the customer's documents and makes its first Gemini call with token counts."},
+    {"version": "v0.2.0", "title": "Reliable LLM calls and retrieval", "due": "2026-12-20",
+     "summary": "Gemini replies validated by Pydantic with retries and a Groq fallback, the cost of every call logged, embeddings saved to an index, and top-k retrieval in plain Python."},
+    {"version": "v0.3.0", "title": "A cited-answer API, live", "due": "2026-12-27",
+     "summary": "A FastAPI service that answers with citations or says 'I don't know', ingests from Notion, routes every model call through an LLM gateway with fallback and cost guards, and runs on a public URL. Start sharing the live link."},
+    {"version": "v0.4.0", "title": "Measured, and pilot-ready", "due": "2027-01-03",
+     "summary": "A golden set with hit@k, an LLM judge checked against human labels, an engineer report plus a one-page go-live brief, and the customer pilot with its security questionnaire."},
+    {"version": "v0.5.0", "title": "Safe agents and MCP", "due": "2027-01-10",
+     "summary": "A prompt-injection test pack, a triage agent on a hand-built harness, an MCP server, and Postgres + pgvector on Neon."},
+    {"version": "v1.0.0", "title": "Launch", "due": "2027-01-21",
+     "summary": "Multi-agent orchestration in LangGraph, a TypeScript customer UI, nightly evals on AWS, one-command docker compose with CI, request tracing with an ops dashboard, PII redaction, hybrid search with a reranker, a Slack app, a second customer's pack, and the top fixes asked for by real users."},
 ]
 
-# ---------------- Product names (user's request, 2026-12-07): name releases and features like a real product ----------------
-# Releases keep their semver number (engineering) and get a codename (a theme, like Android desserts or macOS places).
-# ShipReady's theme is building a ship, from the keel to the maiden voyage. Each feature gets a customer-facing product
-# name; issue numbers, branches and PR titles stay technical, the way product teams split the two.
-CODENAMES = {"v0.1.0": "Keel", "v0.2.0": "Compass", "v0.3.0": "Sea Trials",
-             "v0.4.0": "Harbor Pilot", "v0.5.0": "Fleet", "v1.0.0": "Maiden Voyage"}
-CODENAME_WHY = {"Keel": "the first beam of a ship: everything else is built on it",
-                "Compass": "finds the right source for every answer",
-                "Sea Trials": "a ship is tested at sea before handover: live, and measured",
-                "Harbor Pilot": "the pilot who guides a ship into port: ready for a customer pilot",
-                "Fleet": "many agents working together, plus a console and the cloud",
-                "Maiden Voyage": "the first real trip: v1.0.0, launch"}
-FEATURE_NAMES = {"F01": "ShipReady Core", "F02": "Smart Chunking", "F03": "Folder Import", "F04": "Model Connect",
-                 "F05": "Structured Replies", "F06": "Cost Meter", "F07": "Knowledge Index", "F08": "Source Finder",
-                 "F09": "Cited Answers", "F10": "Notion Sync", "F11": "Model Gateway", "F12": "ShipReady Cloud",
-                 "F13": "Retrieval Scorecard", "F14": "AI Judge", "F15": "Go-Live Brief", "F16": "Pilot Playbook",
-                 "F17": "Injection Shield", "F22": "Triage Agent", "F23": "ShipReady MCP", "F20": "Vector Vault",
-                 "F28": "Agent Crew", "F26": "Customer Console", "F29": "Night Watch", "F24": "Quickstart",
-                 "F19": "Ops Radar", "F18": "PII Guard", "F27": "Precision Search", "F30": "ShipReady for Slack"}
-assert set(FEATURE_NAMES) == {f["id"] for f in features["features"]}
-for f in features["features"]:
-    f["name"] = FEATURE_NAMES[f["id"]]
+# ---------------- Release names (user's request, 2026-12-07; feature names dropped 2026-12-08) ----------------
+# Each weekly release keeps its semver number and gets a descriptive name for launch posts ("This week I shipped
+# ShipReady v0.2.0, a Grounded RAG Engine: ..."). Features keep their plain technical titles.
+# Names follow each release's content after the 9 Dec restart (contents moved about one release later).
+RELEASE_NAMES = {"v0.1.0": "AI Document Pipeline", "v0.2.0": "Reliable LLM Core", "v0.3.0": "Grounded RAG Engine",
+                 "v0.4.0": "Go-Live Evaluation Suite", "v0.5.0": "Pilot-Ready Agent Toolkit",
+                 "v1.0.0": "Production AI Deployment Kit"}
 for r in features["releases"]:
-    r["codename"] = CODENAMES[r["version"]]
-    r["codename_why"] = CODENAME_WHY[r["codename"]]
+    r["codename"] = RELEASE_NAMES[r["version"]]
 for d in curriculum["days"]:
-    if d.get("ship"):
-        d["ship"]["name"] = FEATURE_NAMES[d["ship"]["id"]]
     if d.get("release"):
-        d["release"]["codename"] = CODENAMES[d["release"]["version"]]
+        d["release"]["codename"] = RELEASE_NAMES[d["release"]["version"]]
 
 DST.mkdir(parents=True, exist_ok=True)
 (DST / "curriculum.json").write_text(json.dumps(curriculum, indent=1, ensure_ascii=False) + "\n")

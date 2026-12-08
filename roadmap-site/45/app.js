@@ -47,10 +47,10 @@ const SCHEDULE_NAMES = {
   depth: "Depth day (no new feature: learn, live drill, explain)",
   sunday: "Sunday (lighter, release day)",
   light: "Holiday (light: about 2 hours in total)",
-  setup: "Day 2: functions + F01 (a full Sunday)",
+  setup: "Day 2: first day at the company: functions + F01",
 };
 
-const DAY_TAGS = { review: " · lighter", depth: " · depth day", light: " · light day", setup: " · F01 day", launch: " · launch day" };
+const DAY_TAGS = { review: " · lighter", depth: " · depth day", light: " · light day", setup: " · first day at the company", launch: " · launch day" };
 
 function dateForDay(startDate, day) {
   const date = new Date(startDate + "T00:00:00");
@@ -147,17 +147,18 @@ function renderCurriculum(curriculum, resources) {
         ? `<ol class="res">${res.map(resourceItem).join("")}</ol>`
         : `<p class="muted">No new resources: review, practise and catch up.</p>`;
       return `<details class="day" id="day-${d.day}">
-        <summary><span class="dnum">Day ${d.day}</span><span class="dgoal">${escapeHtml(d.goal)}</span><span class="dtype">${dateForDay(curriculum.start_date, d.day)}${DAY_TAGS[d.type] || ""}${d.times ? ` · ${d.times.total_label}` : ""}</span></summary>
+        <summary><span class="dnum">Day ${d.day}</span><span class="dgoal">${escapeHtml(d.goal)}</span><span class="dtype">${d.date_label ? escapeHtml(d.date_label) : dateForDay(curriculum.start_date, d.day)}${DAY_TAGS[d.type] || ""}${d.times ? ` · ${d.times.total_label}` : ""}</span></summary>
         <div class="day-body">
           <div><h4>${d.times ? timedHeading(d.times.learn_label) : "Learn (in this order)"}</h4>
             ${d.times && d.times.learn_exact_label ? `<p class="muted learn-sum">The resources below add up to ${escapeHtml(d.times.learn_exact_label)}${d.times.learn_exact_label !== d.times.learn_label.split(" - ")[1] ? `, rounded up to ${escapeHtml(d.times.learn_label.split(" - ")[1])} for the timetable` : ""}.</p>` : ""}
             ${learn}</div>
           <div><h4>${d.times ? timedHeading(d.times.build_label) : "Build"}</h4>
-            ${d.ship ? `<div class="ship"><span class="ship-k">Ship today</span><a href="${ISSUE_URL(d.ship.issue)}" target="_blank" rel="noopener">${d.ship.id} ${d.ship.name ? `<b>${escapeHtml(d.ship.name)}</b>: ` : ""}${escapeHtml(d.ship.title)}${d.ship.issue ? ` (#${d.ship.issue})` : ""}</a><span class="ship-r">→ ${d.ship.release}</span></div>` : ""}
+            ${d.ship ? `<div class="ship"><span class="ship-k">Ship today</span><a href="${ISSUE_URL(d.ship.issue)}" target="_blank" rel="noopener">${d.ship.id} ${d.ship.name ? `<b>${escapeHtml(d.ship.name)}</b>: ` : ""}${escapeHtml(d.ship.title)}${d.ship.issue ? ` (#${d.ship.issue})` : ""}</a><span class="ship-r">→ ${d.ship.release}</span></div>${d.ship.ticket ? `<div class="task"><b>Ticket from ${escapeHtml(d.ship.ticket.from)}</b>${escapeHtml(d.ship.ticket.context)}</div>` : ""}` : ""}
             ${d.release ? `<div class="ship release"><span class="ship-k">Release day</span><a href="https://github.com/${REPO}/releases" target="_blank" rel="noopener">${d.release.version}${d.release.codename ? ` “${escapeHtml(d.release.codename)}”` : ""}: ${escapeHtml(d.release.title)}</a></div>` : ""}
             ${d.exercism ? `<div class="task exercism"><b>Exercism: yesterday's exercise, the next morning (${d.type === "light" ? "optional, " : ""}15–20 min, no AI)</b><a href="${escapeHtml(d.exercism.url)}" target="_blank" rel="noopener">${escapeHtml(d.exercism.slug)}</a> · ${escapeHtml(d.exercism.why)}<code class="excmd">exercism download --track=python --exercise=${escapeHtml(d.exercism.slug)}</code></div>` : ""}
             <div class="task"><b>Topics</b>${d.topics.map(escapeHtml).join(" · ")}</div>
             <div class="task"><b>${d.ship ? "Feature" : "Tasks"}</b>${escapeHtml(d.build)}</div>
+            ${d.company && d.company.length ? `<div class="task"><b>Company (simulation)</b><ul>${d.company.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul></div>` : ""}
             <div class="task"><b>Shipped when</b>${escapeHtml(d.deliverable)}</div>
             <div class="task"><b>Job hunt slot</b>${escapeHtml(d.job_hunt)}</div>
             ${d.schedule ? `<div class="task timetable"><b>Today's timetable (${escapeHtml(d.times.total_label)} of work)</b><table><tbody>${d.schedule.map(([t, a]) => `<tr><td>${t}</td><td>${escapeHtml(a)}</td></tr>`).join("")}</tbody></table></div>` : ""}

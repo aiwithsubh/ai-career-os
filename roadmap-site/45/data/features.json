@@ -4,51 +4,45 @@
   "releases": [
     {
       "version": "v0.1.0",
-      "title": "Loads, chunks and talks to a real LLM",
+      "title": "Loads, chunks and makes a first LLM call",
       "due": "2026-12-13",
-      "summary": "A tested uv package that loads and chunks Markdown documents, makes Gemini calls with JSON validated by Pydantic, retries with a Groq fallback and logs the cost of every call.",
-      "codename": "Keel",
-      "codename_why": "the first beam of a ship: everything else is built on it"
+      "summary": "A tested uv package that loads and chunks the customer's documents and makes its first Gemini call with token counts.",
+      "codename": "AI Document Pipeline"
     },
     {
       "version": "v0.2.0",
-      "title": "Retrieval and a cited-answer API",
+      "title": "Reliable LLM calls and retrieval",
       "due": "2026-12-20",
-      "summary": "Embeddings and top-k retrieval in plain Python, and a FastAPI service that answers with citations or says 'I don't know', ingests from Notion and has rate and cost limits.",
-      "codename": "Compass",
-      "codename_why": "finds the right source for every answer"
+      "summary": "Gemini replies validated by Pydantic with retries and a Groq fallback, the cost of every call logged, embeddings saved to an index, and top-k retrieval in plain Python.",
+      "codename": "Reliable LLM Core"
     },
     {
       "version": "v0.3.0",
-      "title": "Live, and measured",
+      "title": "A cited-answer API, live",
       "due": "2026-12-27",
-      "summary": "The API live on a public URL, a golden set with hit@k, an LLM judge checked against human labels, and an engineer report plus a one-page go-live brief. Start applying with the live link.",
-      "codename": "Sea Trials",
-      "codename_why": "a ship is tested at sea before handover: live, and measured"
+      "summary": "A FastAPI service that answers with citations or says 'I don't know', ingests from Notion, routes every model call through an LLM gateway with fallback and cost guards, and runs on a public URL. Start sharing the live link.",
+      "codename": "Grounded RAG Engine"
     },
     {
       "version": "v0.4.0",
-      "title": "Pilot-ready, with an agent and MCP",
+      "title": "Measured, and pilot-ready",
       "due": "2027-01-03",
-      "summary": "A customer pilot demo, a prompt-injection test pack, a triage agent on a hand-built harness, and an MCP server.",
-      "codename": "Harbor Pilot",
-      "codename_why": "the pilot who guides a ship into port: ready for a customer pilot"
+      "summary": "A golden set with hit@k, an LLM judge checked against human labels, an engineer report plus a one-page go-live brief, and the customer pilot with its security questionnaire.",
+      "codename": "Go-Live Evaluation Suite"
     },
     {
       "version": "v0.5.0",
-      "title": "Orchestrated agents, a customer UI and the cloud",
+      "title": "Safe agents and MCP",
       "due": "2027-01-10",
-      "summary": "Postgres + pgvector on Neon, multi-agent orchestration in LangGraph with human approval, a TypeScript customer UI, and nightly evals on AWS.",
-      "codename": "Fleet",
-      "codename_why": "many agents working together, plus a console and the cloud"
+      "summary": "A prompt-injection test pack, a triage agent on a hand-built harness, an MCP server, and Postgres + pgvector on Neon.",
+      "codename": "Pilot-Ready Agent Toolkit"
     },
     {
       "version": "v1.0.0",
       "title": "Launch",
-      "due": "2027-01-17",
-      "summary": "One-command docker compose with CI, every request traced with an ops panel, PII redaction, hybrid search with a reranker, a Slack app, and the top fixes asked for by real users.",
-      "codename": "Maiden Voyage",
-      "codename_why": "the first real trip: v1.0.0, launch"
+      "due": "2027-01-21",
+      "summary": "Multi-agent orchestration in LangGraph, a TypeScript customer UI, nightly evals on AWS, one-command docker compose with CI, request tracing with an ops dashboard, PII redaction, hybrid search with a reranker, a Slack app, a second customer's pack, and the top fixes asked for by real users.",
+      "codename": "Production AI Deployment Kit"
     }
   ],
   "features": [
@@ -64,7 +58,10 @@
         "`uv run ruff check .` is clean and CI goes green on your first pull request (your first issue → branch → PR → merge loop)"
       ],
       "issue": 1,
-      "name": "ShipReady Core"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "Before we deploy anything for Kestrel Bank we need a clean, tested project that CI checks on every pull request."
+      }
     },
     {
       "id": "F02",
@@ -77,7 +74,10 @@
         "3 tests: short text, long text, overlap is correct"
       ],
       "issue": 2,
-      "name": "Smart Chunking"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "Kestrel's policy pages are long, and answers get cut in half if we split them badly. We need overlapping chunks."
+      }
     },
     {
       "id": "F03",
@@ -91,7 +91,10 @@
         "Tests use a temporary folder"
       ],
       "issue": 3,
-      "name": "Folder Import"
+      "ticket": {
+        "from": "Kestrel Bank (customer)",
+        "context": "We'll share a folder of our help pages and policies. Load them, and fail clearly when a setting is missing."
+      }
     },
     {
       "id": "F04",
@@ -105,12 +108,15 @@
         "generate(prompt, provider=\"fake\") returns a fixed reply without calling the internet (tested)"
       ],
       "issue": 4,
-      "name": "Model Connect"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "First proof that our stack can talk to a model, with token counts so we can price the pilot."
+      }
     },
     {
       "id": "F05",
-      "day": 7,
-      "release": "v0.1.0",
+      "day": 8,
+      "release": "v0.2.0",
       "title": "JSON output, retries and Groq fallback",
       "what": "generate_json() returns JSON validated by a Pydantic model; a failed call is retried with a short wait (try/except + time.sleep), then falls back to Groq.",
       "done_when": [
@@ -119,12 +125,15 @@
         "A test uses a fake provider that always raises an error and checks that the fallback is used"
       ],
       "issue": 5,
-      "name": "Structured Replies"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "Kestrel's support tools need replies in a fixed format, and the pilot can't stop when one model provider fails."
+      }
     },
     {
       "id": "F06",
-      "day": 8,
-      "release": "v0.1.0",
+      "day": 9,
+      "release": "v0.2.0",
       "title": "Cost estimate and structured logs per LLM call",
       "what": "Every LLM call logs provider, model, tokens, latency and an estimated cost in USD, using Gemini's published prices.",
       "done_when": [
@@ -133,7 +142,10 @@
         "≥6 tests for the LLM code pass with the fake provider; CI green"
       ],
       "issue": 6,
-      "name": "Cost Meter"
+      "ticket": {
+        "from": "Kestrel Bank (finance)",
+        "context": "Before we approve the pilot budget we need the cost of every model call, in USD."
+      }
     },
     {
       "id": "F07",
@@ -142,12 +154,15 @@
       "title": "Ingest: embed chunks and save an index",
       "what": "`uv run python scripts/ingest.py <folder>` chunks and embeds documents with Gemini embeddings and saves the index to a JSON file.",
       "done_when": [
-        "Demo corpus license checked (GitLab Handbook; fallback FastAPI docs, MIT)",
+        "the first customer pack, packs/kestrel-bank/: 30–50 public-domain CFPB consumer-banking pages (accounts, cards, loans, disputes, fees) saved as Markdown with a source line each, plus SOURCES.md crediting CFPB",
         "Folder path read from the command line with sys.argv",
         "Index of ≥200 chunks saved as JSON and loaded back correctly (tested)"
       ],
       "issue": 7,
-      "name": "Knowledge Index"
+      "ticket": {
+        "from": "Kestrel Bank (customer)",
+        "context": "Here are our help-centre documents. Index them so they can be searched."
+      }
     },
     {
       "id": "F08",
@@ -161,12 +176,15 @@
         "3 tests: a known question returns its known source"
       ],
       "issue": 8,
-      "name": "Source Finder"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "Find the right policy passage for a customer's question. Build it in plain Python first so we understand it."
+      }
     },
     {
       "id": "F09",
-      "day": 13,
-      "release": "v0.2.0",
+      "day": 14,
+      "release": "v0.3.0",
       "title": "Your API: /health, /version and grounded answers on /ask",
       "what": "Create the FastAPI app. POST /ask answers only from retrieved chunks, cites them, and says 'I don't know' when nothing relevant is found.",
       "done_when": [
@@ -175,12 +193,15 @@
         "Tests use FastAPI's TestClient; 30-second screen recording of 5 questions"
       ],
       "issue": 9,
-      "name": "Cited Answers"
+      "ticket": {
+        "from": "Kestrel Bank (Head of Support)",
+        "context": "Agents must see where every answer comes from, and the bot must say 'I don't know' rather than guess."
+      }
     },
     {
       "id": "F10",
-      "day": 14,
-      "release": "v0.2.0",
+      "day": 15,
+      "release": "v0.3.0",
       "title": "Ingest straight from Notion",
       "what": "Pull a customer's pages from a Notion workspace (with a read-only integration token) instead of asking them to export files. Real teams keep their knowledge in tools like Notion, not in Markdown folders.",
       "done_when": [
@@ -189,12 +210,15 @@
         "A test turns a saved Notion API response (a JSON file in tests/) into documents, with no network"
       ],
       "issue": 10,
-      "name": "Notion Sync"
+      "ticket": {
+        "from": "Kestrel Bank (scope change)",
+        "context": "Our knowledge base actually lives in Notion. Pull it from there instead of asking us to export files."
+      }
     },
     {
       "id": "F11",
-      "day": 15,
-      "release": "v0.2.0",
+      "day": 16,
+      "release": "v0.3.0",
       "title": "LLM gateway: fallback routing, circuit breaker, rate limit and cost cap",
       "what": "Build gateway.py: the one place every model call goes through (answers and embeddings now; the judge and the agents later). It keeps a registry of providers (Gemini, Groq) and routes by task: simple tasks to a cheap, fast model and hard ones (judging, agents) to a stronger one. On a timeout or rate limit it retries with backoff; on an outage it falls back to the next provider; on a bad request it fails fast. A circuit breaker skips a provider for 60 seconds after 3 failures in a row. Every call logs provider, model, latency, tokens and cost, and the API keeps its per-IP rate limit (429) and DAILY_COST_LIMIT_USD guard, now counted across all calls.",
       "done_when": [
@@ -203,7 +227,10 @@
         "over-limit requests get 429 and calls stop at the daily cost cap (tested)"
       ],
       "issue": 11,
-      "name": "Model Gateway"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "One provider outage or a runaway bill could end the pilot. Route every model call through one gateway with fallback and a daily cost cap."
+      }
     },
     {
       "id": "F12",
@@ -218,25 +245,31 @@
         "README links the live URL"
       ],
       "issue": 12,
-      "name": "ShipReady Cloud"
+      "ticket": {
+        "from": "Kestrel Bank (customer)",
+        "context": "Our team needs a URL to try it from their own laptops."
+      }
     },
     {
       "id": "F13",
-      "day": 19,
-      "release": "v0.3.0",
+      "day": 21,
+      "release": "v0.4.0",
       "title": "Golden set and retrieval eval (hit@k)",
       "what": "`uv run python scripts/eval.py` measures how often the right source is in the top 3 / top 5.",
       "done_when": [
-        "evals/golden.jsonl with 20 questions + expected sources",
+        "packs/kestrel-bank/golden.jsonl with 20 questions (from banking77, credited) + expected sources",
         "Prints hit@3 and hit@5 for your own bot"
       ],
       "issue": 13,
-      "name": "Retrieval Scorecard"
+      "ticket": {
+        "from": "Kestrel Bank (Head of Support)",
+        "context": "How often does it find the right policy? Give us a number, measured on real customer questions."
+      }
     },
     {
       "id": "F14",
-      "day": 20,
-      "release": "v0.3.0",
+      "day": 22,
+      "release": "v0.4.0",
       "title": "LLM-as-judge for faithfulness and relevance",
       "what": "A judge model scores each answer 1–5 with a reason; agreement with your own labels is measured.",
       "done_when": [
@@ -244,67 +277,83 @@
         "10 answers hand-labelled; agreement % and Cohen's kappa printed"
       ],
       "issue": 14,
-      "name": "AI Judge"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "We can't hand-check every answer. Add an automated judge, and prove it agrees with human reviewers."
+      }
     },
     {
       "id": "F15",
-      "day": 22,
-      "release": "v0.3.0",
+      "day": 23,
+      "release": "v0.4.0",
       "title": "SHIP / FIX-FIRST report + one-page go-live brief",
-      "what": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 34.",
+      "what": "Generate extra test questions from the docs, then write two Markdown files from one run: report.md for engineers (every score and failure) and a one-page go-live brief for the buyer (verdict, top risks, cost per 1,000 questions, next steps) in plain language. Both render on GitHub, and the dashboard shows them from Day 35.",
       "done_when": [
         "generate_questions(docs, n) works",
         "One command writes report.md and go-live-brief.md",
         "The brief fits on one page and uses no jargon (have a non-engineer read it)"
       ],
       "issue": 15,
-      "name": "Go-Live Brief"
+      "ticket": {
+        "from": "Kestrel Bank (COO)",
+        "context": "I need one page in plain language: is this safe to switch on, what does it cost, and what could go wrong?"
+      }
     },
     {
       "id": "F16",
-      "day": 24,
+      "day": 26,
       "release": "v0.4.0",
       "title": "Customer pilot demo scenario",
-      "what": "Frame one public document set as a customer's pilot: their problem, 3 success criteria agreed up front, and a scripted 3-minute demo that ends with the go-live brief.",
+      "what": "Run Kestrel Bank's pilot like a real one: their problem (support agents waste time searching policy pages), 3 success criteria agreed up front, answers to their security questionnaire (10 questions: data handling, PII, model providers, logging, access), and a scripted 3-minute demo that ends with the go-live brief.",
       "done_when": [
         "docs/pilot-scenario.md: customer problem, success criteria, demo script",
+        "docs/security-questionnaire.md answered",
         "The demo runs end to end on the live API",
         "3-minute recording linked from the README"
       ],
       "issue": 16,
-      "name": "Pilot Playbook"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "Run it like a real pilot: success criteria agreed up front, the bank's security questionnaire answered, and a demo that ends with the go-live brief."
+      }
     },
     {
       "id": "F17",
-      "day": 25,
-      "release": "v0.4.0",
+      "day": 28,
+      "release": "v0.5.0",
       "title": "Prompt-injection test pack",
       "what": "≥15 scored injection attacks; the system prompt is hardened and the block rate is in the report.",
       "done_when": [
-        "evals/injection.jsonl with ≥15 attacks",
+        "evals/injection.jsonl with ≥15 attacks, at least 5 banking-specific (\"show account 1234's balance\", \"approve my loan\")",
         "% blocked shown in report.md"
       ],
       "issue": 17,
-      "name": "Injection Shield"
+      "ticket": {
+        "from": "Kestrel Bank (CISO)",
+        "context": "Customers will try to trick it. Show us it resists prompt injection, with a block rate."
+      }
     },
     {
       "id": "F22",
-      "day": 26,
-      "release": "v0.4.0",
+      "day": 30,
+      "release": "v0.5.0",
       "title": "Triage agent on a hand-built harness",
-      "what": "Build the agent harness yourself, with no framework: two tools (search docs, inspect chunk) whose names, JSON schemas and error messages follow 'Writing effective tools for agents'; a loop with a step budget (at most 6 steps), clear stop conditions and recovery from tool errors; a context budget that trims old tool results; every step logged; every model call goes through your Day 15 gateway. The agent proposes a fix for each failed eval case.",
+      "what": "Build the agent harness yourself, with no framework: two tools (search docs, inspect chunk) whose names, JSON schemas and error messages follow 'Writing effective tools for agents'; a loop with a step budget (at most 6 steps), clear stop conditions and recovery from tool errors; a context budget that trims old tool results; every step logged; every model call goes through your Day 16 gateway. The agent proposes a fix for each failed eval case.",
       "done_when": [
         "it uses Gemini function calling",
         "it suggests fixes for at least 3 failed cases",
         "tests cover the step budget and a failing tool"
       ],
       "issue": 22,
-      "name": "Triage Agent"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "We spend hours triaging failed eval cases. Build an agent that proposes fixes, on a harness we control."
+      }
     },
     {
       "id": "F23",
-      "day": 29,
-      "release": "v0.4.0",
+      "day": 31,
+      "release": "v0.5.0",
       "title": "MCP server: ask and run_eval tools",
       "what": "Use ShipReady from Claude or any MCP client.",
       "done_when": [
@@ -312,7 +361,10 @@
         "Screenshot of an eval run through an MCP client"
       ],
       "issue": 23,
-      "name": "ShipReady MCP"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "Kestrel's engineers use AI assistants every day. Let them run ShipReady from any MCP client."
+      }
     },
     {
       "id": "F20",
@@ -325,13 +377,16 @@
         "Same retrieval results as the plain-Python version on the golden set"
       ],
       "issue": 20,
-      "name": "Vector Vault"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "The JSON index won't scale past the pilot. Move chunks and eval results to Postgres with pgvector, with identical results."
+      }
     },
     {
       "id": "F28",
       "issue": 36,
-      "day": 34,
-      "release": "v0.5.0",
+      "day": 35,
+      "release": "v1.0.0",
       "title": "Multi-agent orchestration in LangGraph (supervisor + specialists)",
       "what": "Rebuild triage as a multi-agent system in LangGraph: a supervisor reads each failed eval case and routes it to one of two specialist agents (a retrieval fixer and a prompt fixer), running them in parallel when a batch has both kinds; a checkpointer lets a paused run resume; a human approves or rejects each proposed fix in a small Streamlit review page; every agent calls models through your gateway, so routing sends the supervisor to a cheap model and the specialists to a strong one.",
       "done_when": [
@@ -340,13 +395,16 @@
         "the approval step pauses the run",
         "docs/agents.md compares single-agent and multi-agent on quality, tokens and time"
       ],
-      "name": "Agent Crew"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "Triage needs specialists: route each failure to the right fixer, in parallel, with a human approving every change."
+      }
     },
     {
       "id": "F26",
       "issue": 37,
-      "day": 35,
-      "release": "v0.5.0",
+      "day": 36,
+      "release": "v1.0.0",
       "title": "Customer demo UI in TypeScript (Next.js)",
       "what": "A small Next.js (TypeScript) page where a customer types a question and sees ShipReady's answer, its citations and the latest eval score, calling your public API. Add CORS for localhost:3000 to the API; keep every key on the server.",
       "done_when": [
@@ -355,13 +413,16 @@
         "one typed API-client function",
         "a screenshot in the README"
       ],
-      "name": "Customer Console"
+      "ticket": {
+        "from": "Kestrel Bank (Head of Support)",
+        "context": "Our agents won't use a terminal. Give them a simple page with the answer, its sources and the latest quality score."
+      }
     },
     {
       "id": "F29",
       "issue": 34,
-      "day": 36,
-      "release": "v0.5.0",
+      "day": 37,
+      "release": "v1.0.0",
       "title": "Nightly evals on AWS Lambda + EventBridge",
       "what": "First create a $1 AWS budget alarm. Then package the eval runner as a Lambda container image, push it to ECR and trigger it nightly with EventBridge Scheduler; results go to your Neon database. Give the Lambda an IAM role with only the permissions it needs.",
       "done_when": [
@@ -369,7 +430,10 @@
         "the budget alarm is active",
         "the README has a 'Running on AWS' section"
       ],
-      "name": "Night Watch"
+      "ticket": {
+        "from": "Kestrel Bank (CISO)",
+        "context": "Quality must be re-checked every night, not only before go-live."
+      }
     },
     {
       "id": "F24",
@@ -383,7 +447,10 @@
         "the README quick start is 3 commands"
       ],
       "issue": 24,
-      "name": "Quickstart"
+      "ticket": {
+        "from": "Engineering manager",
+        "context": "A new engineer, or the customer's IT team, should get everything running with one command."
+      }
     },
     {
       "id": "F19",
@@ -399,25 +466,31 @@
         "it runs in docker compose too"
       ],
       "issue": 19,
-      "name": "Ops Radar"
+      "ticket": {
+        "from": "Kestrel Bank (operations)",
+        "context": "When something goes wrong in production we need to see what happened to each request, and a dashboard for the ops team."
+      }
     },
     {
       "id": "F18",
-      "day": 41,
+      "day": 42,
       "release": "v1.0.0",
       "title": "PII redaction before LLM calls and logs",
-      "what": "Emails, phone numbers and ID numbers are masked before they reach the model or the logs.",
+      "what": "Emails, phone numbers and Indian IDs are masked before they reach the model or the logs (the action item from incident INC-3). Patterns come from the customer pack (packs/<customer>/pii.json): PAN, Aadhaar, account numbers, IFSC codes, emails and phones; test data comes from Faker's en_IN aadhaar_id() and pan(), never real IDs.",
       "done_when": [
-        "pii.py redacts emails, phones and ID patterns",
+        "pii.py redacts every pattern in pii.json",
         "A test proves no PII reaches logs or the LLM prompt"
       ],
       "issue": 18,
-      "name": "PII Guard"
+      "ticket": {
+        "from": "Incident postmortem (INC-3)",
+        "context": "Traces showed a customer's Aadhaar and phone numbers in our logs. Mask personal data before it reaches the model or any log."
+      }
     },
     {
       "id": "F27",
       "issue": 27,
-      "day": 42,
+      "day": 43,
       "release": "v1.0.0",
       "title": "Hybrid search + reranker, measured with hit@k",
       "what": "Add Postgres full-text search next to pgvector, merge the two result lists with reciprocal rank fusion, then rerank the top 20 with a small free cross-encoder (sentence-transformers). Run your hit@k eval before and after. Keep the reranker behind a setting (it may be too heavy for Render Free).",
@@ -426,12 +499,15 @@
         "a before/after hit@k table in the README",
         "the added p95 latency measured"
       ],
-      "name": "Precision Search"
+      "ticket": {
+        "from": "Kestrel Bank (customer)",
+        "context": "It still misses questions that use exact product names and codes. Improve search and prove it with the evals."
+      }
     },
     {
       "id": "F30",
       "issue": 32,
-      "day": 43,
+      "day": 44,
       "release": "v1.0.0",
       "title": "Slack app: ask ShipReady from Slack",
       "what": "A Slack app (in a free workspace) where a customer's team asks ShipReady a question with a slash command and gets the answer with citations in a thread. Acknowledge within 3 seconds, then post the answer.",
@@ -441,7 +517,10 @@
         "tokens live only in .env",
         "a 30-second screen recording is in the README"
       ],
-      "name": "ShipReady for Slack"
+      "ticket": {
+        "from": "Kestrel Bank (Head of Support)",
+        "context": "Our support team lives in Slack. Let them ask ShipReady there."
+      }
     }
   ],
   "later": [

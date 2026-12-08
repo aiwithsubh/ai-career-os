@@ -10,7 +10,7 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R001",
   "order": 1
  },
@@ -25,7 +25,7 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R002",
   "order": 2
  },
@@ -40,7 +40,7 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R003",
   "order": 3
  },
@@ -55,7 +55,7 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R004",
   "order": 4
  },
@@ -69,7 +69,7 @@
   "channel": "Programming with Mosh",
   "duration": "1h 0m",
   "plan_minutes": 60,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R005",
   "order": 5
  },
@@ -83,7 +83,7 @@
   "channel": "freeCodeCamp.org",
   "duration": "1h 8m",
   "plan_minutes": 68,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R006",
   "order": 6
  },
@@ -98,7 +98,7 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R007",
   "order": 7
  },
@@ -112,7 +112,7 @@
   "channel": "Easy AI & Python",
   "duration": "5 min",
   "plan_minutes": 5,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R008",
   "order": 8
  },
@@ -127,7 +127,7 @@
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R009",
   "order": 9
  },
@@ -142,7 +142,7 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R010",
   "order": 10
  },
@@ -157,7 +157,7 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R011",
   "order": 11
  },
@@ -171,7 +171,7 @@
   "channel": "Anthropic",
   "duration": "28 min",
   "plan_minutes": 28,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R012",
   "order": 12
  },
@@ -186,7 +186,7 @@
   "duration": "~27 min read",
   "http_status": 200,
   "plan_minutes": 27,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R013",
   "order": 13
  },
@@ -200,7 +200,7 @@
   "channel": "CS50",
   "duration": "1h 46m",
   "plan_minutes": 106,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R014",
   "order": 14
  },
@@ -214,7 +214,7 @@
   "channel": "CS50",
   "duration": "part 1 of 2: 0:00:00 to 0:57:02 = 57 min",
   "plan_minutes": 57,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R015",
   "order": 15
  },
@@ -229,21 +229,21 @@
   "duration": "~12 min read",
   "http_status": 200,
   "plan_minutes": 12,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R016",
   "order": 16
  },
  {
   "day": 3,
   "url": "https://www.youtube.com/watch?v=LW7g1169v7w",
-  "why": "CS50P Lecture 3 (Exceptions): try/except/else and reprompting, which you need for clear errors tomorrow and for retries on Day 7.",
+  "why": "CS50P Lecture 3 (Exceptions): try/except/else and reprompting, which you need for clear errors tomorrow and for retries on Day 8.",
   "after_this_you_can": "Catch an error, raise your own with a helpful message, and keep a program from crashing.",
   "type": "video",
   "title": "CS50P - Lecture 3 - Exceptions",
   "channel": "CS50",
   "duration": "45 min",
   "plan_minutes": 45,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R017",
   "order": 17
  },
@@ -257,7 +257,7 @@
   "channel": "CS50",
   "duration": "1h 17m",
   "plan_minutes": 77,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R018",
   "order": 18
  },
@@ -272,7 +272,7 @@
   "duration": "~18 min read",
   "http_status": 200,
   "plan_minutes": 18,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R019",
   "order": 19
  },
@@ -286,7 +286,7 @@
   "channel": "CS50",
   "duration": "part 2 of 2: 0:57:02 to end = 24 min",
   "plan_minutes": 24,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R020",
   "order": 20
  },
@@ -300,7 +300,7 @@
   "channel": "CS50",
   "duration": "1h 32m",
   "plan_minutes": 92,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R021",
   "order": 21
  },
@@ -315,7 +315,7 @@
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R022",
   "order": 22
  },
@@ -329,7 +329,7 @@
   "channel": "CS50",
   "duration": "51 min",
   "plan_minutes": 51,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R023",
   "order": 23
  },
@@ -344,7 +344,7 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R024",
   "order": 24
  },
@@ -358,7 +358,7 @@
   "channel": "Corey Schafer",
   "duration": "35 min",
   "plan_minutes": 35,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R025",
   "order": 25
  },
@@ -373,7 +373,7 @@
   "duration": "~50 min read",
   "http_status": 200,
   "plan_minutes": 50,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R026",
   "order": 26
  },
@@ -387,7 +387,7 @@
   "channel": "Andrej Karpathy",
   "duration": "1h 0m",
   "plan_minutes": 60,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R027",
   "order": 27
  },
@@ -401,7 +401,7 @@
   "channel": "3Blue1Brown",
   "duration": "27 min",
   "plan_minutes": 27,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R028",
   "order": 28
  },
@@ -416,7 +416,7 @@
   "duration": "~42 min read",
   "http_status": 200,
   "plan_minutes": 42,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R029",
   "order": 29
  },
@@ -431,26 +431,26 @@
   "duration": "self-paced course, 1h 40m",
   "http_status": 200,
   "plan_minutes": 100,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R030",
   "order": 30
  },
  {
-  "day": 6,
+  "day": 7,
   "url": "https://www.youtube.com/watch?v=e4fwY9ZsxPw",
-  "why": "CS50P Lecture 8 (Object-Oriented Programming): classes and objects. Pydantic models (Day 7) and FastAPI request bodies are classes.",
+  "why": "CS50P Lecture 8 (Object-Oriented Programming): classes and objects. Pydantic models (Day 8) and FastAPI request bodies are classes.",
   "after_this_you_can": "Write a class with attributes and methods, and explain class vs object.",
   "type": "video",
   "title": "CS50P - Lecture 8 - Object-Oriented Programming",
   "channel": "CS50",
   "duration": "2h 48m",
   "plan_minutes": 168,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R031",
   "order": 31
  },
  {
-  "day": 6,
+  "day": 7,
   "url": "https://www.youtube.com/watch?v=6pgodt1mezg",
   "why": "CS50P Lecture 9 (Et Cetera): type hints, docstrings, list comprehensions and unpacking, which FastAPI, Pydantic and real codebases use everywhere.",
   "after_this_you_can": "Add type hints and docstrings, and write list and dict comprehensions.",
@@ -459,12 +459,12 @@
   "channel": "CS50",
   "duration": "2h 29m",
   "plan_minutes": 149,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R032",
   "order": 32
  },
  {
-  "day": 6,
+  "day": 7,
   "url": "https://www.youtube.com/watch?v=CqvZ3vGoGs0",
   "why": "Corey Schafer on imports and the standard library: watch first, then read the tutorial chapter for packages and __name__.",
   "after_this_you_can": "Split code into modules and import them correctly.",
@@ -473,12 +473,12 @@
   "channel": "Corey Schafer",
   "duration": "22 min",
   "plan_minutes": 22,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R033",
   "order": 33
  },
  {
-  "day": 6,
+  "day": 7,
   "url": "https://docs.python.org/3/tutorial/modules.html",
   "why": "The official tutorial on modules and packages: how Python finds the code you import, the root cause of most beginner import errors.",
   "after_this_you_can": "Fix 'ModuleNotFoundError' by understanding packages, __init__.py and the import path.",
@@ -488,12 +488,12 @@
   "duration": "~20 min read",
   "http_status": 200,
   "plan_minutes": 20,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R034",
   "order": 34
  },
  {
-  "day": 7,
+  "day": 8,
   "url": "https://www.youtube.com/watch?v=9N6a-VLBa2I",
   "why": "Corey Schafer on JSON: every LLM API speaks JSON.",
   "after_this_you_can": "Load, edit and save JSON in Python.",
@@ -502,12 +502,12 @@
   "channel": "Corey Schafer",
   "duration": "21 min",
   "plan_minutes": 21,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R035",
   "order": 35
  },
  {
-  "day": 7,
+  "day": 8,
   "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
   "why": "Anthropic's official interactive prompt-engineering tutorial: exercises, not just reading. Do chapters 1–4 today; come back to the rest when a prompt misbehaves.",
   "after_this_you_can": "Use roles, XML-style structure, examples and step-by-step instructions to make outputs reliable.",
@@ -517,12 +517,12 @@
   "duration": "chapters 1–4: ~1h 30m (UNVERIFIED estimate; the course states no length)",
   "http_status": 200,
   "plan_minutes": 90,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R036",
   "order": 36
  },
  {
-  "day": 7,
+  "day": 8,
   "url": "https://ai.google.dev/gemini-api/docs/structured-output",
   "why": "Official docs for JSON/structured output: the basis of ShipReady's LLM judge.",
   "after_this_you_can": "Force the model to return valid JSON that matches a schema.",
@@ -532,12 +532,12 @@
   "duration": "~28 min read",
   "http_status": 200,
   "plan_minutes": 28,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R037",
   "order": 37
  },
  {
-  "day": 7,
+  "day": 8,
   "url": "https://console.groq.com/docs/quickstart",
   "why": "Groq quickstart: the free fallback model ShipReady switches to when Gemini fails.",
   "after_this_you_can": "Get a free Groq key and make a chat completion call from Python.",
@@ -547,12 +547,12 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R038",
   "order": 38
  },
  {
-  "day": 7,
+  "day": 8,
   "url": "https://www.youtube.com/watch?v=yj-wSRJwrrc",
   "why": "Jason Liu's talk on why structured outputs with Pydantic matter for LLM apps. Watch first, then read the Pydantic and Gemini pages for the details.",
   "after_this_you_can": "Explain why you validate LLM output with a Pydantic model.",
@@ -561,12 +561,12 @@
   "channel": "AI Engineer",
   "duration": "18 min",
   "plan_minutes": 18,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R039",
   "order": 39
  },
  {
-  "day": 7,
+  "day": 8,
   "url": "https://docs.pydantic.dev/latest/concepts/models/",
   "why": "Pydantic's Models page: fields, validation and ValidationError, the heart of generate_json() and FastAPI request bodies.",
   "after_this_you_can": "Define a Pydantic model, validate data with it and handle a ValidationError.",
@@ -576,12 +576,12 @@
   "duration": "~38 min read",
   "http_status": 200,
   "plan_minutes": 38,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R040",
   "order": 40
  },
  {
-  "day": 7,
+  "day": 8,
   "url": "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/",
   "why": "AWS's classic article on exponential backoff and jitter: why retries wait longer each time and add randomness.",
   "after_this_you_can": "Explain and implement retries with a growing, randomised wait.",
@@ -591,12 +591,12 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R041",
   "order": 41
  },
  {
-  "day": 7,
+  "day": 8,
   "url": "https://docs.python.org/3/library/time.html",
   "why": "Python's time module: time.sleep() for today's retry waits, and time.perf_counter() for tomorrow's latency_ms.",
   "after_this_you_can": "Measure how long a call takes in milliseconds, correctly.",
@@ -606,12 +606,12 @@
   "duration": "~26 min read",
   "http_status": 200,
   "plan_minutes": 26,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R042",
   "order": 42
  },
  {
-  "day": 8,
+  "day": 9,
   "url": "https://www.youtube.com/watch?v=-ARI4Cz-awo",
   "why": "Corey Schafer on Python logging: production systems log, print() doesn't count.",
   "after_this_you_can": "Add leveled logs (INFO/ERROR) to your code instead of print statements.",
@@ -620,12 +620,12 @@
   "channel": "Corey Schafer",
   "duration": "14 min",
   "plan_minutes": 14,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R043",
   "order": 43
  },
  {
-  "day": 8,
+  "day": 9,
   "url": "https://ai.google.dev/gemini-api/docs/pricing",
   "why": "Gemini API pricing: the per-token prices behind ShipReady's cost estimate.",
   "after_this_you_can": "Turn input/output token counts into an estimated cost in USD.",
@@ -635,7 +635,7 @@
   "duration": "~83 min read",
   "http_status": 200,
   "plan_minutes": 83,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R044",
   "order": 44
  },
@@ -649,7 +649,7 @@
   "channel": "Fireship",
   "duration": "3 min",
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R045",
   "order": 45
  },
@@ -664,7 +664,7 @@
   "duration": "~29 min read",
   "http_status": 200,
   "plan_minutes": 29,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R046",
   "order": 46
  },
@@ -676,10 +676,10 @@
   "type": "article",
   "title": "Rate limits - Gemini API | Google AI Studio",
   "channel": "ai.google.dev",
-  "duration": "~10 min read",
+  "duration": "~11 min read",
   "http_status": 200,
-  "plan_minutes": 10,
-  "verified_on": "2026-12-06",
+  "plan_minutes": 11,
+  "verified_on": "2026-12-08",
   "id": "R047",
   "order": 47
  },
@@ -694,7 +694,7 @@
   "duration": "~35 min read",
   "http_status": 200,
   "plan_minutes": 35,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R048",
   "order": 48
  },
@@ -709,9 +709,39 @@
   "duration": "~46 min read",
   "http_status": 200,
   "plan_minutes": 46,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R049",
   "order": 49
+ },
+ {
+  "day": 10,
+  "url": "https://www.consumerfinance.gov/privacy/website-privacy-policy/",
+  "why": "CFPB's website policy: 'Information created by the CFPB is in the public domain', which is why Kestrel Bank's demo documents can live in a public repo (cite CFPB; skip third-party material on the site).",
+  "after_this_you_can": "Explain why a dataset is legal to use, and credit it correctly in SOURCES.md.",
+  "type": "article",
+  "title": "Website privacy policy (see 'Copyright and trademark') | Consumer Financial Protection Bureau",
+  "channel": "consumerfinance.gov",
+  "duration": "~5 min (the 'Copyright and trademark' section; checked in a browser 2026-12-08: the site refuses scripts)",
+  "plan_minutes": 5,
+  "http_status": "checked in a browser",
+  "verified_on": "2026-12-08",
+  "id": "R050",
+  "order": 50
+ },
+ {
+  "day": 10,
+  "url": "https://www.consumerfinance.gov/ask-cfpb/",
+  "why": "Ask CFPB: plain-language answers on bank accounts, cards, loans and disputes. Save 30–50 pages as Kestrel Bank's documents.",
+  "after_this_you_can": "Build a customer document pack from public-domain pages, each with its source line.",
+  "type": "article",
+  "title": "Ask CFPB | Consumer Financial Protection Bureau",
+  "channel": "consumerfinance.gov",
+  "duration": "~5 min to browse the topics (checked in a browser 2026-12-08: the site refuses scripts)",
+  "plan_minutes": 5,
+  "http_status": "checked in a browser",
+  "verified_on": "2026-12-08",
+  "id": "R051",
+  "order": 51
  },
  {
   "day": 11,
@@ -723,9 +753,9 @@
   "channel": "IBM Technology",
   "duration": "7 min",
   "plan_minutes": 7,
-  "verified_on": "2026-12-06",
-  "id": "R050",
-  "order": 50
+  "verified_on": "2026-12-08",
+  "id": "R052",
+  "order": 52
  },
  {
   "day": 11,
@@ -737,9 +767,9 @@
   "channel": "freeCodeCamp.org",
   "duration": "2h 33m",
   "plan_minutes": 153,
-  "verified_on": "2026-12-06",
-  "id": "R051",
-  "order": 51
+  "verified_on": "2026-12-08",
+  "id": "R053",
+  "order": 53
  },
  {
   "day": 11,
@@ -751,9 +781,9 @@
   "channel": "StatQuest with Josh Starmer",
   "duration": "10 min",
   "plan_minutes": 10,
-  "verified_on": "2026-12-06",
-  "id": "R052",
-  "order": 52
+  "verified_on": "2026-12-08",
+  "id": "R054",
+  "order": 54
  },
  {
   "day": 11,
@@ -765,9 +795,9 @@
   "channel": "3Blue1Brown",
   "duration": "14 min",
   "plan_minutes": 14,
-  "verified_on": "2026-12-06",
-  "id": "R053",
-  "order": 53
+  "verified_on": "2026-12-08",
+  "id": "R055",
+  "order": 55
  },
  {
   "day": 12,
@@ -779,9 +809,9 @@
   "channel": "freeCodeCamp.org",
   "duration": "2h 20m",
   "plan_minutes": 140,
-  "verified_on": "2026-12-06",
-  "id": "R054",
-  "order": 54
+  "verified_on": "2026-12-08",
+  "id": "R056",
+  "order": 56
  },
  {
   "day": 12,
@@ -794,9 +824,9 @@
   "duration": "~14 min read",
   "http_status": 200,
   "plan_minutes": 14,
-  "verified_on": "2026-12-06",
-  "id": "R055",
-  "order": 55
+  "verified_on": "2026-12-08",
+  "id": "R057",
+  "order": 57
  },
  {
   "day": 12,
@@ -808,9 +838,9 @@
   "channel": "Tech With Tim",
   "duration": "25 min",
   "plan_minutes": 25,
-  "verified_on": "2026-12-06",
-  "id": "R056",
-  "order": 56
+  "verified_on": "2026-12-08",
+  "id": "R058",
+  "order": 58
  },
  {
   "day": 12,
@@ -823,9 +853,9 @@
   "duration": "~22 min read",
   "http_status": 200,
   "plan_minutes": 22,
-  "verified_on": "2026-12-06",
-  "id": "R057",
-  "order": 57
+  "verified_on": "2026-12-08",
+  "id": "R059",
+  "order": 59
  },
  {
   "day": 12,
@@ -838,9 +868,9 @@
   "duration": "~14 min read",
   "http_status": 200,
   "plan_minutes": 14,
-  "verified_on": "2026-12-06",
-  "id": "R058",
-  "order": 58
+  "verified_on": "2026-12-08",
+  "id": "R060",
+  "order": 60
  },
  {
   "day": 12,
@@ -853,12 +883,27 @@
   "duration": "~12 min read",
   "http_status": 200,
   "plan_minutes": 12,
-  "verified_on": "2026-12-06",
-  "id": "R059",
-  "order": 59
+  "verified_on": "2026-12-08",
+  "id": "R061",
+  "order": 61
  },
  {
   "day": 13,
+  "url": "https://docs.docker.com/desktop/setup/install/mac-install/",
+  "why": "Docker Desktop install guide for Mac: a big download, so do it on setup day, not on deploy day.",
+  "after_this_you_can": "Install Docker Desktop and run a first container.",
+  "type": "article",
+  "title": "Install Docker Desktop on Mac | Docker Docs",
+  "channel": "docs.docker.com",
+  "duration": "~16 min read",
+  "http_status": 200,
+  "plan_minutes": 16,
+  "verified_on": "2026-12-08",
+  "id": "R062",
+  "order": 62
+ },
+ {
+  "day": 14,
   "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
   "why": "Anthropic's official guide to reducing hallucinations (quote-first, cite sources, allow 'I don't know').",
   "after_this_you_can": "Write a grounded answer prompt that cites sources and refuses when context is missing.",
@@ -868,12 +913,12 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-06",
-  "id": "R060",
-  "order": 60
+  "verified_on": "2026-12-08",
+  "id": "R063",
+  "order": 63
  },
  {
-  "day": 13,
+  "day": 14,
   "url": "https://www.youtube.com/watch?v=tLKKmouUams",
   "why": "freeCodeCamp FastAPI crash course (~1 hour): routes, path/query params, request bodies, the exact pieces of ShipReady's API.",
   "after_this_you_can": "Build and run a FastAPI app with GET/POST endpoints and auto docs.",
@@ -882,12 +927,12 @@
   "channel": "freeCodeCamp.org",
   "duration": "1h 5m",
   "plan_minutes": 65,
-  "verified_on": "2026-12-06",
-  "id": "R061",
-  "order": 61
+  "verified_on": "2026-12-08",
+  "id": "R064",
+  "order": 64
  },
  {
-  "day": 13,
+  "day": 14,
   "url": "https://fastapi.tiangolo.com/tutorial/testing/",
   "why": "FastAPI's testing guide: TestClient lets you test /health and /ask with pytest, no server needed.",
   "after_this_you_can": "Write pytest tests that call your API endpoints and check status codes and JSON.",
@@ -897,12 +942,12 @@
   "duration": "~13 min read",
   "http_status": 200,
   "plan_minutes": 13,
-  "verified_on": "2026-12-06",
-  "id": "R062",
-  "order": 62
+  "verified_on": "2026-12-08",
+  "id": "R065",
+  "order": 65
  },
  {
-  "day": 14,
+  "day": 15,
   "url": "https://www.youtube.com/watch?v=tb8gHvYlCFs",
   "why": "Corey Schafer on the requests library: how to call any web API from Python.",
   "after_this_you_can": "Call a public REST API, read status codes and parse the response.",
@@ -911,12 +956,12 @@
   "channel": "Corey Schafer",
   "duration": "25 min",
   "plan_minutes": 25,
-  "verified_on": "2026-12-06",
-  "id": "R063",
-  "order": 63
+  "verified_on": "2026-12-08",
+  "id": "R066",
+  "order": 66
  },
  {
-  "day": 14,
+  "day": 15,
   "url": "https://developers.notion.com/guides/notion-api/quick-start",
   "why": "Official Notion API quickstart: create a read-only integration token and fetch pages, which is how F10 pulls a customer's docs.",
   "after_this_you_can": "Create a Notion integration, share a page with it, and read that page's content from Python.",
@@ -926,12 +971,12 @@
   "duration": "~16 min read",
   "http_status": 200,
   "plan_minutes": 16,
-  "verified_on": "2026-12-06",
-  "id": "R064",
-  "order": 64
+  "verified_on": "2026-12-08",
+  "id": "R067",
+  "order": 67
  },
  {
-  "day": 14,
+  "day": 15,
   "url": "https://developers.notion.com/reference/intro",
   "why": "Notion API reference introduction: read the Pagination section (has_more, next_cursor), or you'll silently miss pages.",
   "after_this_you_can": "Fetch every page of results by following next_cursor until has_more is false.",
@@ -941,27 +986,27 @@
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-06",
-  "id": "R065",
-  "order": 65
+  "verified_on": "2026-12-08",
+  "id": "R068",
+  "order": 68
  },
  {
-  "day": 14,
+  "day": 15,
   "url": "https://developers.notion.com/guides/data-apis/working-with-page-content",
   "why": "Notion's guide to page content: pages are trees of blocks, and sub-pages are child blocks.",
   "after_this_you_can": "Read a page's blocks, turn them into text and find its sub-pages.",
   "type": "article",
   "title": "Working with page content - Notion Docs",
   "channel": "developers.notion.com",
-  "duration": "~34 min read",
+  "duration": "~35 min read",
   "http_status": 200,
-  "plan_minutes": 34,
-  "verified_on": "2026-12-06",
-  "id": "R066",
-  "order": 66
+  "plan_minutes": 35,
+  "verified_on": "2026-12-08",
+  "id": "R069",
+  "order": 69
  },
  {
-  "day": 15,
+  "day": 16,
   "url": "https://fastapi.tiangolo.com/tutorial/body/",
   "why": "Official FastAPI docs on request bodies with Pydantic: input validation is a security must-have.",
   "after_this_you_can": "Validate incoming JSON with Pydantic models and return clean errors.",
@@ -971,12 +1016,12 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-06",
-  "id": "R067",
-  "order": 67
+  "verified_on": "2026-12-08",
+  "id": "R070",
+  "order": 70
  },
  {
-  "day": 15,
+  "day": 16,
   "url": "https://fastapi.tiangolo.com/tutorial/handling-errors/",
   "why": "Official FastAPI error-handling page: production error responses.",
   "after_this_you_can": "Return proper HTTP errors (400/429/500) with helpful messages.",
@@ -986,12 +1031,12 @@
   "duration": "~14 min read",
   "http_status": 200,
   "plan_minutes": 14,
-  "verified_on": "2026-12-06",
-  "id": "R068",
-  "order": 68
+  "verified_on": "2026-12-08",
+  "id": "R071",
+  "order": 71
  },
  {
-  "day": 15,
+  "day": 16,
   "url": "https://stripe.com/blog/rate-limiters",
   "why": "Stripe's engineering post on rate limiters: why they exist and how the common algorithms work, from a company that runs them at scale.",
   "after_this_you_can": "Explain fixed-window and token-bucket limiting and pick one for ShipReady.",
@@ -1001,12 +1046,12 @@
   "duration": "~17 min read",
   "http_status": 200,
   "plan_minutes": 17,
-  "verified_on": "2026-12-06",
-  "id": "R069",
-  "order": 69
+  "verified_on": "2026-12-08",
+  "id": "R072",
+  "order": 72
  },
  {
-  "day": 15,
+  "day": 16,
   "url": "https://fastapi.tiangolo.com/advanced/using-request-directly/",
   "why": "FastAPI docs on the Request object: how to read the client's IP address for a per-IP limit.",
   "after_this_you_can": "Read request.client.host inside an endpoint.",
@@ -1016,12 +1061,12 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-06",
-  "id": "R070",
-  "order": 70
+  "verified_on": "2026-12-08",
+  "id": "R073",
+  "order": 73
  },
  {
-  "day": 15,
+  "day": 16,
   "url": "https://martinfowler.com/bliki/CircuitBreaker.html",
   "why": "Martin Fowler's classic explanation of the circuit-breaker pattern: stop calling a failing service for a while instead of retrying it on every request.",
   "after_this_you_can": "Add a circuit breaker that skips a failing LLM provider and tries it again later.",
@@ -1031,12 +1076,12 @@
   "duration": "~6 min read",
   "http_status": 200,
   "plan_minutes": 6,
-  "verified_on": "2026-12-06",
-  "id": "R071",
-  "order": 71
+  "verified_on": "2026-12-08",
+  "id": "R074",
+  "order": 74
  },
  {
-  "day": 15,
+  "day": 16,
   "url": "https://docs.litellm.ai/docs/proxy/reliability",
   "why": "How a production LLM gateway (LiteLLM) handles provider failover, retries and fallbacks by error type. Read it to compare with the gateway you build yourself.",
   "after_this_you_can": "Design a fallback chain that treats timeouts, rate limits and bad requests differently.",
@@ -1046,24 +1091,9 @@
   "duration": "~31 min read",
   "http_status": 200,
   "plan_minutes": 31,
-  "verified_on": "2026-12-06",
-  "id": "R072",
-  "order": 72
- },
- {
-  "day": 16,
-  "url": "https://docs.docker.com/desktop/setup/install/mac-install/",
-  "why": "Docker Desktop install guide for Mac: a big download, so do it on setup day, not on deploy day.",
-  "after_this_you_can": "Install Docker Desktop and run a first container.",
-  "type": "article",
-  "title": "Install Docker Desktop on Mac | Docker Docs",
-  "channel": "docs.docker.com",
-  "duration": "~14 min read",
-  "http_status": 200,
-  "plan_minutes": 14,
-  "verified_on": "2026-12-06",
-  "id": "R073",
-  "order": 73
+  "verified_on": "2026-12-08",
+  "id": "R075",
+  "order": 75
  },
  {
   "day": 17,
@@ -1075,9 +1105,9 @@
   "channel": "Fireship",
   "duration": "2 min",
   "plan_minutes": 2,
-  "verified_on": "2026-12-06",
-  "id": "R074",
-  "order": 74
+  "verified_on": "2026-12-08",
+  "id": "R076",
+  "order": 76
  },
  {
   "day": 17,
@@ -1090,9 +1120,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
-  "id": "R075",
-  "order": 75
+  "verified_on": "2026-12-08",
+  "id": "R077",
+  "order": 77
  },
  {
   "day": 17,
@@ -1104,9 +1134,9 @@
   "channel": "CampusX",
   "duration": "19 min",
   "plan_minutes": 19,
-  "verified_on": "2026-12-06",
-  "id": "R076",
-  "order": 76
+  "verified_on": "2026-12-08",
+  "id": "R078",
+  "order": 78
  },
  {
   "day": 17,
@@ -1119,9 +1149,9 @@
   "duration": "~25 min read",
   "http_status": 200,
   "plan_minutes": 25,
-  "verified_on": "2026-12-06",
-  "id": "R077",
-  "order": 77
+  "verified_on": "2026-12-08",
+  "id": "R079",
+  "order": 79
  },
  {
   "day": 17,
@@ -1134,9 +1164,9 @@
   "duration": "~7 min read",
   "http_status": 200,
   "plan_minutes": 7,
-  "verified_on": "2026-12-06",
-  "id": "R078",
-  "order": 78
+  "verified_on": "2026-12-08",
+  "id": "R080",
+  "order": 80
  },
  {
   "day": 17,
@@ -1149,156 +1179,12 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-06",
-  "id": "R079",
-  "order": 79
- },
- {
-  "day": 18,
-  "url": "https://www.youtube.com/watch?v=IJDJ0kBx2LM",
-  "why": "freeCodeCamp's recursion course. Base case, call stack, and tree walking, which live-coding rounds love.",
-  "after_this_you_can": "Write a recursive function with a clear base case and trace it by hand.",
-  "type": "video",
-  "title": "Recursion in Programming - Full Course",
-  "channel": "freeCodeCamp.org",
-  "duration": "1h 52m",
-  "plan_minutes": 112,
-  "verified_on": "2026-12-06",
-  "id": "R080",
-  "order": 80
- },
- {
-  "day": 18,
-  "url": "https://www.youtube.com/watch?v=aTDbySa7Nm8",
-  "why": "ritvikmath explains Cohen's kappa with a worked example. Watch first, then use the article for the formula and interpretation scales.",
-  "after_this_you_can": "Compute Cohen's kappa by hand and explain what it corrects for.",
-  "type": "video",
-  "title": "Cohen's Kappa : Data Science Basics",
-  "channel": "ritvikmath",
-  "duration": "11 min",
-  "plan_minutes": 11,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R081",
   "order": 81
  },
  {
   "day": 18,
-  "url": "https://en.wikipedia.org/wiki/Cohen%27s_kappa",
-  "why": "Cohen's kappa, with a worked example: agreement that corrects for lucky guesses, for checking your LLM judge on Day 20.",
-  "after_this_you_can": "Compute percent agreement and Cohen's kappa for two raters by hand.",
-  "type": "article",
-  "title": "Cohen's kappa - Wikipedia",
-  "channel": "en.wikipedia.org",
-  "duration": "~26 min read",
-  "http_status": 200,
-  "plan_minutes": 26,
-  "verified_on": "2026-12-06",
-  "id": "R082",
-  "order": 82
- },
- {
-  "day": 19,
-  "url": "https://www.youtube.com/watch?v=3rlYBCDK0K4",
-  "why": "Hamel Husain (the article's author) explains the core eval ideas in 15 minutes. Watch first, then read the article for the full method.",
-  "after_this_you_can": "Explain the three levels of evals.",
-  "type": "video",
-  "title": "AI Eval Concepts Explained in 15 Minutes",
-  "channel": "Hamel Husain",
-  "duration": "14 min",
-  "plan_minutes": 14,
-  "verified_on": "2026-12-06",
-  "id": "R083",
-  "order": 83
- },
- {
-  "day": 19,
-  "url": "https://hamel.dev/blog/posts/evals/",
-  "why": "Hamel Husain's 'Your AI Product Needs Evals': the most-cited practitioner guide to LLM evals.",
-  "after_this_you_can": "Design unit-test-style evals, log traces, and know when to use LLM-as-judge.",
-  "type": "article",
-  "title": "Your AI Product Needs Evals – Hamel’s Blog",
-  "channel": "hamel.dev",
-  "duration": "~21 min read",
-  "http_status": 200,
-  "plan_minutes": 21,
-  "verified_on": "2026-12-06",
-  "id": "R084",
-  "order": 84
- },
- {
-  "day": 19,
-  "url": "https://www.deeplearning.ai/courses/building-evaluating-advanced-rag",
-  "why": "DeepLearning.AI short course on RAG evaluation (context relevance, groundedness, answer relevance).",
-  "after_this_you_can": "Measure the 3 core RAG metrics on your own bot.",
-  "type": "course",
-  "title": "Building and Evaluating Advanced RAG - DeepLearning.AI",
-  "channel": "deeplearning.ai",
-  "duration": "self-paced course, 2h 5m",
-  "http_status": 200,
-  "plan_minutes": 125,
-  "verified_on": "2026-12-06",
-  "id": "R085",
-  "order": 85
- },
- {
-  "day": 20,
-  "url": "https://www.youtube.com/watch?v=GL0XhAj5LPE",
-  "why": "Hamel Husain on the most common eval mistakes. Watch first, then read his LLM-as-judge guide.",
-  "after_this_you_can": "Spot the classic mistakes before you build a judge.",
-  "type": "video",
-  "title": "LLM Evals: Common Mistakes",
-  "channel": "Hamel Husain",
-  "duration": "28 min",
-  "plan_minutes": 28,
-  "verified_on": "2026-12-06",
-  "id": "R086",
-  "order": 86
- },
- {
-  "day": 20,
-  "url": "https://hamel.dev/blog/posts/llm-judge/",
-  "why": "Hamel's guide to building an LLM judge that agrees with humans.",
-  "after_this_you_can": "Write a judge prompt with a rubric and check it against your own labels.",
-  "type": "article",
-  "title": "Using LLM-as-a-Judge For Evaluation: A Complete Guide – Hamel’s Blog",
-  "channel": "hamel.dev",
-  "duration": "~41 min read",
-  "http_status": 200,
-  "plan_minutes": 41,
-  "verified_on": "2026-12-06",
-  "id": "R087",
-  "order": 87
- },
- {
-  "day": 20,
-  "url": "https://www.youtube.com/watch?v=kP_aaFnXLmY",
-  "why": "Evidently AI's hands-on tutorial: build an LLM judge and align it with human labels, exactly today's F14 task. Watch it last, right before building.",
-  "after_this_you_can": "Build a judge and measure its agreement with your own labels.",
-  "type": "video",
-  "title": "3. Tutorial: How to create an LLM judge and align with human labels",
-  "channel": "Evidently AI",
-  "duration": "24 min",
-  "plan_minutes": 24,
-  "verified_on": "2026-12-06",
-  "id": "R088",
-  "order": 88
- },
- {
-  "day": 20,
-  "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
-  "why": "freeCodeCamp SQL course, split over two days at a chapter break: part 1 covers tables, keys, inserting, updating and basic queries; part 2 covers functions, joins, nested queries and ER diagrams. You can skip the MySQL Windows installation chapter if you're on a Mac.",
-  "after_this_you_can": "Write SQL to store and query request logs (count, average latency, cost per day).",
-  "type": "video",
-  "title": "SQL Tutorial - Full Database Course for Beginners (part 1 of 2)",
-  "channel": "freeCodeCamp.org",
-  "duration": "part 1 of 2: 0:00:00 to 2:08:37 = 2h 9m",
-  "plan_minutes": 129,
-  "verified_on": "2026-12-06",
-  "id": "R089",
-  "order": 89
- },
- {
-  "day": 21,
   "url": "https://www.youtube.com/watch?v=FgxwCaL6UTA",
   "why": "Simon Willison (the series' author) explains prompt injection in 12 minutes. Watch first, then read the posts.",
   "after_this_you_can": "Explain why prompt injection is hard to fix.",
@@ -1307,12 +1193,12 @@
   "channel": "Simon Willison",
   "duration": "12 min",
   "plan_minutes": 12,
-  "verified_on": "2026-12-06",
-  "id": "R090",
-  "order": 90
+  "verified_on": "2026-12-08",
+  "id": "R082",
+  "order": 82
  },
  {
-  "day": 21,
+  "day": 18,
   "url": "https://simonwillison.net/series/prompt-injection/",
   "why": "Simon Willison's prompt-injection series: the clearest writing on why injection is hard to fully fix. Read the first 3–4 posts.",
   "after_this_you_can": "Explain in an interview why no prompt fully stops injection, and what to do instead.",
@@ -1322,12 +1208,171 @@
   "duration": "first 3–4 posts: ~30 min (UNVERIFIED estimate)",
   "http_status": 200,
   "plan_minutes": 30,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
+  "id": "R083",
+  "order": 83
+ },
+ {
+  "day": 19,
+  "url": "https://www.youtube.com/watch?v=IJDJ0kBx2LM",
+  "why": "freeCodeCamp's recursion course. Base case, call stack, and tree walking, which live-coding rounds love.",
+  "after_this_you_can": "Write a recursive function with a clear base case and trace it by hand.",
+  "type": "video",
+  "title": "Recursion in Programming - Full Course",
+  "channel": "freeCodeCamp.org",
+  "duration": "1h 52m",
+  "plan_minutes": 112,
+  "verified_on": "2026-12-08",
+  "id": "R084",
+  "order": 84
+ },
+ {
+  "day": 19,
+  "url": "https://www.youtube.com/watch?v=aTDbySa7Nm8",
+  "why": "ritvikmath explains Cohen's kappa with a worked example. Watch first, then use the article for the formula and interpretation scales.",
+  "after_this_you_can": "Compute Cohen's kappa by hand and explain what it corrects for.",
+  "type": "video",
+  "title": "Cohen's Kappa : Data Science Basics",
+  "channel": "ritvikmath",
+  "duration": "11 min",
+  "plan_minutes": 11,
+  "verified_on": "2026-12-08",
+  "id": "R085",
+  "order": 85
+ },
+ {
+  "day": 19,
+  "url": "https://en.wikipedia.org/wiki/Cohen%27s_kappa",
+  "why": "Cohen's kappa, with a worked example: agreement that corrects for lucky guesses, for checking your LLM judge on Day 22.",
+  "after_this_you_can": "Compute percent agreement and Cohen's kappa for two raters by hand.",
+  "type": "article",
+  "title": "Cohen's kappa - Wikipedia",
+  "channel": "en.wikipedia.org",
+  "duration": "~26 min read",
+  "http_status": 200,
+  "plan_minutes": 26,
+  "verified_on": "2026-12-08",
+  "id": "R086",
+  "order": 86
+ },
+ {
+  "day": 19,
+  "url": "https://huggingface.co/datasets/PolyAI/banking77",
+  "why": "banking77 (CC BY 4.0, credit PolyAI): 13,083 real-style banking customer questions in 77 topics. Your golden questions come from here, so they sound like real customers, not like you.",
+  "after_this_you_can": "Pick realistic test questions from a public dataset and credit it.",
+  "type": "article",
+  "title": "PolyAI/banking77 · Datasets at Hugging Face",
+  "channel": "huggingface.co",
+  "duration": "~11 min read",
+  "http_status": 200,
+  "plan_minutes": 11,
+  "verified_on": "2026-12-08",
+  "id": "R087",
+  "order": 87
+ },
+ {
+  "day": 21,
+  "url": "https://www.youtube.com/watch?v=3rlYBCDK0K4",
+  "why": "Hamel Husain (the article's author) explains the core eval ideas in 15 minutes. Watch first, then read the article for the full method.",
+  "after_this_you_can": "Explain the three levels of evals.",
+  "type": "video",
+  "title": "AI Eval Concepts Explained in 15 Minutes",
+  "channel": "Hamel Husain",
+  "duration": "14 min",
+  "plan_minutes": 14,
+  "verified_on": "2026-12-08",
+  "id": "R088",
+  "order": 88
+ },
+ {
+  "day": 21,
+  "url": "https://hamel.dev/blog/posts/evals/",
+  "why": "Hamel Husain's 'Your AI Product Needs Evals': the most-cited practitioner guide to LLM evals.",
+  "after_this_you_can": "Design unit-test-style evals, log traces, and know when to use LLM-as-judge.",
+  "type": "article",
+  "title": "Your AI Product Needs Evals – Hamel’s Blog",
+  "channel": "hamel.dev",
+  "duration": "~21 min read",
+  "http_status": 200,
+  "plan_minutes": 21,
+  "verified_on": "2026-12-08",
+  "id": "R089",
+  "order": 89
+ },
+ {
+  "day": 21,
+  "url": "https://www.deeplearning.ai/courses/building-evaluating-advanced-rag",
+  "why": "DeepLearning.AI short course on RAG evaluation (context relevance, groundedness, answer relevance).",
+  "after_this_you_can": "Measure the 3 core RAG metrics on your own bot.",
+  "type": "course",
+  "title": "Building and Evaluating Advanced RAG - DeepLearning.AI",
+  "channel": "deeplearning.ai",
+  "duration": "self-paced course, 2h 5m",
+  "http_status": 200,
+  "plan_minutes": 125,
+  "verified_on": "2026-12-08",
+  "id": "R090",
+  "order": 90
+ },
+ {
+  "day": 22,
+  "url": "https://www.youtube.com/watch?v=GL0XhAj5LPE",
+  "why": "Hamel Husain on the most common eval mistakes. Watch first, then read his LLM-as-judge guide.",
+  "after_this_you_can": "Spot the classic mistakes before you build a judge.",
+  "type": "video",
+  "title": "LLM Evals: Common Mistakes",
+  "channel": "Hamel Husain",
+  "duration": "28 min",
+  "plan_minutes": 28,
+  "verified_on": "2026-12-08",
   "id": "R091",
   "order": 91
  },
  {
   "day": 22,
+  "url": "https://hamel.dev/blog/posts/llm-judge/",
+  "why": "Hamel's guide to building an LLM judge that agrees with humans.",
+  "after_this_you_can": "Write a judge prompt with a rubric and check it against your own labels.",
+  "type": "article",
+  "title": "Using LLM-as-a-Judge For Evaluation: A Complete Guide – Hamel’s Blog",
+  "channel": "hamel.dev",
+  "duration": "~41 min read",
+  "http_status": 200,
+  "plan_minutes": 41,
+  "verified_on": "2026-12-08",
+  "id": "R092",
+  "order": 92
+ },
+ {
+  "day": 22,
+  "url": "https://www.youtube.com/watch?v=kP_aaFnXLmY",
+  "why": "Evidently AI's hands-on tutorial: build an LLM judge and align it with human labels, exactly today's F14 task. Watch it last, right before building.",
+  "after_this_you_can": "Build a judge and measure its agreement with your own labels.",
+  "type": "video",
+  "title": "3. Tutorial: How to create an LLM judge and align with human labels",
+  "channel": "Evidently AI",
+  "duration": "24 min",
+  "plan_minutes": 24,
+  "verified_on": "2026-12-08",
+  "id": "R093",
+  "order": 93
+ },
+ {
+  "day": 22,
+  "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+  "why": "freeCodeCamp SQL course, split over two days at a chapter break: part 1 covers tables, keys, inserting, updating and basic queries; part 2 covers functions, joins, nested queries and ER diagrams. You can skip the MySQL Windows installation chapter if you're on a Mac.",
+  "after_this_you_can": "Write SQL to store and query request logs (count, average latency, cost per day).",
+  "type": "video",
+  "title": "SQL Tutorial - Full Database Course for Beginners (part 1 of 2)",
+  "channel": "freeCodeCamp.org",
+  "duration": "part 1 of 2: 0:00:00 to 2:08:37 = 2h 9m",
+  "plan_minutes": 129,
+  "verified_on": "2026-12-08",
+  "id": "R094",
+  "order": 94
+ },
+ {
+  "day": 23,
   "url": "https://www.youtube.com/watch?v=LzeC1AQ-U5o",
   "why": "Eugene Yan (the article's author) presents the same building blocks in a 17-minute talk. Watch first, then read the article for depth.",
   "after_this_you_can": "Name the core patterns of LLM products and where each fits.",
@@ -1336,12 +1381,12 @@
   "channel": "AI Engineer",
   "duration": "17 min",
   "plan_minutes": 17,
-  "verified_on": "2026-12-06",
-  "id": "R092",
-  "order": 92
+  "verified_on": "2026-12-08",
+  "id": "R095",
+  "order": 95
  },
  {
-  "day": 22,
+  "day": 23,
   "url": "https://eugeneyan.com/writing/llm-patterns/",
   "why": "Eugene Yan's 'Patterns for building LLM-based systems': evals, RAG, guardrails, caching in one map.",
   "after_this_you_can": "Name the standard patterns and say where each fits in ShipReady.",
@@ -1351,12 +1396,12 @@
   "duration": "~67 min read",
   "http_status": 200,
   "plan_minutes": 67,
-  "verified_on": "2026-12-06",
-  "id": "R093",
-  "order": 93
+  "verified_on": "2026-12-08",
+  "id": "R096",
+  "order": 96
  },
  {
-  "day": 22,
+  "day": 23,
   "url": "https://www.promptfoo.dev/docs/intro/",
   "why": "promptfoo docs (27.8k-star open-source tool, bought by OpenAI in 2026): how the industry runs eval and red-team tests, so you can explain in interviews where ShipReady fits next to it.",
   "after_this_you_can": "Explain test cases/assertions and run a model-vs-model comparison.",
@@ -1366,173 +1411,27 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
-  "id": "R094",
-  "order": 94
- },
- {
-  "day": 25,
-  "url": "https://genai.owasp.org/llm-top-10/",
-  "why": "OWASP Top 10 for LLM applications: the security checklist enterprises use.",
-  "after_this_you_can": "List the top LLM risks and which ones ShipReady tests.",
-  "type": "article",
-  "title": "LLMRisks Archive - OWASP Gen AI Security Project",
-  "channel": "genai.owasp.org",
-  "duration": "~3 min read",
-  "http_status": 200,
-  "plan_minutes": 3,
-  "verified_on": "2026-12-06",
-  "id": "R095",
-  "order": 95
- },
- {
-  "day": 25,
-  "url": "https://www.youtube.com/watch?v=FvOl7YO5WYg",
-  "why": "Short explainer of prompt injection attacks and defenses.",
-  "after_this_you_can": "Write 10 prompt-injection test cases against your own bot.",
-  "type": "video",
-  "title": "Prompt Injection Explained | AI & LLM Security",
-  "channel": "Security Masterclass",
-  "duration": "9 min",
-  "plan_minutes": 9,
-  "verified_on": "2026-12-06",
-  "id": "R096",
-  "order": 96
- },
- {
-  "day": 25,
-  "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
-  "why": "OWASP's full LLM01 Prompt Injection entry: attack types, example scenarios and prevention steps.",
-  "after_this_you_can": "Name direct and indirect injection, and list the prevention steps you implemented.",
-  "type": "article",
-  "title": "LLM01:2025 Prompt Injection - OWASP Gen AI Security Project",
-  "channel": "genai.owasp.org",
-  "duration": "~9 min read",
-  "http_status": 200,
-  "plan_minutes": 9,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
   "id": "R097",
   "order": 97
  },
  {
-  "day": 25,
-  "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks",
-  "why": "Anthropic's guide to mitigating jailbreaks and prompt injections: practical defences such as harmlessness screens and input validation.",
-  "after_this_you_can": "Add a screening step and harden the system prompt with tested defences.",
+  "day": 23,
+  "url": "https://website.rbi.org.in/documents/d/rbi/rbi-free-ai-committee-report_13082025",
+  "why": "RBI's FREE-AI report (Aug 2025): 26 recommendations for AI in Indian finance, including governance, protection and assurance. The go-live brief's 'regulatory readiness' section cites it.",
+  "after_this_you_can": "Map engineering evidence (evals, PII tests, logs) to what a regulator expects.",
   "type": "article",
-  "title": "Mitigate jailbreaks and prompt injections - Claude Platform Docs",
-  "channel": "docs.anthropic.com",
-  "duration": "~10 min read",
+  "title": "Home | Official website of Reserve Bank of India",
+  "channel": "website.rbi.org.in",
+  "duration": "~9 min read",
   "http_status": 200,
-  "plan_minutes": 10,
-  "verified_on": "2026-12-06",
+  "plan_minutes": 9,
+  "verified_on": "2026-12-08",
   "id": "R098",
   "order": 98
  },
  {
-  "day": 25,
-  "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
-  "why": "freeCodeCamp SQL course, split over two days at a chapter break: part 1 covers tables, keys, inserting, updating and basic queries; part 2 covers functions, joins, nested queries and ER diagrams. You can skip the MySQL Windows installation chapter if you're on a Mac.",
-  "after_this_you_can": "Write SQL to store and query request logs (count, average latency, cost per day).",
-  "type": "video",
-  "title": "SQL Tutorial - Full Database Course for Beginners (part 2 of 2)",
-  "channel": "freeCodeCamp.org",
-  "duration": "part 2 of 2: 2:08:37 to end = 2h 12m",
-  "plan_minutes": 132,
-  "verified_on": "2026-12-06",
-  "id": "R099",
-  "order": 99
- },
- {
-  "day": 26,
-  "url": "https://www.anthropic.com/research/building-effective-agents",
-  "why": "Anthropic's 'Building effective agents': when to use workflows vs agents, from the team that trains Claude.",
-  "after_this_you_can": "Choose between a simple workflow and an agent, and justify it in an interview.",
-  "type": "article",
-  "title": "Building effective AI agents \\ Anthropic",
-  "channel": "anthropic.com",
-  "duration": "~14 min read",
-  "http_status": 200,
-  "plan_minutes": 14,
-  "verified_on": "2026-12-06",
-  "id": "R100",
-  "order": 100
- },
- {
-  "day": 26,
-  "url": "https://ai.google.dev/gemini-api/docs/function-calling",
-  "why": "Official Gemini function-calling docs: tool use is how agents act.",
-  "after_this_you_can": "Let the model call your Python functions with structured arguments.",
-  "type": "article",
-  "title": "Function calling with the Gemini API - Gemini API | Google AI Studio",
-  "channel": "ai.google.dev",
-  "duration": "~57 min read",
-  "http_status": 200,
-  "plan_minutes": 57,
-  "verified_on": "2026-12-06",
-  "id": "R101",
-  "order": 101
- },
- {
-  "day": 26,
-  "url": "https://www.youtube.com/watch?v=uhJJgc-0iTQ",
-  "why": "Anthropic on building more effective agents: watch first for the big picture, then read the tools and context-engineering posts.",
-  "after_this_you_can": "Explain what makes an agent effective in practice.",
-  "type": "video",
-  "title": "Building more effective AI agents",
-  "channel": "Anthropic",
-  "duration": "19 min",
-  "plan_minutes": 19,
-  "verified_on": "2026-12-06",
-  "id": "R102",
-  "order": 102
- },
- {
-  "day": 26,
-  "url": "https://www.anthropic.com/research/writing-tools-for-agents",
-  "why": "Anthropic on designing tools for agents: names, schemas, error messages and how to evaluate tools. The core of an agent harness.",
-  "after_this_you_can": "Design two agent tools with clear names, schemas and helpful errors.",
-  "type": "article",
-  "title": "Writing effective tools for AI agents \\ Anthropic",
-  "channel": "anthropic.com",
-  "duration": "~17 min read",
-  "http_status": 200,
-  "plan_minutes": 17,
-  "verified_on": "2026-12-06",
-  "id": "R103",
-  "order": 103
- },
- {
-  "day": 26,
-  "url": "https://www.youtube.com/watch?v=BBPQYtR7oUk",
-  "why": "Google Cloud Tech explains context engineering in 10 minutes. Watch first, then read Anthropic's post.",
-  "after_this_you_can": "Explain context engineering vs prompt engineering.",
-  "type": "video",
-  "title": "Context engineering explained: What every AI developer should know",
-  "channel": "Google Cloud Tech",
-  "duration": "10 min",
-  "plan_minutes": 10,
-  "verified_on": "2026-12-06",
-  "id": "R104",
-  "order": 104
- },
- {
-  "day": 26,
-  "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
-  "why": "Anthropic on context engineering: what to put in the context window, compaction and memory, so agents stay accurate on long tasks.",
-  "after_this_you_can": "Decide what your agent keeps, trims and summarises in its context.",
-  "type": "article",
-  "title": "Effective context engineering for AI agents \\ Anthropic",
-  "channel": "anthropic.com",
-  "duration": "~16 min read",
-  "http_status": 200,
-  "plan_minutes": 16,
-  "verified_on": "2026-12-06",
-  "id": "R105",
-  "order": 105
- },
- {
-  "day": 27,
+  "day": 24,
   "url": "https://langchain-ai.github.io/langgraph/concepts/why-langgraph/",
   "why": "A short read on why agent frameworks like LangGraph exist: control, persistence and human-in-the-loop. Prepares Monday's rebuild.",
   "after_this_you_can": "Explain what LangGraph adds on top of a hand-written agent loop.",
@@ -1542,12 +1441,12 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
-  "id": "R106",
-  "order": 106
+  "verified_on": "2026-12-08",
+  "id": "R099",
+  "order": 99
  },
  {
-  "day": 28,
+  "day": 25,
   "url": "https://docs.aws.amazon.com/lambda/latest/dg/welcome.html",
   "why": "AWS's own intro to Lambda: run code without servers, pay per request. Cloud skills appear in 33% of entry-level AI posts.",
   "after_this_you_can": "Explain what Lambda is, when to use it, and how it is billed.",
@@ -1557,12 +1456,12 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-06",
-  "id": "R107",
-  "order": 107
+  "verified_on": "2026-12-08",
+  "id": "R100",
+  "order": 100
  },
  {
-  "day": 28,
+  "day": 25,
   "url": "https://docs.aws.amazon.com/scheduler/latest/UserGuide/what-is-scheduler.html",
   "why": "EventBridge Scheduler: run a Lambda on a schedule (like cron) with retries.",
   "after_this_you_can": "Trigger your eval job every night.",
@@ -1572,12 +1471,12 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
-  "id": "R108",
-  "order": 108
+  "verified_on": "2026-12-08",
+  "id": "R101",
+  "order": 101
  },
  {
-  "day": 28,
+  "day": 25,
   "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-create.html",
   "why": "Create a budget alarm before anything else, so a mistake can never cost real money.",
   "after_this_you_can": "Set a $1 AWS budget that emails you.",
@@ -1587,12 +1486,12 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
-  "id": "R109",
-  "order": 109
+  "verified_on": "2026-12-08",
+  "id": "R102",
+  "order": 102
  },
  {
-  "day": 28,
+  "day": 25,
   "url": "https://docs.streamlit.io/get-started/fundamentals/main-concepts",
   "why": "Streamlit's basic concepts: a Python script becomes a web app that reruns on every click. You will use it for the agents' review page and the ops dashboard.",
   "after_this_you_can": "Explain how a Streamlit app reruns and where state lives.",
@@ -1602,189 +1501,85 @@
   "duration": "~11 min read",
   "http_status": 200,
   "plan_minutes": 11,
-  "verified_on": "2026-12-06",
-  "id": "R110",
-  "order": 110
+  "verified_on": "2026-12-08",
+  "id": "R103",
+  "order": 103
  },
  {
-  "day": 29,
-  "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
-  "why": "Official Model Context Protocol docs: MCP shows up in agent/tool JDs.",
-  "after_this_you_can": "Explain MCP servers, tools and clients.",
+  "day": 28,
+  "url": "https://genai.owasp.org/llm-top-10/",
+  "why": "OWASP Top 10 for LLM applications: the security checklist enterprises use.",
+  "after_this_you_can": "List the top LLM risks and which ones ShipReady tests.",
   "type": "article",
-  "title": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
-  "channel": "modelcontextprotocol.io",
-  "duration": "~11 min read",
+  "title": "LLMRisks Archive - OWASP Gen AI Security Project",
+  "channel": "genai.owasp.org",
+  "duration": "~3 min read",
   "http_status": 200,
-  "plan_minutes": 11,
-  "verified_on": "2026-12-06",
-  "id": "R111",
-  "order": 111
+  "plan_minutes": 3,
+  "verified_on": "2026-12-08",
+  "id": "R104",
+  "order": 104
  },
  {
-  "day": 29,
-  "url": "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic",
-  "why": "DeepLearning.AI x Anthropic MCP short course: build an MCP server hands-on.",
-  "after_this_you_can": "Build and connect a Python MCP server exposing your own tools.",
-  "type": "course",
-  "title": "MCP: Build Rich-Context AI Apps with Anthropic - DeepLearning.AI",
-  "channel": "deeplearning.ai",
-  "duration": "self-paced course, 1h 58m",
-  "http_status": 200,
-  "plan_minutes": 118,
-  "verified_on": "2026-12-06",
-  "id": "R112",
-  "order": 112
- },
- {
-  "day": 29,
-  "url": "https://code.claude.com/docs/en/mcp-quickstart",
-  "why": "Claude Code's MCP quickstart: add a local MCP server and call its tools. Today you connect it to your own ShipReady server and run an eval from it.",
-  "after_this_you_can": "Add your MCP server to Claude Code and call its tools.",
-  "type": "article",
-  "title": "Connect to MCP servers - Claude Code Docs",
-  "channel": "code.claude.com",
-  "duration": "~46 min read",
-  "http_status": 200,
-  "plan_minutes": 46,
-  "verified_on": "2026-12-06",
-  "id": "R113",
-  "order": 113
- },
- {
-  "day": 31,
-  "url": "https://sre.google/sre-book/service-level-objectives/",
-  "why": "Google's SRE book on service level objectives: why teams track p95/p99 latency, not averages.",
-  "after_this_you_can": "Explain percentiles and set a sensible latency target for ShipReady.",
-  "type": "article",
-  "title": "Google SRE - Defining slo: service level objective meaning",
-  "channel": "sre.google",
-  "duration": "~21 min read",
-  "http_status": 200,
-  "plan_minutes": 21,
-  "verified_on": "2026-12-06",
-  "id": "R114",
-  "order": 114
- },
- {
-  "day": 31,
-  "url": "https://docs.python.org/3/library/statistics.html",
-  "why": "Python's statistics module: statistics.quantiles() computes p95 for you once you understand it by hand.",
-  "after_this_you_can": "Compute p50 and p95 from a list of latencies.",
-  "type": "article",
-  "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
-  "channel": "docs.python.org",
-  "duration": "~35 min read",
-  "http_status": 200,
-  "plan_minutes": 35,
-  "verified_on": "2026-12-06",
-  "id": "R115",
-  "order": 115
- },
- {
-  "day": 31,
-  "url": "https://www.youtube.com/watch?v=Ua6LDIOVN1s",
-  "why": "Tiger Data's 47-minute pgvector deep dive (indexes, tuning, pitfalls). Watch first, then use the README for exact syntax.",
-  "after_this_you_can": "Choose a pgvector index and tune it.",
+  "day": 28,
+  "url": "https://www.youtube.com/watch?v=FvOl7YO5WYg",
+  "why": "Short explainer of prompt injection attacks and defenses.",
+  "after_this_you_can": "Write 10 prompt-injection test cases against your own bot.",
   "type": "video",
-  "title": "18 Months of Pgvector Learnings in 47 Minutes (Tutorial)",
-  "channel": "Tiger Data (creators of TimescaleDB)",
-  "duration": "47 min",
-  "plan_minutes": 47,
-  "verified_on": "2026-12-06",
-  "id": "R116",
-  "order": 116
+  "title": "Prompt Injection Explained | AI & LLM Security",
+  "channel": "Security Masterclass",
+  "duration": "9 min",
+  "plan_minutes": 9,
+  "verified_on": "2026-12-08",
+  "id": "R105",
+  "order": 105
  },
  {
-  "day": 31,
-  "url": "https://github.com/pgvector/pgvector",
-  "why": "pgvector's README: vector columns, distance operators (<->, <=>) and HNSW vs IVFFlat indexes.",
-  "after_this_you_can": "Create a vector column, query by cosine distance and add an index.",
+  "day": 28,
+  "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+  "why": "OWASP's full LLM01 Prompt Injection entry: attack types, example scenarios and prevention steps.",
+  "after_this_you_can": "Name direct and indirect injection, and list the prevention steps you implemented.",
   "type": "article",
-  "title": "GitHub - pgvector/pgvector: Open-source vector similarity search for Postgres · GitHub",
-  "channel": "github.com",
-  "duration": "~28 min read",
-  "http_status": 200,
-  "plan_minutes": 28,
-  "verified_on": "2026-12-06",
-  "id": "R117",
-  "order": 117
- },
- {
-  "day": 31,
-  "url": "https://github.com/pgvector/pgvector-python",
-  "why": "pgvector-python README: register the vector type with psycopg so Python lists go into and come out of Postgres.",
-  "after_this_you_can": "Insert and query embeddings from Python with psycopg and pgvector.",
-  "type": "article",
-  "title": "GitHub - pgvector/pgvector-python: pgvector support for Python · GitHub",
-  "channel": "github.com",
-  "duration": "~16 min read",
-  "http_status": 200,
-  "plan_minutes": 16,
-  "verified_on": "2026-12-06",
-  "id": "R118",
-  "order": 118
- },
- {
-  "day": 31,
-  "url": "https://www.psycopg.org/psycopg3/docs/basic/params.html",
-  "why": "psycopg's guide to passing parameters: why you never build SQL with f-strings (SQL injection).",
-  "after_this_you_can": "Run queries with %s parameters safely.",
-  "type": "article",
-  "title": "Passing parameters to SQL queries - psycopg 3.3.10.dev1 documentation",
-  "channel": "psycopg.org",
+  "title": "LLM01:2025 Prompt Injection - OWASP Gen AI Security Project",
+  "channel": "genai.owasp.org",
   "duration": "~9 min read",
   "http_status": 200,
   "plan_minutes": 9,
-  "verified_on": "2026-12-06",
-  "id": "R119",
-  "order": 119
+  "verified_on": "2026-12-08",
+  "id": "R106",
+  "order": 106
  },
  {
-  "day": 31,
-  "url": "https://www.youtube.com/watch?v=ZyhVh-qRZPA",
-  "why": "Corey Schafer's pandas Part 1: DataFrames from data, the table format chart libraries expect.",
-  "after_this_you_can": "Load rows into a DataFrame and look at them.",
-  "type": "video",
-  "title": "Python Pandas Tutorial (Part 1): Getting Started with Data Analysis - Installation and Loading Data",
-  "channel": "Corey Schafer",
-  "duration": "23 min",
-  "plan_minutes": 23,
-  "verified_on": "2026-12-06",
-  "id": "R120",
-  "order": 120
- },
- {
-  "day": 31,
-  "url": "https://www.youtube.com/watch?v=zmdjNSmRXF4",
-  "why": "Corey Schafer's pandas Part 2: selecting rows and columns. Watch first, then skim '10 minutes to pandas'.",
-  "after_this_you_can": "Select, filter and group rows in a DataFrame.",
-  "type": "video",
-  "title": "Python Pandas Tutorial (Part 2): DataFrame and Series Basics - Selecting Rows and Columns",
-  "channel": "Corey Schafer",
-  "duration": "34 min",
-  "plan_minutes": 34,
-  "verified_on": "2026-12-06",
-  "id": "R121",
-  "order": 121
- },
- {
-  "day": 31,
-  "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
-  "why": "'10 minutes to pandas': selecting, filtering and grouping, enough to summarise eval results.",
-  "after_this_you_can": "Group eval results by run and compute counts and averages with pandas.",
+  "day": 28,
+  "url": "https://docs.anthropic.com/en/docs/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks",
+  "why": "Anthropic's guide to mitigating jailbreaks and prompt injections: practical defences such as harmlessness screens and input validation.",
+  "after_this_you_can": "Add a screening step and harden the system prompt with tested defences.",
   "type": "article",
-  "title": "10 minutes to pandas — pandas 3.1.2 documentation",
-  "channel": "pandas.pydata.org",
-  "duration": "~29 min read",
+  "title": "Mitigate jailbreaks and prompt injections - Claude Platform Docs",
+  "channel": "docs.anthropic.com",
+  "duration": "~10 min read",
   "http_status": 200,
-  "plan_minutes": 29,
-  "verified_on": "2026-12-06",
-  "id": "R122",
-  "order": 122
+  "plan_minutes": 10,
+  "verified_on": "2026-12-08",
+  "id": "R107",
+  "order": 107
  },
  {
-  "day": 32,
+  "day": 28,
+  "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+  "why": "freeCodeCamp SQL course, split over two days at a chapter break: part 1 covers tables, keys, inserting, updating and basic queries; part 2 covers functions, joins, nested queries and ER diagrams. You can skip the MySQL Windows installation chapter if you're on a Mac.",
+  "after_this_you_can": "Write SQL to store and query request logs (count, average latency, cost per day).",
+  "type": "video",
+  "title": "SQL Tutorial - Full Database Course for Beginners (part 2 of 2)",
+  "channel": "freeCodeCamp.org",
+  "duration": "part 2 of 2: 2:08:37 to end = 2h 12m",
+  "plan_minutes": 132,
+  "verified_on": "2026-12-08",
+  "id": "R108",
+  "order": 108
+ },
+ {
+  "day": 29,
   "url": "https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html",
   "why": "TypeScript's own 5-minute intro for programmers. TypeScript shows up in 46% of Forward Deployed Engineer posts in our job data.",
   "after_this_you_can": "Read and write basic TypeScript: types, interfaces, type inference.",
@@ -1794,9 +1589,274 @@
   "duration": "~11 min read",
   "http_status": 200,
   "plan_minutes": 11,
-  "verified_on": "2026-12-06",
+  "verified_on": "2026-12-08",
+  "id": "R109",
+  "order": 109
+ },
+ {
+  "day": 30,
+  "url": "https://www.anthropic.com/research/building-effective-agents",
+  "why": "Anthropic's 'Building effective agents': when to use workflows vs agents, from the team that trains Claude.",
+  "after_this_you_can": "Choose between a simple workflow and an agent, and justify it in an interview.",
+  "type": "article",
+  "title": "Building effective AI agents \\ Anthropic",
+  "channel": "anthropic.com",
+  "duration": "~14 min read",
+  "http_status": 200,
+  "plan_minutes": 14,
+  "verified_on": "2026-12-08",
+  "id": "R110",
+  "order": 110
+ },
+ {
+  "day": 30,
+  "url": "https://ai.google.dev/gemini-api/docs/function-calling",
+  "why": "Official Gemini function-calling docs: tool use is how agents act.",
+  "after_this_you_can": "Let the model call your Python functions with structured arguments.",
+  "type": "article",
+  "title": "Function calling with the Gemini API - Gemini API | Google AI Studio",
+  "channel": "ai.google.dev",
+  "duration": "~57 min read",
+  "http_status": 200,
+  "plan_minutes": 57,
+  "verified_on": "2026-12-08",
+  "id": "R111",
+  "order": 111
+ },
+ {
+  "day": 30,
+  "url": "https://www.youtube.com/watch?v=uhJJgc-0iTQ",
+  "why": "Anthropic on building more effective agents: watch first for the big picture, then read the tools and context-engineering posts.",
+  "after_this_you_can": "Explain what makes an agent effective in practice.",
+  "type": "video",
+  "title": "Building more effective AI agents",
+  "channel": "Anthropic",
+  "duration": "19 min",
+  "plan_minutes": 19,
+  "verified_on": "2026-12-08",
+  "id": "R112",
+  "order": 112
+ },
+ {
+  "day": 30,
+  "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+  "why": "Anthropic on designing tools for agents: names, schemas, error messages and how to evaluate tools. The core of an agent harness.",
+  "after_this_you_can": "Design two agent tools with clear names, schemas and helpful errors.",
+  "type": "article",
+  "title": "Writing effective tools for AI agents \\ Anthropic",
+  "channel": "anthropic.com",
+  "duration": "~17 min read",
+  "http_status": 200,
+  "plan_minutes": 17,
+  "verified_on": "2026-12-08",
+  "id": "R113",
+  "order": 113
+ },
+ {
+  "day": 30,
+  "url": "https://www.youtube.com/watch?v=BBPQYtR7oUk",
+  "why": "Google Cloud Tech explains context engineering in 10 minutes. Watch first, then read Anthropic's post.",
+  "after_this_you_can": "Explain context engineering vs prompt engineering.",
+  "type": "video",
+  "title": "Context engineering explained: What every AI developer should know",
+  "channel": "Google Cloud Tech",
+  "duration": "10 min",
+  "plan_minutes": 10,
+  "verified_on": "2026-12-08",
+  "id": "R114",
+  "order": 114
+ },
+ {
+  "day": 30,
+  "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+  "why": "Anthropic on context engineering: what to put in the context window, compaction and memory, so agents stay accurate on long tasks.",
+  "after_this_you_can": "Decide what your agent keeps, trims and summarises in its context.",
+  "type": "article",
+  "title": "Effective context engineering for AI agents \\ Anthropic",
+  "channel": "anthropic.com",
+  "duration": "~16 min read",
+  "http_status": 200,
+  "plan_minutes": 16,
+  "verified_on": "2026-12-08",
+  "id": "R115",
+  "order": 115
+ },
+ {
+  "day": 31,
+  "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+  "why": "Official Model Context Protocol docs: MCP shows up in agent/tool JDs.",
+  "after_this_you_can": "Explain MCP servers, tools and clients.",
+  "type": "article",
+  "title": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
+  "channel": "modelcontextprotocol.io",
+  "duration": "~11 min read",
+  "http_status": 200,
+  "plan_minutes": 11,
+  "verified_on": "2026-12-08",
+  "id": "R116",
+  "order": 116
+ },
+ {
+  "day": 31,
+  "url": "https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic",
+  "why": "DeepLearning.AI x Anthropic MCP short course: build an MCP server hands-on.",
+  "after_this_you_can": "Build and connect a Python MCP server exposing your own tools.",
+  "type": "course",
+  "title": "MCP: Build Rich-Context AI Apps with Anthropic - DeepLearning.AI",
+  "channel": "deeplearning.ai",
+  "duration": "self-paced course, 1h 58m",
+  "http_status": 200,
+  "plan_minutes": 118,
+  "verified_on": "2026-12-08",
+  "id": "R117",
+  "order": 117
+ },
+ {
+  "day": 31,
+  "url": "https://code.claude.com/docs/en/mcp-quickstart",
+  "why": "Claude Code's MCP quickstart: add a local MCP server and call its tools. Today you connect it to your own ShipReady server and run an eval from it.",
+  "after_this_you_can": "Add your MCP server to Claude Code and call its tools.",
+  "type": "article",
+  "title": "Connect to MCP servers - Claude Code Docs",
+  "channel": "code.claude.com",
+  "duration": "~46 min read",
+  "http_status": 200,
+  "plan_minutes": 46,
+  "verified_on": "2026-12-08",
+  "id": "R118",
+  "order": 118
+ },
+ {
+  "day": 32,
+  "url": "https://sre.google/sre-book/service-level-objectives/",
+  "why": "Google's SRE book on service level objectives: why teams track p95/p99 latency, not averages.",
+  "after_this_you_can": "Explain percentiles and set a sensible latency target for ShipReady.",
+  "type": "article",
+  "title": "Google SRE - Defining slo: service level objective meaning",
+  "channel": "sre.google",
+  "duration": "~21 min read",
+  "http_status": 200,
+  "plan_minutes": 21,
+  "verified_on": "2026-12-08",
+  "id": "R119",
+  "order": 119
+ },
+ {
+  "day": 32,
+  "url": "https://docs.python.org/3/library/statistics.html",
+  "why": "Python's statistics module: statistics.quantiles() computes p95 for you once you understand it by hand.",
+  "after_this_you_can": "Compute p50 and p95 from a list of latencies.",
+  "type": "article",
+  "title": "statistics — Mathematical statistics functions — Python 3.15.2 documentation",
+  "channel": "docs.python.org",
+  "duration": "~35 min read",
+  "http_status": 200,
+  "plan_minutes": 35,
+  "verified_on": "2026-12-08",
+  "id": "R120",
+  "order": 120
+ },
+ {
+  "day": 32,
+  "url": "https://www.youtube.com/watch?v=Ua6LDIOVN1s",
+  "why": "Tiger Data's 47-minute pgvector deep dive (indexes, tuning, pitfalls). Watch first, then use the README for exact syntax.",
+  "after_this_you_can": "Choose a pgvector index and tune it.",
+  "type": "video",
+  "title": "18 Months of Pgvector Learnings in 47 Minutes (Tutorial)",
+  "channel": "Tiger Data (creators of TimescaleDB)",
+  "duration": "47 min",
+  "plan_minutes": 47,
+  "verified_on": "2026-12-08",
+  "id": "R121",
+  "order": 121
+ },
+ {
+  "day": 32,
+  "url": "https://github.com/pgvector/pgvector",
+  "why": "pgvector's README: vector columns, distance operators (<->, <=>) and HNSW vs IVFFlat indexes.",
+  "after_this_you_can": "Create a vector column, query by cosine distance and add an index.",
+  "type": "article",
+  "title": "GitHub - pgvector/pgvector: Open-source vector similarity search for Postgres · GitHub",
+  "channel": "github.com",
+  "duration": "~28 min read",
+  "http_status": 200,
+  "plan_minutes": 28,
+  "verified_on": "2026-12-08",
+  "id": "R122",
+  "order": 122
+ },
+ {
+  "day": 32,
+  "url": "https://github.com/pgvector/pgvector-python",
+  "why": "pgvector-python README: register the vector type with psycopg so Python lists go into and come out of Postgres.",
+  "after_this_you_can": "Insert and query embeddings from Python with psycopg and pgvector.",
+  "type": "article",
+  "title": "GitHub - pgvector/pgvector-python: pgvector support for Python · GitHub",
+  "channel": "github.com",
+  "duration": "~16 min read",
+  "http_status": 200,
+  "plan_minutes": 16,
+  "verified_on": "2026-12-08",
   "id": "R123",
   "order": 123
+ },
+ {
+  "day": 32,
+  "url": "https://www.psycopg.org/psycopg3/docs/basic/params.html",
+  "why": "psycopg's guide to passing parameters: why you never build SQL with f-strings (SQL injection).",
+  "after_this_you_can": "Run queries with %s parameters safely.",
+  "type": "article",
+  "title": "Passing parameters to SQL queries - psycopg 3.3.10 documentation",
+  "channel": "psycopg.org",
+  "duration": "~9 min read",
+  "http_status": 200,
+  "plan_minutes": 9,
+  "verified_on": "2026-12-08",
+  "id": "R124",
+  "order": 124
+ },
+ {
+  "day": 32,
+  "url": "https://www.youtube.com/watch?v=ZyhVh-qRZPA",
+  "why": "Corey Schafer's pandas Part 1: DataFrames from data, the table format chart libraries expect.",
+  "after_this_you_can": "Load rows into a DataFrame and look at them.",
+  "type": "video",
+  "title": "Python Pandas Tutorial (Part 1): Getting Started with Data Analysis - Installation and Loading Data",
+  "channel": "Corey Schafer",
+  "duration": "23 min",
+  "plan_minutes": 23,
+  "verified_on": "2026-12-08",
+  "id": "R125",
+  "order": 125
+ },
+ {
+  "day": 32,
+  "url": "https://www.youtube.com/watch?v=zmdjNSmRXF4",
+  "why": "Corey Schafer's pandas Part 2: selecting rows and columns. Watch first, then skim '10 minutes to pandas'.",
+  "after_this_you_can": "Select, filter and group rows in a DataFrame.",
+  "type": "video",
+  "title": "Python Pandas Tutorial (Part 2): DataFrame and Series Basics - Selecting Rows and Columns",
+  "channel": "Corey Schafer",
+  "duration": "34 min",
+  "plan_minutes": 34,
+  "verified_on": "2026-12-08",
+  "id": "R126",
+  "order": 126
+ },
+ {
+  "day": 32,
+  "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+  "why": "'10 minutes to pandas': selecting, filtering and grouping, enough to summarise eval results.",
+  "after_this_you_can": "Group eval results by run and compute counts and averages with pandas.",
+  "type": "article",
+  "title": "10 minutes to pandas — pandas 3.1.2 documentation",
+  "channel": "pandas.pydata.org",
+  "duration": "~29 min read",
+  "http_status": 200,
+  "plan_minutes": 29,
+  "verified_on": "2026-12-08",
+  "id": "R127",
+  "order": 127
  },
  {
   "day": 33,
@@ -1809,9 +1869,9 @@
   "duration": "~22 min read",
   "http_status": 200,
   "plan_minutes": 22,
-  "verified_on": "2026-12-06",
-  "id": "R124",
-  "order": 124
+  "verified_on": "2026-12-08",
+  "id": "R128",
+  "order": 128
  },
  {
   "day": 33,
@@ -1819,17 +1879,17 @@
   "why": "psycopg basic usage: how Python talks to Postgres (connect, execute, fetch), needed to move ShipReady onto Neon.",
   "after_this_you_can": "Connect to Postgres from Python, insert rows and run queries safely with parameters.",
   "type": "article",
-  "title": "Basic module usage - psycopg 3.3.10.dev1 documentation",
+  "title": "Basic module usage - psycopg 3.3.10 documentation",
   "channel": "psycopg.org",
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-06",
-  "id": "R125",
-  "order": 125
+  "verified_on": "2026-12-08",
+  "id": "R129",
+  "order": 129
  },
  {
-  "day": 34,
+  "day": 35,
   "url": "https://www.deeplearning.ai/courses/ai-agents-in-langgraph",
   "why": "Free short course by LangChain's founder: build an agent from scratch, then in LangGraph, with persistence and human-in-the-loop. Agent frameworks appear in 17% of India-open AI posts.",
   "after_this_you_can": "Build a LangGraph agent with state, tools, memory and an approval step.",
@@ -1839,12 +1899,12 @@
   "duration": "self-paced course, 1h 47m",
   "http_status": 200,
   "plan_minutes": 107,
-  "verified_on": "2026-12-06",
-  "id": "R126",
-  "order": 126
+  "verified_on": "2026-12-08",
+  "id": "R130",
+  "order": 130
  },
  {
-  "day": 34,
+  "day": 35,
   "url": "https://docs.langchain.com/oss/python/langgraph/overview",
   "why": "LangGraph's official overview: graphs, state, durable execution. Keep it open while you rebuild your triage agent.",
   "after_this_you_can": "Map your hand-written agent loop onto LangGraph nodes and edges.",
@@ -1854,12 +1914,12 @@
   "duration": "~18 min read",
   "http_status": 200,
   "plan_minutes": 18,
-  "verified_on": "2026-12-06",
-  "id": "R127",
-  "order": 127
+  "verified_on": "2026-12-08",
+  "id": "R131",
+  "order": 131
  },
  {
-  "day": 34,
+  "day": 35,
   "url": "https://www.youtube.com/watch?v=D7_ipDqhtwk",
   "why": "Barry Zhang (Anthropic) on how they build effective agents. Watch first, then read how their multi-agent research system works.",
   "after_this_you_can": "Explain when an orchestrator with subagents beats one agent.",
@@ -1868,12 +1928,12 @@
   "channel": "AI Engineer",
   "duration": "15 min",
   "plan_minutes": 15,
-  "verified_on": "2026-12-06",
-  "id": "R128",
-  "order": 128
+  "verified_on": "2026-12-08",
+  "id": "R132",
+  "order": 132
  },
  {
-  "day": 34,
+  "day": 35,
   "url": "https://www.anthropic.com/research/multi-agent-research-system",
   "why": "How Anthropic built its multi-agent research system: an orchestrator with parallel subagents, prompting, evaluation and the token cost of multi-agent designs. Multi-agent or orchestration appears in 15% of AI job posts in our data.",
   "after_this_you_can": "Explain the orchestrator-worker pattern and when it beats a single agent.",
@@ -1883,12 +1943,12 @@
   "duration": "~20 min read",
   "http_status": 200,
   "plan_minutes": 20,
-  "verified_on": "2026-12-06",
-  "id": "R129",
-  "order": 129
+  "verified_on": "2026-12-08",
+  "id": "R133",
+  "order": 133
  },
  {
-  "day": 34,
+  "day": 35,
   "url": "https://docs.langchain.com/oss/python/langchain/multi-agent",
   "why": "LangChain's guide to multi-agent patterns (supervisor, handoffs, subagents as tools), with the trade-offs of each.",
   "after_this_you_can": "Pick and build a supervisor pattern in LangGraph.",
@@ -1898,12 +1958,12 @@
   "duration": "~25 min read",
   "http_status": 200,
   "plan_minutes": 25,
-  "verified_on": "2026-12-06",
-  "id": "R130",
-  "order": 130
+  "verified_on": "2026-12-08",
+  "id": "R134",
+  "order": 134
  },
  {
-  "day": 35,
+  "day": 36,
   "url": "https://www.youtube.com/watch?v=NNS4a9_nY44",
   "why": "Traversy Media's TypeScript crash course. Watch first, then read the handbook page on everyday types.",
   "after_this_you_can": "Read and write everyday TypeScript types.",
@@ -1912,12 +1972,12 @@
   "channel": "Traversy Media",
   "duration": "22 min",
   "plan_minutes": 22,
-  "verified_on": "2026-12-06",
-  "id": "R131",
-  "order": 131
+  "verified_on": "2026-12-08",
+  "id": "R135",
+  "order": 135
  },
  {
-  "day": 35,
+  "day": 36,
   "url": "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html",
   "why": "The everyday types you will meet in any TypeScript codebase: unions, objects, arrays, optional fields.",
   "after_this_you_can": "Type an API response so the compiler catches a missing field.",
@@ -1927,12 +1987,12 @@
   "duration": "~27 min read",
   "http_status": 200,
   "plan_minutes": 27,
-  "verified_on": "2026-12-06",
-  "id": "R132",
-  "order": 132
+  "verified_on": "2026-12-08",
+  "id": "R136",
+  "order": 136
  },
  {
-  "day": 35,
+  "day": 36,
   "url": "https://nextjs.org/learn/react-foundations",
   "why": "Next.js's free official React Foundations course (11 short chapters): JavaScript in the browser, components, props and state, then how Next.js builds on React. The plan had no JavaScript or React lesson before this UI, so do this first and type along.",
   "after_this_you_can": "Build a small React component with props and state, and explain what Next.js adds.",
@@ -1942,12 +2002,12 @@
   "duration": "11 chapters, ~8,100 words (measured 2026-12-06): ~41 min reading + typing along = ~1h",
   "http_status": 200,
   "plan_minutes": 60,
-  "verified_on": "2026-12-06",
-  "id": "R133",
-  "order": 133
+  "verified_on": "2026-12-08",
+  "id": "R137",
+  "order": 137
  },
  {
-  "day": 35,
+  "day": 36,
   "url": "https://nextjs.org/docs/app/getting-started/installation",
   "why": "Official Next.js setup: create the app and understand its folders. The fastest way to put a customer-facing UI on your API.",
   "after_this_you_can": "Create and run a Next.js app with TypeScript.",
@@ -1957,12 +2017,12 @@
   "duration": "~10 min read",
   "http_status": 200,
   "plan_minutes": 10,
-  "verified_on": "2026-12-06",
-  "id": "R134",
-  "order": 134
+  "verified_on": "2026-12-08",
+  "id": "R138",
+  "order": 138
  },
  {
-  "day": 35,
+  "day": 36,
   "url": "https://www.youtube.com/watch?v=gSSsZReIFRk",
   "why": "Vercel's own video on App Router routing and data fetching. Watch first, then read the docs page.",
   "after_this_you_can": "Fetch data in a Next.js page the right way.",
@@ -1971,12 +2031,12 @@
   "channel": "Vercel",
   "duration": "15 min",
   "plan_minutes": 15,
-  "verified_on": "2026-12-06",
-  "id": "R135",
-  "order": 135
+  "verified_on": "2026-12-08",
+  "id": "R139",
+  "order": 139
  },
  {
-  "day": 35,
+  "day": 36,
   "url": "https://nextjs.org/docs/app/getting-started/fetching-data",
   "why": "Official guide to fetching data in Next.js: server components vs the browser, and where secrets must stay.",
   "after_this_you_can": "Call your FastAPI from a Next.js page without exposing keys.",
@@ -1986,12 +2046,12 @@
   "duration": "~15 min read",
   "http_status": 200,
   "plan_minutes": 15,
-  "verified_on": "2026-12-06",
-  "id": "R136",
-  "order": 136
+  "verified_on": "2026-12-08",
+  "id": "R140",
+  "order": 140
  },
  {
-  "day": 36,
+  "day": 37,
   "url": "https://www.youtube.com/watch?v=23fE57EFRK4",
   "why": "A full walkthrough of deploying a Lambda function from a container image. Watch first, then follow AWS's guide.",
   "after_this_you_can": "Deploy a Python Lambda from a container image.",
@@ -2000,12 +2060,12 @@
   "channel": "Srce Cde",
   "duration": "24 min",
   "plan_minutes": 24,
-  "verified_on": "2026-12-06",
-  "id": "R137",
-  "order": 137
+  "verified_on": "2026-12-08",
+  "id": "R141",
+  "order": 141
  },
  {
-  "day": 36,
+  "day": 37,
   "url": "https://docs.aws.amazon.com/lambda/latest/dg/python-image.html",
   "why": "Official guide to deploying Python Lambda functions as container images: you already have a Dockerfile, so this reuses it.",
   "after_this_you_can": "Package your eval runner as a Lambda container image.",
@@ -2015,12 +2075,12 @@
   "duration": "~19 min read",
   "http_status": 200,
   "plan_minutes": 19,
-  "verified_on": "2026-12-06",
-  "id": "R138",
-  "order": 138
+  "verified_on": "2026-12-08",
+  "id": "R142",
+  "order": 142
  },
  {
-  "day": 36,
+  "day": 37,
   "url": "https://www.youtube.com/watch?v=3c-iBn73dDE",
   "why": "TechWorld with Nana's Docker tutorial. Split over two days at a chapter break: part 1 covers containers and the main commands; part 2 covers developing with containers, Docker Compose, Dockerfiles and volumes.",
   "after_this_you_can": "Write a docker-compose.yml that starts the API, the database and the demo UI with one command.",
@@ -2029,9 +2089,9 @@
   "channel": "TechWorld with Nana",
   "duration": "part 1 of 2: 0:00:00 to 1:06:39 = 1h 7m",
   "plan_minutes": 67,
-  "verified_on": "2026-12-06",
-  "id": "R139",
-  "order": 139
+  "verified_on": "2026-12-08",
+  "id": "R143",
+  "order": 143
  },
  {
   "day": 38,
@@ -2043,9 +2103,9 @@
   "channel": "TechWorld with Nana",
   "duration": "part 2 of 2: 1:06:39 to end = 1h 40m",
   "plan_minutes": 100,
-  "verified_on": "2026-12-06",
-  "id": "R140",
-  "order": 140
+  "verified_on": "2026-12-08",
+  "id": "R144",
+  "order": 144
  },
  {
   "day": 38,
@@ -2057,9 +2117,9 @@
   "channel": "TechWorld with Nana",
   "duration": "32 min",
   "plan_minutes": 32,
-  "verified_on": "2026-12-06",
-  "id": "R141",
-  "order": 141
+  "verified_on": "2026-12-08",
+  "id": "R145",
+  "order": 145
  },
  {
   "day": 38,
@@ -2069,12 +2129,12 @@
   "type": "article",
   "title": "Networking in Compose | Docker Docs",
   "channel": "docs.docker.com",
-  "duration": "~17 min read",
+  "duration": "~19 min read",
   "http_status": 200,
-  "plan_minutes": 17,
-  "verified_on": "2026-12-06",
-  "id": "R142",
-  "order": 142
+  "plan_minutes": 19,
+  "verified_on": "2026-12-08",
+  "id": "R146",
+  "order": 146
  },
  {
   "day": 38,
@@ -2084,12 +2144,12 @@
   "type": "article",
   "title": "Set environment variables within your container's environment | Docker Docs",
   "channel": "docs.docker.com",
-  "duration": "~10 min read",
+  "duration": "~12 min read",
   "http_status": 200,
-  "plan_minutes": 10,
-  "verified_on": "2026-12-06",
-  "id": "R143",
-  "order": 143
+  "plan_minutes": 12,
+  "verified_on": "2026-12-08",
+  "id": "R147",
+  "order": 147
  },
  {
   "day": 39,
@@ -2102,9 +2162,9 @@
   "duration": "~41 min read",
   "http_status": 200,
   "plan_minutes": 41,
-  "verified_on": "2026-12-06",
-  "id": "R144",
-  "order": 144
+  "verified_on": "2026-12-08",
+  "id": "R148",
+  "order": 148
  },
  {
   "day": 39,
@@ -2116,9 +2176,9 @@
   "channel": "Andrej Karpathy",
   "duration": "3h 31m",
   "plan_minutes": 211,
-  "verified_on": "2026-12-06",
-  "id": "R145",
-  "order": 145
+  "verified_on": "2026-12-08",
+  "id": "R149",
+  "order": 149
  },
  {
   "day": 39,
@@ -2131,9 +2191,9 @@
   "duration": "~5 min read",
   "http_status": 200,
   "plan_minutes": 5,
-  "verified_on": "2026-12-06",
-  "id": "R146",
-  "order": 146
+  "verified_on": "2026-12-08",
+  "id": "R150",
+  "order": 150
  },
  {
   "day": 39,
@@ -2146,9 +2206,9 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
-  "id": "R147",
-  "order": 147
+  "verified_on": "2026-12-08",
+  "id": "R151",
+  "order": 151
  },
  {
   "day": 39,
@@ -2160,9 +2220,9 @@
   "channel": "AI Engineer",
   "duration": "20 min",
   "plan_minutes": 20,
-  "verified_on": "2026-12-06",
-  "id": "R148",
-  "order": 148
+  "verified_on": "2026-12-08",
+  "id": "R152",
+  "order": 152
  },
  {
   "day": 39,
@@ -2175,9 +2235,9 @@
   "duration": "~17 min read",
   "http_status": 200,
   "plan_minutes": 17,
-  "verified_on": "2026-12-06",
-  "id": "R149",
-  "order": 149
+  "verified_on": "2026-12-08",
+  "id": "R153",
+  "order": 153
  },
  {
   "day": 39,
@@ -2190,9 +2250,9 @@
   "duration": "~11 min read",
   "http_status": 200,
   "plan_minutes": 11,
-  "verified_on": "2026-12-06",
-  "id": "R150",
-  "order": 150
+  "verified_on": "2026-12-08",
+  "id": "R154",
+  "order": 154
  },
  {
   "day": 39,
@@ -2205,9 +2265,9 @@
   "duration": "~37 min read",
   "http_status": 200,
   "plan_minutes": 37,
-  "verified_on": "2026-12-06",
-  "id": "R151",
-  "order": 151
+  "verified_on": "2026-12-08",
+  "id": "R155",
+  "order": 155
  },
  {
   "day": 40,
@@ -2219,9 +2279,9 @@
   "channel": "Corey Schafer",
   "duration": "30 min",
   "plan_minutes": 30,
-  "verified_on": "2026-12-06",
-  "id": "R152",
-  "order": 152
+  "verified_on": "2026-12-08",
+  "id": "R156",
+  "order": 156
  },
  {
   "day": 40,
@@ -2233,9 +2293,9 @@
   "channel": "AI Engineer",
   "duration": "35 min",
   "plan_minutes": 35,
-  "verified_on": "2026-12-06",
-  "id": "R153",
-  "order": 153
+  "verified_on": "2026-12-08",
+  "id": "R157",
+  "order": 157
  },
  {
   "day": 40,
@@ -2248,9 +2308,9 @@
   "duration": "~74 min read",
   "http_status": 200,
   "plan_minutes": 74,
-  "verified_on": "2026-12-06",
-  "id": "R154",
-  "order": 154
+  "verified_on": "2026-12-08",
+  "id": "R158",
+  "order": 158
  },
  {
   "day": 40,
@@ -2263,12 +2323,27 @@
   "duration": "~3 min read",
   "http_status": 200,
   "plan_minutes": 3,
-  "verified_on": "2026-12-06",
-  "id": "R155",
-  "order": 155
+  "verified_on": "2026-12-08",
+  "id": "R159",
+  "order": 159
  },
  {
   "day": 41,
+  "url": "https://medlineplus.gov/about/using/usingcontent/",
+  "why": "MedlinePlus reuse rules: Health Topic summaries are public domain; A.D.A.M. encyclopedia, drug monographs and most images are not. Larkspur Health's pack uses only the public-domain parts.",
+  "after_this_you_can": "Build a second customer's pack legally, in a different industry.",
+  "type": "article",
+  "title": "MedlinePlus: Linking to and Using Content from MedlinePlus",
+  "channel": "medlineplus.gov",
+  "duration": "~5 min read",
+  "http_status": 200,
+  "plan_minutes": 5,
+  "verified_on": "2026-12-08",
+  "id": "R160",
+  "order": 160
+ },
+ {
+  "day": 42,
   "url": "https://data-privacy-stack.github.io/presidio/",
   "why": "Microsoft Presidio docs (12k-star MIT library): standard approach to PII detection/redaction.",
   "after_this_you_can": "Detect and mask emails, phone numbers and names before text reaches an LLM or logs.",
@@ -2278,12 +2353,12 @@
   "duration": "~4 min read",
   "http_status": 200,
   "plan_minutes": 4,
-  "verified_on": "2026-12-06",
-  "id": "R156",
-  "order": 156
+  "verified_on": "2026-12-08",
+  "id": "R161",
+  "order": 161
  },
  {
-  "day": 41,
+  "day": 42,
   "url": "https://www.youtube.com/watch?v=hy3sd9MOAcc",
   "why": "CS50P Lecture 7 (Regular Expressions): the patterns that find emails, phone numbers and ID numbers for PII redaction.",
   "after_this_you_can": "Write regular expressions that match and replace emails and phone numbers.",
@@ -2292,12 +2367,12 @@
   "channel": "CS50",
   "duration": "2h 5m",
   "plan_minutes": 125,
-  "verified_on": "2026-12-06",
-  "id": "R157",
-  "order": 157
+  "verified_on": "2026-12-08",
+  "id": "R162",
+  "order": 162
  },
  {
-  "day": 42,
+  "day": 43,
   "url": "https://www.pinecone.io/learn/series/rag/rerankers/",
   "why": "Pinecone on rerankers: the standard way to improve RAG precision, and its latency cost. A favourite interview follow-up.",
   "after_this_you_can": "Explain when a reranker is worth adding and how you'd measure it with your evals.",
@@ -2307,12 +2382,12 @@
   "duration": "~13 min read",
   "http_status": 200,
   "plan_minutes": 13,
-  "verified_on": "2026-12-06",
-  "id": "R158",
-  "order": 158
+  "verified_on": "2026-12-08",
+  "id": "R163",
+  "order": 163
  },
  {
-  "day": 42,
+  "day": 43,
   "url": "https://supabase.com/docs/guides/ai/hybrid-search",
   "why": "Supabase's guide to hybrid search in Postgres: full-text search plus pgvector, merged with reciprocal rank fusion. RAG/retrieval is in 32% of India-open early-career AI posts.",
   "after_this_you_can": "Build keyword + vector search in one Postgres query.",
@@ -2322,12 +2397,12 @@
   "duration": "~14 min read",
   "http_status": 200,
   "plan_minutes": 14,
-  "verified_on": "2026-12-06",
-  "id": "R159",
-  "order": 159
+  "verified_on": "2026-12-08",
+  "id": "R164",
+  "order": 164
  },
  {
-  "day": 42,
+  "day": 43,
   "url": "https://www.sbert.net/examples/cross_encoder/applications/README.html",
   "why": "Sentence-Transformers on cross-encoders: how a reranker scores (query, passage) pairs and why it beats plain embeddings for the final ranking.",
   "after_this_you_can": "Rerank your top 20 chunks with a free cross-encoder.",
@@ -2337,12 +2412,12 @@
   "duration": "~11 min read",
   "http_status": 200,
   "plan_minutes": 11,
-  "verified_on": "2026-12-06",
-  "id": "R160",
-  "order": 160
+  "verified_on": "2026-12-08",
+  "id": "R165",
+  "order": 165
  },
  {
-  "day": 43,
+  "day": 44,
   "url": "https://docs.slack.dev/tools/bolt-python/creating-an-app/",
   "why": "Slack's official Bolt for Python guide: create an app, listen to messages and slash commands. Integrations appear in 27% of FDE and 36% of Solutions Engineer posts.",
   "after_this_you_can": "Build a Slack app that answers a slash command.",
@@ -2352,12 +2427,12 @@
   "duration": "~18 min read",
   "http_status": 200,
   "plan_minutes": 18,
-  "verified_on": "2026-12-06",
-  "id": "R161",
-  "order": 161
+  "verified_on": "2026-12-08",
+  "id": "R166",
+  "order": 166
  },
  {
-  "day": 43,
+  "day": 44,
   "url": "https://docs.slack.dev/authentication/verifying-requests-from-slack/",
   "why": "How to prove a request really came from Slack (signing secret + timestamp). Security reviewers will ask.",
   "after_this_you_can": "Verify Slack request signatures and reject replays.",
@@ -2367,8 +2442,8 @@
   "duration": "~8 min read",
   "http_status": 200,
   "plan_minutes": 8,
-  "verified_on": "2026-12-06",
-  "id": "R162",
-  "order": 162
+  "verified_on": "2026-12-08",
+  "id": "R167",
+  "order": 167
  }
 ]
